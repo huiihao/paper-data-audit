@@ -15,12 +15,16 @@
     "generator": {"type": "string"},
     "coverage": {
       "type": "object",
-      "required": ["papers_scanned", "papers_in_scope", "complete"],
+      "required": ["papers_scanned", "papers_in_scope", "complete", "scanned_by_researcher"],
       "additionalProperties": false,
       "properties": {
         "papers_scanned": {"type": "integer", "minimum": 0},
         "papers_in_scope": {"type": "integer", "minimum": 0},
-        "complete": {"type": "boolean"}
+        "complete": {"type": "boolean"},
+        "scanned_by_researcher": {
+          "type": "object",
+          "additionalProperties": {"type": "integer", "minimum": 0}
+        }
       }
     },
     "status_note": {"type": "string"},

@@ -609,6 +609,9 @@ def build_forensics_flags(
         if not report.get("is_review_article"):
             scope += 1
     scanned = len(documents)
+    scanned_by_researcher = Counter(
+        str(doc.get("researcher_id")) for _, doc in documents
+    )
     return {
         "schema_version": "1.0",
         "institution_id": INSTITUTION_ID,
@@ -618,6 +621,7 @@ def build_forensics_flags(
             "papers_scanned": scanned,
             "papers_in_scope": scope,
             "complete": scanned >= scope,
+            "scanned_by_researcher": dict(sorted(scanned_by_researcher.items())),
         },
         "status_note": (
             f"Machine triage signals only; not a finding of misconduct. "

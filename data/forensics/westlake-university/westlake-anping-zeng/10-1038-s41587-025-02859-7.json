@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-anping-zeng::https://openalex.org/W4415506496",
+  "researcher_id": "westlake-anping-zeng",
+  "researcher_name_en": "Anping Zeng",
+  "researcher_name_zh": "曾安平",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41587-025-02859-7",
+  "openalex_work_id": "https://openalex.org/W4415506496",
+  "title": "Democratizing protein language model training, sharing and collaboration",
+  "journal": "Nature Biotechnology",
+  "year": 2025,
+  "article_url": "https://www.nature.com/articles/s41587-025-02859-7",
+  "checked_at": "2026-12-23T10:39:10Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 2,
+    "figures_fetched": 2,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41587-025-02859-7/MediaObjects/41587_2025_2859_Fig1_HTML.png",
+        "filename": "41587_2025_2859_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "a2ccbb848489b85a998da4a17c241051364dcad5ccb8c9d419ee7ba0640ed956",
+        "bytes": 58361,
+        "width": 312,
+        "height": 278,
+        "dhash": "b59797b64ccccecc",
+        "phash": "8a6e12b4b5e1c4f4",
+        "detail_stddev": 30.259,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41587-025-02859-7/MediaObjects/41587_2025_2859_Fig2_HTML.png",
+        "filename": "41587_2025_2859_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "c5d9afdbdb9d320c634b15331bcc8f4e73d02377852673548d50a02e4e0ffbae",
+        "bytes": 72070,
+        "width": 312,
+        "height": 306,
+        "dhash": "cece4acaa5caca4a",
+        "phash": "8ba6a5fda4065259",
+        "detail_stddev": 31.834,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "no_inspectable_files",
+    "files_found": 2,
+    "files_inspected": 0,
+    "files_skipped": 2,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41587-025-02859-7/MediaObjects/41587_2025_2859_MOESM1_ESM.pdf",
+        "label": "Supplementary Information (download PDF )",
+        "filename": "41587_2025_2859_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41587-025-02859-7/MediaObjects/41587_2025_2859_MOESM2_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "41587_2025_2859_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      }
+    ],
+    "signals": [],
+    "notes": []
+  },
+  "signals": [],
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

@@ -134,9 +134,11 @@ python scripts/cli.py validate
 `data/forensics/<institution-id>/image-similarity.json`；研究者级线索写入
 `data/lists/forensics-flags.json`。
 
-`forensics-flags.json` 顶层的 `coverage` 记录已扫描论文与范围内论文数。覆盖不完整时
-`complete` 为 `false`，**不能**把未出现在名单中理解为“已检查且无信号”。逐篇报告中的
-`papers_checked` 也只统计已扫描论文。
+`forensics-flags.json` 顶层的 `coverage` 记录已扫描论文与范围内论文数、
+`scanned_by_researcher`（每位研究者已扫描论文数）。覆盖不完整时 `complete` 为
+`false`，**不能**把未出现在名单中理解为“已检查且无信号”：先看
+`scanned_by_researcher`，为 0 表示尚未扫描。逐篇报告中的 `papers_checked` 也只统计
+已扫描论文。
 
 `forensics-flags.json` 只收录 `review_priority` 为 `high` 或 `medium` 的论文
 （随机数公式、图片精确/近重复命中）。`low`/`info` 观察（普通公式残留、隐藏行、

@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0",
+  "institution_id": "westlake-university",
+  "generated_at": "2026-12-23T10:45:22Z",
+  "generator": "paper-data-audit forensics",
+  "method": {
+    "image_hash": "SHA-256 exact bytes; 64-bit pHash (DCT) and 64-bit dHash when Pillow is available",
+    "near_pair_scope": "different papers only; same-paper pairs are in each paper's report",
+    "near_pair_caps": {
+      "phash_max": 6,
+      "dhash_max": 6,
+      "aspect_log_max": 0.25,
+      "min_detail_stddev": 5.0
+    }
+  },
+  "figures_considered": 154,
+  "figures_hashed": 154,
+  "exact_groups": [],
+  "exact_groups_cross_paper": 0,
+  "near_pairs_total": 0,
+  "near_pairs": [],
+  "by_researcher": {
+    "westlake-anping-zeng": {
+      "figures": 42,
+      "papers": 6,
+      "exact_groups": 0,
+      "near_pairs": 0
+    },
+    "westlake-bing-zhang": {
+      "figures": 14,
+      "papers": 1,
+      "exact_groups": 0,
+      "near_pairs": 0
+    },
+    "westlake-bo-li": {
+      "figures": 25,
+      "papers": 2,
+      "exact_groups": 0,
+      "near_pairs": 0
+    },
+    "westlake-bobo-dang": {
+      "figures": 34,
+      "papers": 3,
+      "exact_groups": 0,
+      "near_pairs": 0
+    },
+    "westlake-dan-ma": {
+      "figures": 27,
+      "papers": 2,
+      "exact_groups": 0,
+      "near_pairs": 0
+    },
+    "westlake-danyang-he": {
+      "figures": 12,
+      "papers": 1,
+      "exact_groups": 0,
+      "near_pairs": 0
+    },
+    "westlake-duanqing-pei": {
+      "figures": 0,
+      "papers": 1,
+      "exact_groups": 0,
+      "near_pairs": 0
+    }
+  },
+  "signals_by_paper": {
+    "westlake-anping-zeng::https://openalex.org/W4220812327": {
+      "researcher_id": "westlake-anping-zeng",
+      "doi": "10.1038/s41467-022-29216-5",
+      "title": "Biosynthesizing structurally diverse diols via a general route combining oxidative and reductive formations of OH-groups",
+      "signals": [],
+      "review_priority": "info",
+      "cross_paper_signals": []
+    },
+    "westlake-anping-zeng::https://openalex.org/W4376641097": {
+      "researcher_id": "westlake-anping-zeng",
+      "doi": "10.1038/s41467-023-38490-w",
+      "title": "Turn air-captured CO2 with methanol into amino acid and pyruvate in an ATP/NAD(P)H-free chemoenzymatic system",
+      "signals": [
+        "supplement_numeric_anomalies"
+      ],
+      "review_priority": "low",
+      "cross_paper_signals": []
+    },
+    "westlake-anping-zeng::https://openalex.org/W4408318599": {
+      "researcher_id": "westlake-anping-zeng",
+      "doi": "10.1038/s41467-025-57886-4",
+      "title": "A globular protein exhibits rare phase behavior and forms chemically regulated orthogonal condensates in cells",
+      "signals": [
+        "supplement_formula_present",
+        "supplement_numeric_anomalies"
+      ],
+      "review_priority": "low",
+      "cross_paper_signals": []
+    },
+    "westlake-anping-zeng::https://openalex.org/W7223152200": {
+      "researcher_id": "westlake-anping-zeng",
+      "doi": "10.1038/s41586-026-11205-z",
+      "title": "Programmable design of functional proteins from natural language",
+      "signals": [
+        "supplement_numeric_anomalies"
+      ],
+      "review_priority": "low",
+      "cross_paper_signals": []
+    },
+    "westlake-anping-zeng::https://openalex.org/W4415506496": {
+      "researcher_id": "westlake-anping-zeng",
+      "doi": "10.1038/s41587-025-02859-7",
+      "title": "Democratizing protein language model training, sharing and collaboration",
+      "signals": [],
+      "review_priority": "info",
+      "cross_paper_signals": []
+    },
+    "westlake-anping-zeng::https://openalex.org/W4408459467": {
+      "researcher_id": "westlake-anping-zeng",
+      "doi": "10.1038/s41589-025-01860-0",
+      "title": "Programmable solid-state condensates for spatiotemporal control of mammalian gene expression",
+      "signals": [
+        "supplement_formula_present"
+      ],
+      "review_priority": "info",
+      "cross_paper_signals": []
+    },
+    "westlake-bing-zhang::https://openalex.org/W3148710064": {
+      "researcher_id": "westlake-bing-zhang",
+      "doi": "10.1038/s41586-021-03417-2",
+      "title": "Corticosterone inhibits GAS6 to govern hair follicle stem-cell quiescence",
+      "signals": [
+        "supplement_numeric_anomalies"
+      ],
+      "review_priority": "low",
+      "cross_paper_signals": []
+    },
+    "westlake-bo-li::https://openalex.org/W4399260164": {
+      "researcher_id": "westlake-bo-li",
+      "doi": "10.1038/s41467-024-48971-1",
+      "title": "Area postrema neurons mediate interleukin-6 function in cancer cachexia",
+      "signals": [],
+      "review_priority": "info",
+      "cross_paper_signals": []
+    },
+    "westlake-bo-li::https://openalex.org/W7166140186": {
+      "researcher_id": "westlake-bo-li",
+      "doi": "10.1038/s41593-026-02353-6",
+      "title": "Striatal control of amygdalar acetylcholine release during salience-associated processing",
+      "signals": [
+        "supplement_numeric_anomalies"
+      ],
+      "review_priority": "low",
+      "cross_paper_signals": []
+    },
+    "westlake-bobo-dang::https://openalex.org/W4389331280": {
+      "researcher_id": "westlake-bobo-dang",
+      "doi": "10.1038/s41467-023-43753-7",
+      "title": "Copper assisted sequence-specific chemical protein conjugation at a single backbone amide",
+      "signals": [],
+      "review_priority": "info",
+      "cross_paper_signals": []
+    },
+    "westlake-bobo-dang::https://openalex.org/W4410866516": {
+      "researcher_id": "westlake-bobo-dang",
+      "doi": "10.1038/s41551-025-01404-w",
+      "title": "Rapid clearance of achiral small-molecule drugs using de novo-designed proteins and their cyclic and mirror-image variants",
+      "signals": [
+        "supplement_numeric_anomalies"
+      ],
+      "review_priority": "low",
+      "cross_paper_signals": []
+    },
+    "westlake-bobo-dang::https://openalex.org/W2923539374": {
+      "researcher_id": "westlake-bobo-dang",
+      "doi": "10.1038/s41592-019-0357-3",
+      "title": "SNAC-tag for sequence-specific chemical protein cleavage",
+      "signals": [],
+      "review_priority": "info",
+      "cross_paper_signals": []
+    },
+    "westlake-dan-ma::https://openalex.org/W3081133783": {
+      "researcher_id": "westlake-dan-ma",
+      "doi": "10.1038/s41586-020-2646-5",
+      "title": "Computational design of transmembrane pores",
+      "signals": [
+        "supplement_external_links",
+        "supplement_formula_present",
+        "supplement_hidden_rows_columns",
+        "supplement_numeric_anomalies"
+      ],
+      "review_priority": "low",
+      "cross_paper_signals": []
+    },
+    "westlake-dan-ma::https://openalex.org/W4407722307": {
+      "researcher_id": "westlake-dan-ma",
+      "doi": "10.1038/s41586-025-08598-8",
+      "title": "De novo design of transmembrane fluorescence-activating proteins",
+      "signals": [],
+      "review_priority": "info",
+      "cross_paper_signals": []
+    },
+    "westlake-danyang-he::https://openalex.org/W3164932394": {
+      "researcher_id": "westlake-danyang-he",
+      "doi": "10.1038/s41590-021-00936-y",
+      "title": "Coupled analysis of transcriptome and BCR mutations reveals role of OXPHOS in affinity maturation",
+      "signals": [
+        "supplement_numeric_anomalies"
+      ],
+      "review_priority": "low",
+      "cross_paper_signals": []
+    },
+    "westlake-duanqing-pei::https://openalex.org/W4411844380": {
+      "researcher_id": "westlake-duanqing-pei",
+      "doi": "10.1038/d41586-025-02016-9",
+      "title": "Human embryo research: how to move towards a 28-day limit",
+      "signals": [],
+      "review_priority": "info",
+      "cross_paper_signals": []
+    }
+  }
+}
