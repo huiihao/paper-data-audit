@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "forensics.schema.json",
+  "title": "Per-paper forensic triage report",
+  "type": "object",
+  "required": [
+    "schema_version", "forensics_id", "researcher_id", "doi", "title",
+    "journal", "year", "article_url", "checked_at", "generator",
+    "image_reuse", "supplements", "signals", "review_priority",
+    "human_review", "limitations"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"type": "string"},
+    "forensics_id": {"type": "string", "minLength": 1},
+    "researcher_id": {"type": "string", "minLength": 1},
+    "researcher_name_en": {"type": ["string", "null"]},
+    "researcher_name_zh": {"type": ["string", "null"]},
+    "institution_id": {"type": "string"},
+    "doi": {"type": ["string", "null"]},
+    "openalex_work_id": {"type": ["string", "null"]},
+    "title": {"type": ["string", "null"]},
+    "journal": {"type": ["string", "null"]},
+    "year": {"type": ["integer", "null"]},
+    "article_url": {"type": ["string", "null"]},
+    "checked_at": {"type": "string"},
+    "generator": {"type": "string"},
+    "image_reuse": {
+      "type": "object",
+      "required": [
+        "status", "figures_found", "figures_fetched", "figures_failed",
+        "figures", "signals", "notes"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "status": {"type": "string"},
+        "figures_found": {"type": "integer", "minimum": 0},
+        "figures_fetched": {"type": "integer", "minimum": 0},
+        "figures_failed": {"type": "integer", "minimum": 0},
+        "figures": {
+          "type": "array",
+          "items": {"type": "object", "additionalProperties": true}
+        },
+        "intra_paper_signals": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "intra_paper_pairs": {
+          "type": "array",
+          "items": {"type": "object", "additionalProperties": true}
+        },
+        "signals": {"type": "array", "items": {"type": "string"}},
+        "notes": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "supplements": {
+      "type": "object",
+      "required": [
+        "status", "files_found", "files_inspected", "files_skipped",
+        "files_failed", "files", "signals", "notes"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "status": {"type": "string"},
+        "files_found": {"type": "integer", "minimum": 0},
+        "files_inspected": {"type": "integer", "minimum": 0},
+        "files_skipped": {"type": "integer", "minimum": 0},
+        "files_failed": {"type": "integer", "minimum": 0},
+        "files": {
+          "type": "array",
+          "items": {"type": "object", "additionalProperties": true}
+        },
+        "signals": {"type": "array", "items": {"type": "string"}},
+        "notes": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "signals": {"type": "array", "items": {"type": "string"}},
+    "review_priority": {
+      "type": "string",
+      "enum": ["info", "low", "medium", "high"]
+    },
+    "human_review": {
+      "type": "object",
+      "required": ["status"],
+      "additionalProperties": true,
+      "properties": {
+        "status": {"type": "string"}
+      }
+    },
+    "limitations": {"type": "array", "items": {"type": "string"}}
+  }
+}

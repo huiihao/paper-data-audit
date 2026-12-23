@@ -197,3 +197,23 @@
 - 维护者接受 watchlist 条目前，应完成：可复现性检查、反证检查、利益冲突披露、
   给被质疑者回应机会、隐私最小化。
 - 争议解决与撤回机制见 [../GOVERNANCE.md](../GOVERNANCE.md)。
+
+## 6. 取证线索（图像、补充表格、数值）
+
+数据可得性审计之外，另有独立的取证分诊层，完整规则见
+[forensics.md](forensics.md)。要点：
+
+- **图片来源**：Nature 文章页的正文图与 Extended Data 图，统一 `lw1200` 尺寸，
+  按 DOI 过滤，默认每篇最多 40 张。
+- **图片方法**：SHA-256 精确重复；可选 Pillow 时加入 64-bit dHash 与 pHash，
+  只比较不同论文的整图；裁剪、旋转、子图/条带复用不在当前检测范围。
+- **补充表格**：下载并解析 `.xlsx`/`.xlsm` 的 OOXML 内容，读取公式文本而非执行宏；
+  额外记录隐藏工作表/行列、外部链接、VBA、随机数公式（`RAND`、`RANDBETWEEN` 等）。
+  `.xls` 只记录未解析，PDF/视频等跳过。
+- **数值结构**：对 XLSX 数值列和 CSV/TSV 做常量、等差、重复值等保守检查；这些
+  模式可能来自正常实验设计或取整，不是“随机数造假”的证明。
+- **输出隔离**：逐篇取证结果在 `data/forensics/<institution-id>/`，跨论文图片比较在
+  `image-similarity.json`，研究者级机器线索只在 `data/lists/forensics-flags.json`；
+  不会自动写入 `watchlist`，也不改变数据可得性报告的 `paper_status`。
+- **信号强度**：`supplement_formula_rng` 为 high，图片精确/近重复为 medium，
+  其他（隐藏行、外链、数值结构等）为 low/info；仅用于决定人工复核顺序。

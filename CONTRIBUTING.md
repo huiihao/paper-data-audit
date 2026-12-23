@@ -50,12 +50,20 @@ python -m unittest discover -s tests
 ### B. 方法/工具改进
 
 欢迎：新出版商适配、DAS 解析、仓库识别、链接检查、性能与可测试性改进。
+取证层（[docs/forensics.md](docs/forensics.md)）尤其欢迎：
+
+- 图片复用检测的裁剪/旋转/子图匹配与误报评估（需附基准数据与单测）；
+- 新的补充表格格式（如 `.xls`、加密工作簿）解析；
+- 更多随机数公式（`RANDARRAY`、`RANDNORMAL` 等）与区域设置变体；
+- 数值结构检查的统计验证。
 
 请避免：
 
 - 引入需要 API Key 才能测试的硬依赖；
 - 为了“提高命中率”把模糊表述直接升级为负面状态；
 - 在没有人工复核机制的情况下自动把论文加入 watchlist。
+- 把图片相似度、公式残留或数值结构直接写成“造假证据”；这些只是待复核线索，
+  必须按 [docs/forensics.md](docs/forensics.md) 的边界表述。
 
 ### C. 提交人工复核条目（watchlist）
 

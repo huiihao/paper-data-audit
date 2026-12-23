@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "image-similarity.schema.json",
+  "title": "Cross-paper image similarity triage",
+  "type": "object",
+  "required": [
+    "schema_version", "institution_id", "generated_at", "generator",
+    "method", "figures_considered", "figures_hashed", "exact_groups",
+    "exact_groups_cross_paper", "near_pairs_total", "near_pairs",
+    "by_researcher", "signals_by_paper"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"type": "string"},
+    "institution_id": {"type": "string"},
+    "generated_at": {"type": "string"},
+    "generator": {"type": "string"},
+    "method": {"type": "object", "additionalProperties": true},
+    "figures_considered": {"type": "integer", "minimum": 0},
+    "figures_hashed": {"type": "integer", "minimum": 0},
+    "exact_groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["sha256", "size", "cross_paper", "researchers", "items"],
+        "additionalProperties": true,
+        "properties": {
+          "sha256": {"type": "string"},
+          "size": {"type": "integer", "minimum": 2},
+          "cross_paper": {"type": "boolean"},
+          "researchers": {"type": "array", "items": {"type": "string"}},
+          "items": {
+            "type": "array",
+            "items": {"type": "object", "additionalProperties": true}
+          }
+        }
+      }
+    },
+    "exact_groups_cross_paper": {"type": "integer", "minimum": 0},
+    "near_pairs_total": {"type": "integer", "minimum": 0},
+    "near_pairs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "a", "b", "phash_distance", "dhash_distance", "aspect_log_delta"
+        ],
+        "additionalProperties": true,
+        "properties": {
+          "a": {"type": "object", "additionalProperties": true},
+          "b": {"type": "object", "additionalProperties": true},
+          "phash_distance": {"type": "integer", "minimum": 0},
+          "dhash_distance": {"type": "integer", "minimum": 0},
+          "aspect_log_delta": {"type": "number", "minimum": 0}
+        }
+      }
+    },
+    "by_researcher": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["figures", "papers", "exact_groups", "near_pairs"],
+        "additionalProperties": true,
+        "properties": {
+          "figures": {"type": "integer", "minimum": 0},
+          "papers": {"type": "integer", "minimum": 0},
+          "exact_groups": {"type": "integer", "minimum": 0},
+          "near_pairs": {"type": "integer", "minimum": 0}
+        }
+      }
+    },
+    "signals_by_paper": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "researcher_id", "doi", "title", "signals", "review_priority",
+          "cross_paper_signals"
+        ],
+        "additionalProperties": true,
+        "properties": {
+          "researcher_id": {"type": ["string", "null"]},
+          "doi": {"type": ["string", "null"]},
+          "title": {"type": ["string", "null"]},
+          "signals": {"type": "array", "items": {"type": "string"}},
+          "review_priority": {"type": "string"},
+          "cross_paper_signals": {
+            "type": "array",
+            "items": {"type": "string"}
+          }
+        }
+      }
+    }
+  }
+}

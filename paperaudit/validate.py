@@ -163,6 +163,9 @@ def validate_repository(root: Path | str) -> list[str]:
     report_schema = load_schema("report.schema.json")
     summary_schema = load_schema("summary.schema.json")
     watch_schema = load_schema("watchlist.schema.json")
+    forensics_schema = load_schema("forensics.schema.json")
+    similarity_schema = load_schema("image-similarity.schema.json")
+    flags_schema = load_schema("forensics-flags.schema.json")
 
     roster_paths = sorted((root / "data" / "institutions").glob("*/roster.json"))
     if not roster_paths:
@@ -276,5 +279,79 @@ def validate_repository(root: Path | str) -> list[str]:
         if entry.get("researcher_id") not in people:
             errors.append(f"{path}: unknown researcher_id")
         _validate_evidence_bundle(root, entry, errors)
+
+    # -- forensic triage (machine signals, never a misconduct finding) ----
+    forensics_ids: set[str] = set()
+    for path in sorted((root / "data" / "forensics").glob("*/*/*.json")):
+        try:
+            document = read_json(path)
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f"{path}: cannot read JSON ({exc})")
+            continue
+        for err in validate(document, forensics_schema):
+            errors.append(f"{path}: {err}")
+        rid = document.get("researcher_id")
+        if rid not in people:
+            errors.append(f"{path}: unknown researcher_id {rid!r}")
+        fid = document.get("forensics_id")
+        if fid in forensics_ids:
+            errors.append(f"{path}: duplicate forensics_id {fid!r}")
+        forensics_ids.add(fid)
+        if fid not in seen_report_ids:
+            errors.append(f"{path}: forensics_id {fid!r} has no matching report")
+        if rid in reports and fid is None:
+            errors.append(f"{path}: missing forensics_id")
+
+    for path in sorted((root / "data" / "forensics").glob("*/image-similarity.json")):
+        try:
+            similarity = read_json(path)
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f"{path}: cannot read JSON ({exc})")
+            continue
+        for err in validate(similarity, similarity_schema):
+            errors.append(f"{path}: {err}")
+        for fid in (similarity.get("signals_by_paper") or {}):
+            if fid not in forensics_ids:
+                errors.append(f"{path}: signals_by_paper references unknown {fid!r}")
+
+    flags_path = root / "data" / "lists" / "forensics-flags.json"
+    if flags_path.exists():
+        try:
+            flags = read_json(flags_path)
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f"{flags_path}: cannot read JSON ({exc})")
+            flags = None
+        if isinstance(flags, dict):
+            for err in validate(flags, flags_schema):
+                errors.append(f"{flags_path}: {err}")
+            for entry in flags.get("entries", []):
+                rid = entry.get("researcher_id")
+                if rid not in people:
+                    errors.append(f"{flags_path}: unknown researcher {rid!r}")
+                papers = entry.get("papers", [])
+                if entry.get("papers_flagged") != len(papers):
+                    errors.append(
+                        f"{flags_path}: {rid} papers_flagged does not match papers length"
+                    )
+                counts = Counter(
+                    signal
+                    for paper in papers
+                    for signal in paper.get("signals", [])
+                )
+                if entry.get("signals") != dict(sorted(counts.items())):
+                    errors.append(
+                        f"{flags_path}: {rid} signal counts do not match its papers"
+                    )
+                for paper in papers:
+                    if paper.get("forensics_id") not in forensics_ids:
+                        errors.append(
+                            f"{flags_path}: {rid} references unknown forensics "
+                            f"{paper.get('forensics_id')!r}"
+                        )
+                    if paper.get("forensics_id") not in seen_report_ids:
+                        errors.append(
+                            f"{flags_path}: {rid} references unknown report "
+                            f"{paper.get('forensics_id')!r}"
+                        )
 
     return errors

@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "forensics-flags.schema.json",
+  "title": "Machine triage flags for human review",
+  "type": "object",
+  "required": [
+    "schema_version", "institution_id", "generated_at", "generator",
+    "coverage", "status_note", "method", "entries"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"type": "string"},
+    "institution_id": {"type": "string"},
+    "generated_at": {"type": "string"},
+    "generator": {"type": "string"},
+    "coverage": {
+      "type": "object",
+      "required": ["papers_scanned", "papers_in_scope", "complete"],
+      "additionalProperties": false,
+      "properties": {
+        "papers_scanned": {"type": "integer", "minimum": 0},
+        "papers_in_scope": {"type": "integer", "minimum": 0},
+        "complete": {"type": "boolean"}
+      }
+    },
+    "status_note": {"type": "string"},
+    "method": {"type": "object", "additionalProperties": true},
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "researcher_id", "name_en", "name_zh", "status",
+          "review_priority", "papers_checked", "papers_flagged",
+          "signals", "papers"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "researcher_id": {"type": "string", "minLength": 1},
+          "name_en": {"type": ["string", "null"]},
+          "name_zh": {"type": ["string", "null"]},
+          "status": {"type": "string"},
+          "review_priority": {
+            "type": "string",
+            "enum": ["info", "low", "medium", "high"]
+          },
+          "papers_checked": {"type": "integer", "minimum": 0},
+          "papers_flagged": {"type": "integer", "minimum": 0},
+          "signals": {
+            "type": "object",
+            "additionalProperties": {"type": "integer", "minimum": 0}
+          },
+          "papers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "forensics_id", "doi", "title", "journal", "year",
+                "review_priority", "signals", "forensics_file"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "forensics_id": {"type": "string"},
+                "doi": {"type": ["string", "null"]},
+                "title": {"type": ["string", "null"]},
+                "journal": {"type": ["string", "null"]},
+                "year": {"type": ["integer", "null"]},
+                "review_priority": {"type": "string"},
+                "signals": {"type": "array", "items": {"type": "string"}},
+                "forensics_file": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

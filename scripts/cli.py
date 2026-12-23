@@ -26,6 +26,7 @@ def _load_local_secrets() -> None:
 
 from paperaudit import __version__
 from paperaudit.audit import audit_researcher, build_summary
+from paperaudit.forensics import build_forensics_outputs, run_forensics
 from paperaudit.http import DEFAULT_UA, HttpClient
 from paperaudit.lists import load_lists
 from paperaudit.openalex import resolve_author
@@ -193,6 +194,31 @@ def cmd_one(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_forensics(args: argparse.Namespace) -> int:
+    stats = run_forensics(
+        Path(args.root),
+        _client(args),
+        researcher_ids=args.researcher,
+        dois=args.doi,
+        limit=args.limit,
+        include_figures=not args.no_figures,
+        include_supplements=not args.no_supplements,
+        max_figures=args.max_figures,
+        max_bytes=int(args.max_mb * 1024 * 1024),
+        workers=args.workers,
+        force=args.force,
+        progress=True,
+    )
+    print(json.dumps(stats, ensure_ascii=False))
+    return 0
+
+
+def cmd_forensics_report(args: argparse.Namespace) -> int:
+    stats = build_forensics_outputs(Path(args.root))
+    print(json.dumps(stats, ensure_ascii=False))
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="paperaudit",
@@ -251,6 +277,26 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("doi")
     p.add_argument("--no-links", action="store_true")
     p.set_defaults(func=cmd_one)
+
+    p = sub.add_parser(
+        "forensics",
+        help="triage figures, supplementary spreadsheets and formulas",
+    )
+    p.add_argument("--researcher", action="append")
+    p.add_argument("--doi", action="append")
+    p.add_argument("--limit", type=int)
+    p.add_argument("--workers", type=int, default=4)
+    p.add_argument("--max-figures", type=int, default=40)
+    p.add_argument("--max-mb", type=float, default=60)
+    p.add_argument("--no-figures", action="store_true")
+    p.add_argument("--no-supplements", action="store_true")
+    p.add_argument("--force", action="store_true")
+    p.set_defaults(func=cmd_forensics)
+
+    sub.add_parser(
+        "forensics-report",
+        help="compare figures across papers and write forensics-flags.json",
+    ).set_defaults(func=cmd_forensics_report)
     return parser
 
 

@@ -33,6 +33,14 @@ class FetchError(RuntimeError):
         self.status = status
 
 
+class PayloadTooLarge(FetchError):
+    """Raised when a response exceeds an explicitly requested size limit."""
+
+    def __init__(self, message: str, limit: int):
+        super().__init__(message)
+        self.limit = limit
+
+
 def _error_detail(exc: urllib.error.HTTPError) -> str:
     """Return a short, single-line excerpt of an HTTP error body."""
     try:
@@ -115,11 +123,17 @@ class HttpClient:
         cache: bool = True,
         retries: int = 2,
         accept: str | None = None,
+        max_bytes: int | None = None,
     ) -> bytes:
         cache_path = self._cache_path(url) if cache else None
         if cache_path is not None:
             cached = self._cache_read(cache_path)
             if cached is not None:
+                if max_bytes is not None and len(cached) > max_bytes:
+                    raise PayloadTooLarge(
+                        f"cached response for {url} exceeds {max_bytes} bytes",
+                        limit=max_bytes,
+                    )
                 return cached
 
         hdrs = {
@@ -136,12 +150,38 @@ class HttpClient:
             req = urllib.request.Request(url, headers=hdrs)
             try:
                 with urllib.request.urlopen(req, timeout=self.timeout) as resp:
-                    data = resp.read()
+                    length = (resp.headers.get("Content-Length") or "").strip()
+                    if (
+                        max_bytes is not None
+                        and length.isdigit()
+                        and int(length) > max_bytes
+                    ):
+                        raise PayloadTooLarge(
+                            f"response for {url} ({length} bytes) exceeds {max_bytes}",
+                            limit=max_bytes,
+                        )
+                    data = (
+                        resp.read(max_bytes + 1)
+                        if max_bytes is not None
+                        else resp.read()
+                    )
+                    if max_bytes is not None and len(data) > max_bytes:
+                        raise PayloadTooLarge(
+                            f"response for {url} exceeds {max_bytes} bytes",
+                            limit=max_bytes,
+                        )
                     if "gzip" in (resp.headers.get("Content-Encoding") or "").lower():
                         data = gzip.decompress(data)
+                        if max_bytes is not None and len(data) > max_bytes:
+                            raise PayloadTooLarge(
+                                f"decompressed response for {url} exceeds {max_bytes} bytes",
+                                limit=max_bytes,
+                            )
                     if cache_path is not None:
                         self._cache_write(cache_path, data)
                     return data
+            except PayloadTooLarge:
+                raise
             except urllib.error.HTTPError as exc:
                 last_error = exc
                 status = exc.code
