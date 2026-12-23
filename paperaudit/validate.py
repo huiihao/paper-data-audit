@@ -231,8 +231,8 @@ def validate_repository(root: Path | str) -> list[str]:
             errors.append(f"{path}: unknown researcher_id {rid!r}")
             continue
         person_reports = reports.get(rid, [])
-        counts = Counter(r.get("paper_status") for r in person_reports)
         target = [r for r in person_reports if not r.get("is_review_article")]
+        counts = Counter(r.get("paper_status") for r in target)
         expected = {
             "reports_total": len(person_reports),
             "target_papers": len(target),

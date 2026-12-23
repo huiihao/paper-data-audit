@@ -202,10 +202,13 @@ class SummaryTests(unittest.TestCase):
             report_with_status("verified_public"),
             report_with_status("controlled_access"),
             report_with_status("not_applicable"),
+            report_with_status("not_applicable", is_review=True),
         ]
         summary = build_summary(RESEARCHER, reports, works_total=5)
         self.assertEqual(summary["status"], "transparent")
         self.assertEqual(summary["target_papers"], 3)
+        self.assertEqual(summary["review_papers"], 1)
+        self.assertEqual(summary["not_applicable"], 1)
 
     def test_any_needs_review_wins(self):
         reports = [

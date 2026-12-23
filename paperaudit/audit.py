@@ -279,9 +279,9 @@ def build_summary(
     works_total: int,
 ) -> dict[str, Any]:
     target = [r for r in reports if not r.get("is_review_article")]
-    counts = Counter(r["paper_status"] for r in reports)
+    counts = Counter(r["paper_status"] for r in target)
     target_statuses = [r["paper_status"] for r in target]
-    signal_counts = Counter(s for r in reports for s in r.get("signals", []))
+    signal_counts = Counter(s for r in target for s in r.get("signals", []))
     if any(r.get("is_retracted") for r in reports):
         status = "official_action"
     elif not target:
