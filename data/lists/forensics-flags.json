@@ -1,23 +1,24 @@
 {
   "schema_version": "1.0",
   "institution_id": "westlake-university",
-  "generated_at": "2026-12-23T10:45:22Z",
+  "generated_at": "2026-12-23T10:48:51Z",
   "generator": "paper-data-audit forensics",
   "coverage": {
-    "papers_scanned": 16,
+    "papers_scanned": 20,
     "papers_in_scope": 312,
     "complete": false,
     "scanned_by_researcher": {
       "westlake-anping-zeng": 6,
       "westlake-bing-zhang": 1,
       "westlake-bo-li": 2,
-      "westlake-bobo-dang": 3,
+      "westlake-bobo-dang": 4,
       "westlake-dan-ma": 2,
       "westlake-danyang-he": 1,
-      "westlake-duanqing-pei": 1
+      "westlake-duanqing-pei": 3,
+      "westlake-enzhi-shen": 1
     }
   },
-  "status_note": "Machine triage signals only; not a finding of misconduct. Based on 16 of 312 non-review target papers scanned; incomplete coverage is not evidence of clean or problematic data. Human review with an evidence bundle is required before any public watchlist entry.",
+  "status_note": "Machine triage signals only; not a finding of misconduct. Based on 20 of 312 non-review target papers scanned; incomplete coverage is not evidence of clean or problematic data. Human review with an evidence bundle is required before any public watchlist entry.",
   "method": {
     "image_hash": "SHA-256 exact; pHash/dHash near-duplicate triage",
     "supplement_checks": "XLSX/XLSM formulas, hidden sheets/rows/columns, external links, macros and numeric structure"

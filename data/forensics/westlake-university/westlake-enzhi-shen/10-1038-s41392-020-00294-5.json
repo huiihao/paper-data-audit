@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-enzhi-shen::https://openalex.org/W3083719554",
+  "researcher_id": "westlake-enzhi-shen",
+  "researcher_name_en": "Enzhi Shen",
+  "researcher_name_zh": "申恩志",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41392-020-00294-5",
+  "openalex_work_id": "https://openalex.org/W3083719554",
+  "title": "How mammalian piRNAs instruct de novo DNA methylation of transposons",
+  "journal": "Signal Transduction and Targeted Therapy",
+  "year": 2020,
+  "article_url": "https://www.nature.com/articles/s41392-020-00294-5",
+  "checked_at": "2026-12-23T10:46:25Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 1,
+    "figures_fetched": 1,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41392-020-00294-5/MediaObjects/41392_2020_294_Fig1_HTML.png",
+        "filename": "41392_2020_294_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "acdcef5a6cbd58cacd2bfd10f1e553def75000274467f7203de03ab1e0065155",
+        "bytes": 259709,
+        "width": 1200,
+        "height": 868,
+        "dhash": "74bcb664b4bd3c7d",
+        "phash": "b2b4a14ef131d1b1",
+        "detail_stddev": 39.577,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "no_supplements",
+    "files_found": 0,
+    "files_inspected": 0,
+    "files_skipped": 0,
+    "files_failed": 0,
+    "files": [],
+    "signals": [],
+    "notes": []
+  },
+  "signals": [],
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

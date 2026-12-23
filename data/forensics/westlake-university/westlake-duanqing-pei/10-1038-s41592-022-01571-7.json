@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-duanqing-pei::https://openalex.org/W4287510371",
+  "researcher_id": "westlake-duanqing-pei",
+  "researcher_name_en": "Duanqing Pei",
+  "researcher_name_zh": "裴端卿",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41592-022-01571-7",
+  "openalex_work_id": "https://openalex.org/W4287510371",
+  "title": "Why it is important to study human–monkey embryonic chimeras in a dish",
+  "journal": "Nature Methods",
+  "year": 2022,
+  "article_url": "https://www.nature.com/articles/s41592-022-01571-7",
+  "checked_at": "2026-12-23T10:45:48Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 1,
+    "figures_fetched": 1,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41592-022-01571-7/MediaObjects/41592_2022_1571_Fig1_HTML.png",
+        "filename": "41592_2022_1571_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "61beb18fde0538811269f4e2f86bd3af0066a6e98daaf44b5118927e6c265613",
+        "bytes": 28054,
+        "width": 312,
+        "height": 134,
+        "dhash": "b8969e4c4c96166e",
+        "phash": "8fc7f44e8066b232",
+        "detail_stddev": 26.684,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "no_supplements",
+    "files_found": 0,
+    "files_inspected": 0,
+    "files_skipped": 0,
+    "files_failed": 0,
+    "files": [],
+    "signals": [],
+    "notes": []
+  },
+  "signals": [],
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

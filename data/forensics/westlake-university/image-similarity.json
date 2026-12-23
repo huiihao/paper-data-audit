@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "institution_id": "westlake-university",
-  "generated_at": "2026-12-23T10:45:22Z",
+  "generated_at": "2026-12-23T10:48:51Z",
   "generator": "paper-data-audit forensics",
   "method": {
     "image_hash": "SHA-256 exact bytes; 64-bit pHash (DCT) and 64-bit dHash when Pillow is available",
@@ -13,8 +13,8 @@
       "min_detail_stddev": 5.0
     }
   },
-  "figures_considered": 154,
-  "figures_hashed": 154,
+  "figures_considered": 169,
+  "figures_hashed": 169,
   "exact_groups": [],
   "exact_groups_cross_paper": 0,
   "near_pairs_total": 0,
@@ -39,8 +39,8 @@
       "near_pairs": 0
     },
     "westlake-bobo-dang": {
-      "figures": 34,
-      "papers": 3,
+      "figures": 38,
+      "papers": 4,
       "exact_groups": 0,
       "near_pairs": 0
     },
@@ -57,7 +57,13 @@
       "near_pairs": 0
     },
     "westlake-duanqing-pei": {
-      "figures": 0,
+      "figures": 10,
+      "papers": 3,
+      "exact_groups": 0,
+      "near_pairs": 0
+    },
+    "westlake-enzhi-shen": {
+      "figures": 1,
       "papers": 1,
       "exact_groups": 0,
       "near_pairs": 0
@@ -175,6 +181,16 @@
       "review_priority": "info",
       "cross_paper_signals": []
     },
+    "westlake-bobo-dang::https://openalex.org/W4212988061": {
+      "researcher_id": "westlake-bobo-dang",
+      "doi": "10.1038/s42003-022-03082-9",
+      "title": "Precise control of embolic stroke with magnetized red blood cells in mice",
+      "signals": [
+        "supplement_formula_present"
+      ],
+      "review_priority": "info",
+      "cross_paper_signals": []
+    },
     "westlake-dan-ma::https://openalex.org/W3081133783": {
       "researcher_id": "westlake-dan-ma",
       "doi": "10.1038/s41586-020-2646-5",
@@ -210,6 +226,30 @@
       "researcher_id": "westlake-duanqing-pei",
       "doi": "10.1038/d41586-025-02016-9",
       "title": "Human embryo research: how to move towards a 28-day limit",
+      "signals": [],
+      "review_priority": "info",
+      "cross_paper_signals": []
+    },
+    "westlake-duanqing-pei::https://openalex.org/W3135900624": {
+      "researcher_id": "westlake-duanqing-pei",
+      "doi": "10.1038/s41586-021-03313-9",
+      "title": "The RNA m6A reader YTHDC1 silences retrotransposons and guards ES cell identity",
+      "signals": [],
+      "review_priority": "info",
+      "cross_paper_signals": []
+    },
+    "westlake-duanqing-pei::https://openalex.org/W4287510371": {
+      "researcher_id": "westlake-duanqing-pei",
+      "doi": "10.1038/s41592-022-01571-7",
+      "title": "Why it is important to study human–monkey embryonic chimeras in a dish",
+      "signals": [],
+      "review_priority": "info",
+      "cross_paper_signals": []
+    },
+    "westlake-enzhi-shen::https://openalex.org/W3083719554": {
+      "researcher_id": "westlake-enzhi-shen",
+      "doi": "10.1038/s41392-020-00294-5",
+      "title": "How mammalian piRNAs instruct de novo DNA methylation of transposons",
       "signals": [],
       "review_priority": "info",
       "cross_paper_signals": []
