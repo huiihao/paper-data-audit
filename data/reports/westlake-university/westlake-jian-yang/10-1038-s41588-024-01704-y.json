@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jian-yang::https://openalex.org/W4396532040",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41588-024-01704-y",
+  "openalex_work_id": "https://openalex.org/W4396532040",
+  "title": "Leveraging functional genomic annotations and genome coverage to improve polygenic prediction of complex traits within and between ancestries",
+  "journal": "Nature Genetics",
+  "issn": [
+    "1061-4036",
+    "1546-1718"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41588-024-01704-y",
+  "data_availability": {
+    "present": true,
+    "statement": "The UKB data, UK10K and LifeLines are available through formal application to the UKB ( http://www.ukbiobank.ac.uk ), UK10K ( https://www.uk10k.org/data_access.html ) and LifeLines ( https://www.lifelines.nl/researcher/how-to-apply ). The summary data and PGS weights from SBayesRC for the 28 approximately independent UKB traits can be found at https://cnsgenomics.com/software/gctb/#Download . All the other datasets used in this study are available in the public domain, including the 1000 Genomes Project ( https://www.internationalgenome.org/data/) , FinnGen ( https://www.finngen.fi/en/access_results ; version R8), BBJ ( https://biobankjp.org/en/ ) and PAGE ( https://www.ebi.ac.uk/gwas/publications/31217584 ).",
+    "code_statement": "SBayesRC is implemented in a R package at https://github.com/zhilizheng/SBayesRC and a publicly available software GCTB at https://cnsgenomics.com/software/gctb/#Download . A combined source code (both R package and GCTB) is also available at https://doi.org/10.5281/zenodo.10416921 .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41588-024-01704-y",
+    "classification": "unclear",
+    "repositories": [],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [],
+    "generic_resource_links": [
+      "https://www.ebi.ac.uk/gwas/publications/31217584"
+    ],
+    "all_links": [
+      "http://www.ukbiobank.ac.uk",
+      "https://www.uk10k.org/data_access.html",
+      "https://www.lifelines.nl/researcher/how-to-apply",
+      "https://cnsgenomics.com/software/gctb/",
+      "https://www.internationalgenome.org/data/",
+      "https://www.finngen.fi/en/access_results",
+      "https://biobankjp.org/en/",
+      "https://www.ebi.ac.uk/gwas/publications/31217584"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "statement_unclear"
+  ],
+  "paper_status": "needs_review",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:47Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4396532040"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41588-024-01704-y"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jing-huang::https://openalex.org/W4413257852",
+  "researcher_id": "westlake-jing-huang",
+  "researcher_name_en": "Jing Huang",
+  "researcher_name_zh": "黄晶",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-025-62792-w",
+  "openalex_work_id": "https://openalex.org/W4413257852",
+  "title": "Structural basis for substrate recognition mechanism of human SLC26A7",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-025-62792-w",
+  "data_availability": {
+    "present": true,
+    "statement": "The cryo-EM maps have been deposited in the Electron Microscopy Data Bank (EMDB) under accession codes EMD-60662 (SLC26A7 in apo state) and EMD-60660 (SLC26A7 in iodide binding state). The atomic coordinates have been deposited in the Protein Data Bank (PDB) under accession codes 9IKX (SLC26A7 in apo state) and 9IKV (SLC26A7 in iodide binding state). The initial data and PLUMED input files required in MD simulations to reproduce the results reported in this paper are available on PLUMED-NEST , the public repository of the PLUMED consortium, as plumID:24.034. Source data are provided with this paper.",
+    "code_statement": null,
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-025-62792-w",
+    "classification": "public_repository",
+    "repositories": [
+      "PDB",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://doi.org/10.2210/pdb9IKX/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:58Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.2210/pdb9IKV/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:58Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "https://www.ebi.ac.uk/pdbe/entry/emdb/EMD-60662",
+      "https://www.ebi.ac.uk/pdbe/entry/emdb/EMD-60660"
+    ],
+    "all_links": [
+      "https://www.ebi.ac.uk/pdbe/entry/emdb/EMD-60662",
+      "https://www.ebi.ac.uk/pdbe/entry/emdb/EMD-60660",
+      "https://doi.org/10.2210/pdb9IKX/pdb",
+      "https://doi.org/10.2210/pdb9IKV/pdb",
+      "http://www.plumed-nest.org",
+      "https://www.nature.com/articles/s41467-025-62792-w"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:01Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4413257852"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-025-62792-w"
+    }
+  ]
+}

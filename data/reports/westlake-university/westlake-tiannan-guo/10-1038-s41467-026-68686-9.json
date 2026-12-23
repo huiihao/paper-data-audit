@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-tiannan-guo::https://openalex.org/W7125446382",
+  "researcher_id": "westlake-tiannan-guo",
+  "researcher_name_en": "Tiannan Guo",
+  "researcher_name_zh": "郭天南",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-026-68686-9",
+  "openalex_work_id": "https://openalex.org/W7125446382",
+  "title": "ProteoAutoNet: high-throughput co-eluted protein analysis with robotics and machine learning",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-026-68686-9",
+  "data_availability": {
+    "present": true,
+    "statement": "The proteomics data, the spectral library, and sample information generated in this study have been deposited in PRIDE under the accession number PXD059608 . The remaining data are available within the Article, Supplementary Data files or Source Data file. Source data are providd with this paper. Source data are provided with this paper.",
+    "code_statement": "The computational framework ProteoAutoNet, including R and Python scripts and visualized files, is publicly available at: https://github.com/guomics-lab/ProteoAutoNet . The code and example files that were used in this study are publicly available on Zenodo at https://doi.org/10.5281/zenodo.18217457 .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-026-68686-9",
+    "classification": "public_repository",
+    "repositories": [
+      "PRIDE"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "PXD059608"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD059608",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:36Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD059608"
+    ],
+    "all_links": [
+      "http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD059608",
+      "https://www.nature.com/articles/s41467-026-68686-9",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD059608"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:38Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7125446382"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-026-68686-9"
+    }
+  ]
+}

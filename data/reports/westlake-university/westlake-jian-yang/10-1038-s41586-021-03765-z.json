@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jian-yang::https://openalex.org/W3187545772",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41586-021-03765-z",
+  "openalex_work_id": "https://openalex.org/W3187545772",
+  "title": "Phantom epistasis between unlinked loci",
+  "journal": "Nature",
+  "issn": [
+    "0028-0836",
+    "1476-4687"
+  ],
+  "year": 2021,
+  "work_type": "letter",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "green",
+  "landing_page_url": "https://doi.org/10.1038/s41586-021-03765-z",
+  "data_availability": {
+    "present": true,
+    "statement": "The gene expression data used to generate the original H2014 paper is available at the Gene Expression Omnibus (GEO) under accession code GSE53195 . The ALSPAC genotype data can be accessed via http://www.bristol.ac.uk/alspac/ . This study makes use of data from dbGaP (accessions phs000428.v1.p1) and EGA (accessions EGAS00001000108 and EGAS00001000090) (see Supplementary Information for a full list of acknowledgements to these datasets).",
+    "code_statement": "Code is available at: https://github.com/explodecomputer/eqtl-2d .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41586-021-03765-z",
+    "classification": "controlled_access",
+    "repositories": [
+      "GEO",
+      "dbGaP",
+      "EGA",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE53195",
+      "EGAS00001000108",
+      "EGAS00001000090",
+      "phs000428"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53195",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:53Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53195",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:53Z",
+        "error": null
+      },
+      {
+        "url": "https://ega-archive.org/studies/EGAS00001000108",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:53Z",
+        "error": null
+      },
+      {
+        "url": "https://ega-archive.org/studies/EGAS00001000090",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:53Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000428",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:56Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53195",
+      "http://www.bristol.ac.uk/alspac/",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53195",
+      "https://ega-archive.org/studies/EGAS00001000108",
+      "https://ega-archive.org/studies/EGAS00001000090",
+      "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000428"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "controlled_access"
+  ],
+  "paper_status": "controlled_access",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:01Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W3187545772"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41586-021-03765-z"
+    }
+  ]
+}

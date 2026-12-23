@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jian-yang::https://openalex.org/W4293068541",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41588-022-01154-4",
+  "openalex_work_id": "https://openalex.org/W4293068541",
+  "title": "Genetic control of RNA splicing and its distinct role in complex trait variation",
+  "journal": "Nature Genetics",
+  "issn": [
+    "1061-4036",
+    "1546-1718"
+  ],
+  "year": 2022,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41588-022-01154-4",
+  "data_availability": {
+    "present": true,
+    "statement": "The PsychENCODE data are available at https://www.synapse.org/#!Synapse:syn4921369 . The AMP-AD data are available at https://www.synapse.org/#!Synapse:syn5550382 . The online tool for querying the sQTL and eQTL summary statistics is available at https://yanglab.westlake.edu.cn/data/brainmeta . The full summary statistics from the sQTL, eQTL, SMR and COLOC analyses are available at https://yanglab.westlake.edu.cn/pub_data.html . The GRCh37 genome assembly is available at https://www.ncbi.nlm.nih.gov/genome/guide/human . The GENCODE-v37 transcriptome reference is available at https://www.gencodegenes.org/human/release_37lift37.html . Source data are provided with this paper.",
+    "code_statement": "The computer code and documentation of THISTLE are available at https://yanglab.westlake.edu.cn/software/osca/#THISTLE , with source code available at https://github.com/jianyangqt/osca . All custom codes used to perform the data analysis relevant to this paper, including RNA-seq data cleaning, sQTL and eQTL mapping, functional enrichment analyses and SMR and COLOC analyses, are available at Zenodo 84 .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41588-022-01154-4",
+    "classification": "public_repository",
+    "repositories": [
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/genome/guide/human",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:51Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.synapse.org/",
+      "https://yanglab.westlake.edu.cn/data/brainmeta",
+      "https://yanglab.westlake.edu.cn/pub_data.html",
+      "https://www.ncbi.nlm.nih.gov/genome/guide/human",
+      "https://www.gencodegenes.org/human/release_37lift37.html",
+      "https://www.nature.com/articles/s41588-022-01154-4"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:53Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4293068541"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41588-022-01154-4"
+    }
+  ]
+}

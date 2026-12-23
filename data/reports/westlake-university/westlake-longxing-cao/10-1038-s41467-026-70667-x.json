@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-longxing-cao::https://openalex.org/W7135085147",
+  "researcher_id": "westlake-longxing-cao",
+  "researcher_name_en": "Longxing Cao",
+  "researcher_name_zh": "曹龙兴",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-026-70667-x",
+  "openalex_work_id": "https://openalex.org/W7135085147",
+  "title": "Design of miniprotein inhibitors targeting complement C9 to block membrane attack complex assembly",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-026-70667-x",
+  "data_availability": {
+    "present": true,
+    "statement": "Coordinates and structure files have been deposited to the Protein Data Bank with accession codes 9X1W (P57-M4), 9X1X (P57-M5). Full raw data including all tested models are available on zenodo.org (accession code: 18530064 ). The final sequences of the designed inhibitors optimized by partial diffusion are provided in Supplementary Data 1 . Source data is available with this paper as a Source Data file. Source data are provided with this paper.",
+    "code_statement": "The code used to generate the scaffolds of mini-protein binders in this study has been previously published 35 and is publicly available on GitHub at https://github.com/RosettaCommons/RFdiffusion , under BSD 3-Clause License. The code used to sequence design and complex structure generation has been previously published 56 and is publicly available on GitHub at https://github.com/nrbennet/dl_binder_design , under MIT License (for the main codebase) and Apache-2.0 License (for AlphaFold2 module). The code we developed has been uploaded to Zenodo with https://doi.org/10.5281/zenodo.18530064 , under BSD 3-Clause License.",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-026-70667-x",
+    "classification": "public_repository",
+    "repositories": [
+      "Zenodo",
+      "PDB",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "Zenodo"
+    ],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://doi.org/10.2210/pdb9X1W/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:12Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.2210/pdb9X1X/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:12Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.18530064",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-23T08:16:12Z",
+        "error": "HTTP 403"
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://doi.org/10.2210/pdb9X1W/pdb",
+      "https://doi.org/10.2210/pdb9X1X/pdb",
+      "https://doi.org/10.5281/zenodo.18530064",
+      "https://www.nature.com/articles/s41467-026-70667-x"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified",
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:16Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7135085147"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-026-70667-x"
+    }
+  ]
+}

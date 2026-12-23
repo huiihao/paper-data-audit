@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jianyang-zeng::https://openalex.org/W4412707941",
+  "researcher_id": "westlake-jianyang-zeng",
+  "researcher_name_en": "Jianyang Zeng",
+  "researcher_name_zh": "曾坚阳",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41587-025-02725-6",
+  "openalex_work_id": "https://openalex.org/W4412707941",
+  "title": "Single-cell polygenic risk scores dissect cellular and molecular heterogeneity of complex human diseases",
+  "journal": "Nature Biotechnology",
+  "issn": [
+    "0733-222X",
+    "1087-0156",
+    "1546-1696",
+    "2331-3684"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41587-025-02725-6",
+  "data_availability": {
+    "present": true,
+    "statement": "The PBMC multiome dataset is available from 10x Genomics ( https://support.10xgenomics.com/single-cell-multiome-atac-gex/datasets/1.0.0/pbmc_granulocyte_sorted_10k ). The single-cell multiome data (snRNA-seq and snATAC-seq coassay) of the human left ventricle and lung are publicly accessible through ENCODE 4 ( https://www.encodeproject.org/single-cell/?type=Experiment&assay_slims=Single+cell&status=released ). All other scATAC-seq datasets were obtained from their original publications 33 , 35 . The WGS data used in simulation are available from a previous study 23 . Individual-level genotype–phenotype data for T2D and AD were sourced from the UKBB. The WGS and iPS cell RNA-seq data for HCM are available from a previous study 27 . The COVID-19 WGS and clinical data are available upon request from the corresponding authors (P.S.T. and M.P.S.); these data are not publicly available because of US Government and Department of VA restrictions relating to participant privacy and consent. The independent target cohorts for T2D, HCM and AD are accessible through the European Genome-Phenome Archive ( EGAD00001002247 ), UKBB and ADNI ( https://adni.loni.usc.edu/data-samples/adni-data/ ), respectively. The HCM snRNA-seq dataset was obtained from a previous study 101 . All GWAS summary statistics data were acquired from their original publications 22 , 29 , 30 , 31 . The GTEx and islet eQTL datasets were downloaded from the eQTL catalog ( https://www.ebi.ac.uk/eqtl/ ). Other eQTL and caQTL datasets were obtained from their original publications 60 , 85 , 88 , 164 . The reference human genomes (hg19 and hg38) are available online ( https://hgdownload.soe.ucsc.edu/downloads.html#human ).",
+    "code_statement": "The source code and tutorial for scPRS are available from GitHub ( https://github.com/szhang1112/scPRS ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41587-025-02725-6",
+    "classification": "controlled_access",
+    "repositories": [
+      "EGA"
+    ],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": true,
+    "links": [],
+    "generic_resource_links": [
+      "https://www.ebi.ac.uk/eqtl/"
+    ],
+    "all_links": [
+      "https://support.10xgenomics.com/single-cell-multiome-atac-gex/datasets/1.0.0/pbmc_granulocyte_sorted_10k",
+      "https://www.encodeproject.org/single-cell/?type=Experiment&assay_slims=Single+cell&status=released",
+      "https://www.nature.com/articles/s41587-025-02725-6",
+      "https://ega-archive.org/datasets/EGAD00001002247",
+      "https://adni.loni.usc.edu/data-samples/adni-data/",
+      "https://www.ebi.ac.uk/eqtl/",
+      "https://hgdownload.soe.ucsc.edu/downloads.html"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "controlled_access"
+  ],
+  "paper_status": "controlled_access",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:45Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4412707941"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41587-025-02725-6"
+    }
+  ]
+}

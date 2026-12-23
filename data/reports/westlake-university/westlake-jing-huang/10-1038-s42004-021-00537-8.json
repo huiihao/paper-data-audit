@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jing-huang::https://openalex.org/W3170893836",
+  "researcher_id": "westlake-jing-huang",
+  "researcher_name_en": "Jing Huang",
+  "researcher_name_zh": "黄晶",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s42004-021-00537-8",
+  "openalex_work_id": "https://openalex.org/W3170893836",
+  "title": "Validating the CHARMM36m protein force field with LJ-PME reveals altered hydrogen bonding dynamics under elevated pressures",
+  "journal": "Communications Chemistry",
+  "issn": [
+    "2399-3669"
+  ],
+  "year": 2021,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s42004-021-00537-8",
+  "data_availability": {
+    "present": true,
+    "statement": "The CHARMM topology (ubi.psf) and coordinate (ubi.crd) and the input of OpenMM (run.py) which can reproduce the systems in different p–T conditions were pushed on GitHub ( https://github.com/youxu0/ubiquitin-inputs ).",
+    "code_statement": "Scripts and codes are made available on GitHub ( https://github.com/youxu0/ubiquitin-inputs ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s42004-021-00537-8",
+    "classification": "public_repository",
+    "repositories": [
+      "linked repository"
+    ],
+    "code_repositories": [
+      "GitHub"
+    ],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://github.com/youxu0/ubiquitin-inputs",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:01Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://github.com/youxu0/ubiquitin-inputs"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:03Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W3170893836"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s42004-021-00537-8"
+    }
+  ]
+}

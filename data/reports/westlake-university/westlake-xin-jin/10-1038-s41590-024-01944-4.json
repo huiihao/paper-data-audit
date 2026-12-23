@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-xin-jin::https://openalex.org/W4402459554",
+  "researcher_id": "westlake-xin-jin",
+  "researcher_name_en": "Xin Jin",
+  "researcher_name_zh": "金鑫",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41590-024-01944-4",
+  "openalex_work_id": "https://openalex.org/W4402459554",
+  "title": "An IGHG1 variant exhibits polarized prevalence and confers enhanced IgG1 antibody responses against life-threatening organisms",
+  "journal": "Nature Immunology",
+  "issn": [
+    "1529-2908",
+    "1529-2916"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "green",
+  "landing_page_url": "https://doi.org/10.1038/s41590-024-01944-4",
+  "data_availability": {
+    "present": true,
+    "statement": "Single-nucleotide polymorphisms were collected from the International Genome Sample Resource ( https://www.internationalgenome.org/ ). COVID-19 cohort sequencing data have been deposited in the China National Genebank Sequence Archive ( https://db.cngb.org/cnsa ). PBMC bulk RNA-seq raw data of patients with COVID-19 with corresponding clinical information were obtained from the European Bioinformatics Institute (EBI) with accession number ERP127339 . PBMC protein abundance data from patients with COVID-19 were obtained from the EBI ProteomeXchange Consortium via the PRIDE partner repository (dataset identifier PXD024674 ). The hg19 reference genome is accessible at https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.13/ . Data supporting the findings of this study are available and provided as an independent file. Further information and requests for resources and reagents should be first directed to the lead contact, W.L. ([redacted-email]). Source data are provided with this paper.",
+    "code_statement": "Custom scripts necessary to reproduce the transcriptome and proteome analyses of samples from patients with SARS-CoV-2 infection are available via Zenodo at https://doi.org/10.5281/zenodo.7478801 (ref. 62 ).",
+    "redacted": true,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41590-024-01944-4",
+    "classification": "public_repository",
+    "repositories": [
+      "CNGB",
+      "PRIDE"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "PXD024674"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD024674",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:41Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "https://db.cngb.org/cnsa",
+      "https://www.ebi.ac.uk/ena/data/view/ERP127339",
+      "http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD024674",
+      "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.13/"
+    ],
+    "all_links": [
+      "https://www.internationalgenome.org/",
+      "https://db.cngb.org/cnsa",
+      "https://www.ebi.ac.uk/ena/data/view/ERP127339",
+      "http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD024674",
+      "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.13/",
+      "https://www.nature.com/articles/s41590-024-01944-4",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD024674"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:43Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4402459554"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41590-024-01944-4"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jing-huang::https://openalex.org/W7138849221",
+  "researcher_id": "westlake-jing-huang",
+  "researcher_name_en": "Jing Huang",
+  "researcher_name_zh": "黄晶",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41594-026-01753-3",
+  "openalex_work_id": "https://openalex.org/W7138849221",
+  "title": "Improving the efficiency of high-fidelity Cas9 by enhancing PAM-distal interactions",
+  "journal": "Nature Structural & Molecular Biology",
+  "issn": [
+    "1545-9985",
+    "1545-9993"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "green",
+  "landing_page_url": "https://doi.org/10.1038/s41594-026-01753-3",
+  "data_availability": {
+    "present": true,
+    "statement": "NGS data are available from Gene Expression Omnibus, accession no. GSE279806 . Cryo-EM maps and models are available from Electron Microscopy Data Bank (EMDB) and Protein Data Bank (PDB) with the following accession nos.: EMD- 62055 and PDB 9K4D for the 20-nt main map, EMD- 65730 and PDB 9W7Q for 20-nt class A, EMD- 65732 and PDB 9W7T for 20-nt class B, EMD- 65733 and PDB 9W7U for 20-nt class C, EMD- 65734 and PDB 9W7V for 20-nt class D, EMD- 65827 and PDB 9WAW for 20-nt class E, EMD- 62054 and PDB 9K4C for the 22-nt main map, EMD- 65771 and PDB 9W9D for 22-nt class A, EMD- 65809 and PDB 9WA9 for 22-nt class B, EMD- 65810 and PDB 9WAA for 22-nt class C, EMD- 62056 and PDB 9K4E for mis22-nt class A, EMD- 62057 and PDB 9K4F for mis22-nt class B and EMD- 62059 and PDB 9K4H for mis22-nt class C. Plasmid data are available from WeKwikGene, accession numbers 002156 and 002157 . Source data are provided with this paper.",
+    "code_statement": "Code is available at https://github.com/LijiaMALab/SuperFi-AIdit/tree/main .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41594-026-01753-3",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "PDB",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE279806"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279806",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:52Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.2210/pdb9K4D/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:52Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.2210/pdb9W7Q/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:52Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.2210/pdb9W7T/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:52Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.2210/pdb9W7U/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:55Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.2210/pdb9W7V/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:56Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-62055",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-65730",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-65732",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-65733",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-65734",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-65827",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-62054",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-65771",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-65809",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-65810",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-62056",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-62057",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-62059"
+    ],
+    "all_links": [
+      "http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279806",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-62055",
+      "https://doi.org/10.2210/pdb9K4D/pdb",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-65730",
+      "https://doi.org/10.2210/pdb9W7Q/pdb",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-65732",
+      "https://doi.org/10.2210/pdb9W7T/pdb",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-65733",
+      "https://doi.org/10.2210/pdb9W7U/pdb",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-65734",
+      "https://doi.org/10.2210/pdb9W7V/pdb",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-65827",
+      "https://doi.org/10.2210/pdb9WAW/pdb",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-62054",
+      "https://doi.org/10.2210/pdb9K4C/pdb",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-65771",
+      "https://doi.org/10.2210/pdb9W9D/pdb",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-65809",
+      "https://doi.org/10.2210/pdb9WA9/pdb",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-65810",
+      "https://doi.org/10.2210/pdb9WAA/pdb",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-62056",
+      "https://doi.org/10.2210/pdb9K4E/pdb",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-62057",
+      "https://doi.org/10.2210/pdb9K4F/pdb",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-62059",
+      "https://doi.org/10.2210/pdb9K4H/pdb",
+      "https://wekwikgene.wllsb.edu.cn/plasmids/0002156",
+      "https://wekwikgene.wllsb.edu.cn/plasmids/0002157",
+      "https://www.nature.com/articles/s41594-026-01753-3",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279806"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:58Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7138849221"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41594-026-01753-3"
+    }
+  ]
+}

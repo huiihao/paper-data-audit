@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-duanqing-pei::https://openalex.org/W3173809978",
+  "researcher_id": "westlake-duanqing-pei",
+  "researcher_name_en": "Duanqing Pei",
+  "researcher_name_zh": "裴端卿",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-021-24373-5",
+  "openalex_work_id": "https://openalex.org/W3173809978",
+  "title": "SS18 regulates pluripotent-somatic transition through phase separation",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2021,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-021-24373-5",
+  "data_availability": {
+    "present": true,
+    "statement": "The RNA-Seq, ChIP-seq data have been deposited in the Gene Expression Omnibus database under the accession code GSE135451 . The mass spectrometry proteomics data have been deposited to the ProteomeXchange Consortium ( http://proteomecentral.proteomexchange.org ) via the iProX partner repository 45 with the dataset identifier PXD026208 . Source data are provided with this paper. The source data underlying Figs. 1e, 2d, f, 3c, d, 4c, 5b, 6c, d and Supplementary Figs. 1d , g , 2b, d, f, 3c–e, 4c, e–g, 6e, 7b, c, f, g are provided as a Source Data file. Supplementary Data 1 and 2 are primers used in this study. The Cas9 screen data and IP-MS data are provided in Supplementary Data 3 and 4 , respectively. The authors declare that all data supporting the findings of this study are available within the article and its supplementary information files or from the corresponding author upon reasonable request. Source data are provided with this paper.",
+    "code_statement": null,
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-021-24373-5",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "PRIDE",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE135451",
+      "PXD026208"
+    ],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135451",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:38Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD026208",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:38Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "http://proteomecentral.proteomexchange.org",
+      "http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD026208"
+    ],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135451",
+      "http://proteomecentral.proteomexchange.org",
+      "https://www.nature.com/articles/s41467-021-24373-5",
+      "http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD026208",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD026208"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "partial_on_request_clause"
+  ],
+  "paper_status": "needs_review",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:42Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W3173809978"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-021-24373-5"
+    }
+  ]
+}

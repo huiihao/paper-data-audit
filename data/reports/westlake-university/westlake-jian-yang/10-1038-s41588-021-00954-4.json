@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jian-yang::https://openalex.org/W3210382439",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41588-021-00954-4",
+  "openalex_work_id": "https://openalex.org/W3210382439",
+  "title": "A generalized linear mixed model association tool for biobank-scale data",
+  "journal": "Nature Genetics",
+  "issn": [
+    "1061-4036",
+    "1546-1718"
+  ],
+  "year": 2021,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "green",
+  "landing_page_url": "https://doi.org/10.1038/s41588-021-00954-4",
+  "data_availability": {
+    "present": true,
+    "statement": "The individual-level genotype and phenotype data are available through formal application to the UKB ( http://www.ukbiobank.ac.uk ). GWAS summary statistics for the 2,989 binary traits from our analysis of the UKB data are fully available at http://fastgwa.info/ukbimpbin and the GWAS Catalog (GCP ID: GCP000224). Source data are provided with this paper.",
+    "code_statement": "FastGWA-GLMM, fastGWA-BB and ACAT-V are integrated in the GCTA software package (v.1.93.3), available at https://yanglab.westlake.edu.cn/software/gcta . The source code of GCTA v.1.93.3 is available at https://doi.org/10.5281/zenodo.5226943 , and the analysis code to produce the major results presented in the paper is available at https://doi.org/10.5281/zenodo.5501110 .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41588-021-00954-4",
+    "classification": "supplementary_only",
+    "repositories": [],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [],
+    "generic_resource_links": [],
+    "all_links": [
+      "http://www.ukbiobank.ac.uk",
+      "http://fastgwa.info/ukbimpbin",
+      "https://www.nature.com/articles/s41588-021-00954-4"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "supplementary_only"
+  ],
+  "paper_status": "supplementary_only",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:53Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W3210382439"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41588-021-00954-4"
+    }
+  ]
+}

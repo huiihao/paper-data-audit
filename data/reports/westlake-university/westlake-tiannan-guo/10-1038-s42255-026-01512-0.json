@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-tiannan-guo::https://openalex.org/W7154584087",
+  "researcher_id": "westlake-tiannan-guo",
+  "researcher_name_en": "Tiannan Guo",
+  "researcher_name_zh": "郭天南",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s42255-026-01512-0",
+  "openalex_work_id": "https://openalex.org/W7154584087",
+  "title": "Longitudinal multimorbidity trajectories shape personalized glycaemic patterns",
+  "journal": "Nature Metabolism",
+  "issn": [
+    "2522-5812"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "closed",
+  "landing_page_url": "https://doi.org/10.1038/s42255-026-01512-0",
+  "data_availability": {
+    "present": true,
+    "statement": "Raw data for serum proteomics from the GNHS cohort have been deposited in the iProX repository ( https://www.iprox.cn/page/home.html ) with dataset identifiers PXD039236 (ref. 75 ) and PXD039231 (ref. 76 ). Sex information for involved participants is publicly available at https://github.com/zhangke-Blake/Multimorbidity-Trajectory-DietaryResponse/ . Phenotypic data from the CHNS cohort are downloadable from Dataverse ( https://dataverse.unc.edu/dataverse/chns/ ). Source data are provided with this paper.",
+    "code_statement": "The analysis is primarily based on R v.4.4.2. The packages for main analysis include: Hmisc v.5.2.2, randomForest v.4.7.1.2, lmerTest v.3.1.3, igraph v.2.1.2, clusterProfiler v.4.14.4, org.Hs.eg.db v.3.20.0, mediation v.4.5.0, ppcor v.1.1, ggplot2 v.3.5.1, ggpubr v0.6.0, compositions v.2.0.8, vegan v.2.6.8 and bnlearn v.5.1. The codes for the main analysis in the study are available through an open-source GitHub repository ( https://github.com/zhangke-Blake/Multimorbidity-Trajectory-DietaryResponse/ ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s42255-026-01512-0",
+    "classification": "public_repository",
+    "repositories": [
+      "PRIDE",
+      "Dataverse",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "GitHub"
+    ],
+    "accessions": [
+      "PXD039236",
+      "PXD039231"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://github.com/zhangke-Blake/Multimorbidity-Trajectory-DietaryResponse/",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:34Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD039236",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:34Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD039231",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:34Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD039236",
+      "http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD039231"
+    ],
+    "all_links": [
+      "https://www.iprox.cn/page/home.html",
+      "http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD039236",
+      "https://www.nature.com/articles/s42255-026-01512-0",
+      "http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD039231",
+      "https://github.com/zhangke-Blake/Multimorbidity-Trajectory-DietaryResponse/",
+      "https://dataverse.unc.edu/dataverse/chns/",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD039236",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD039231"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:37Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7154584087"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s42255-026-01512-0"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jing-huang::https://openalex.org/W7129060316",
+  "researcher_id": "westlake-jing-huang",
+  "researcher_name_en": "Jing Huang",
+  "researcher_name_zh": "黄晶",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-026-69663-y",
+  "openalex_work_id": "https://openalex.org/W7129060316",
+  "title": "Deciphering DEL pocket patterns through contrastive learning",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-026-69663-y",
+  "data_availability": {
+    "present": true,
+    "statement": "The datasets generated and analyzed in this study have been deposited in the Zenodo database under [ https://doi.org/10.5281/zenodo.18033921 ]. The raw data supporting the findings of this study, including model outputs and processed datasets, are available from Zenodo under this accession code. Source data underlying all quantitative figures with manageable size are provided as individual Source data Excel files with this manuscript, including Figs. 1 , 2 , 5 and 7 , and Supplementary Figs. S1 – S4 , S9 , S12 – S13 , S15 and S17 – S19 . Due to the large scale of the datasets underlying the t-SNE visualizations (Fig. 4 and Supplementary Figs. S5 – S11 and S14 ), individual data points are not provided as Source data files; however, the full processed inputs required to reproduce these figures are available on Zenodo. Raw data related to Figs. 1 , 2 , 7 , S2 , S4 , S13 , S17 and S19 are also provided on Zenodo. PyMOL session files (.pse) used for structural visualization in Fig. 6 and Supplementary Fig. S16 are available on Zenodo as well. The BioLiP2, AlphaFill, and AF2-predicted protein structure data used in this study are publicly available from the BioLiP, AlphaFill, and AlphaFold databases at [ https://zhanggroup.org/BioLiP/ ], [ https://alphafill.eu/ ], and [ https://alphafold.ebi.ac.uk/download ], respectively. Lists of target proteins for BioLiP2, AlphaFill, and AlphaFold-predicted human proteins, as well as PDB code mappings for DEL and FDA-AD targets, are also available on Zenodo. Source data are provided with this paper.",
+    "code_statement": "All custom source code and algorithms generated in this study are publicly available at https://github.com/JingHuangLab/ErePOC , along with the processed data required to reproduce all results reported in this manuscript. There are no restrictions on access.",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-026-69663-y",
+    "classification": "public_repository",
+    "repositories": [
+      "Zenodo",
+      "PDB",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "Zenodo"
+    ],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://doi.org/10.5281/zenodo.18033921",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-23T08:15:52Z",
+        "error": "HTTP 403"
+      }
+    ],
+    "generic_resource_links": [
+      "https://alphafold.ebi.ac.uk/download"
+    ],
+    "all_links": [
+      "https://doi.org/10.5281/zenodo.18033921",
+      "https://www.nature.com/articles/s41467-026-69663-y",
+      "https://zhanggroup.org/BioLiP/",
+      "https://alphafill.eu/",
+      "https://alphafold.ebi.ac.uk/download"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified"
+  ],
+  "paper_status": "unverified",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:00Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7129060316"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-026-69663-y"
+    }
+  ]
+}

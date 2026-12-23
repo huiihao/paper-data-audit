@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-heping-xu::https://openalex.org/W4396583641",
+  "researcher_id": "westlake-heping-xu",
+  "researcher_name_en": "Heping Xu",
+  "researcher_name_zh": "徐和平",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41590-024-01831-y",
+  "openalex_work_id": "https://openalex.org/W4396583641",
+  "title": "Temporal dynamics and genomic programming of plasma cell fates",
+  "journal": "Nature Immunology",
+  "issn": [
+    "1529-2908",
+    "1529-2916"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "closed",
+  "landing_page_url": "https://doi.org/10.1038/s41590-024-01831-y",
+  "data_availability": {
+    "present": true,
+    "statement": "All FASTQ files of scRNA-seq datasets presented and used for analysis in this study are publicly available on the Gene Expression Omnibus ( GSE240813 ). Data collection and analysis were not performed blind to the conditions of the experiments. Source data are provided with this paper.",
+    "code_statement": "The R code defining the BCR clones is provided at https://github.com/kairaveet/bcr-clones/ . Other software and tools used for generation of bioinformatic analysis and plots in this study include R (3.6.3; 4.2.1), R Studio (1.4), rstatix (0.7.0), 10x Cell Ranger (3.1.0), Seurat (3.1.0; 4.1.1), ICGS2 and cellHarmony in AltAnalyze, R package CountClust (1.12.0), Monocle (2.12.0), FlowJo (0.7.1), Python (3.8.8), Plotly (4.14.3), Pandas (1.2.3; 1.2.4), Matplotlib (3.5.2), Pycircos (0.3.0), Velocyto (0.17.15), scVelo (0.2.5) and Scanpy (1.9).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41590-024-01831-y",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE240813"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE240813",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:29Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE240813",
+      "https://www.nature.com/articles/s41590-024-01831-y"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:32Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4396583641"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41590-024-01831-y"
+    }
+  ]
+}

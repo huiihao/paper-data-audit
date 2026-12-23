@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-xin-zhang::https://openalex.org/W7221578010",
+  "researcher_id": "westlake-xin-zhang",
+  "researcher_name_en": "Xin Zhang",
+  "researcher_name_zh": "张鑫",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-026-78437-5",
+  "openalex_work_id": "https://openalex.org/W7221578010",
+  "title": "Deep profiling of lysine methylation by covalent enrichment-enhanced proteomics",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-026-78437-5",
+  "data_availability": {
+    "present": true,
+    "statement": "The mass spectrometry proteomics data generated in this study have been deposited in the ProteomeXchange Consortium via the iProX partner repository under the dataset identifier PXD074072 . The corresponding iProX project is available under accession IPX0015565000 . The processed datasets supporting the analyses are provided as Supplementary Data 1 , 2 , 3 , 4 , 5 , 6 , 7 , 8 , 9 , 10 , 11 , 12 , 13 , 14 . All other data generated in this study are available in the article and supplementary files. Source data are provided with this paper.",
+    "code_statement": "The custom code used for Kme1 sequence-context and motif analyses in this study is publicly available on GitHub ( https://github.com/manqianzheng/kme1-sequence-context-and-motif-analysis ) under the MIT License. The specific version of the code used in this study (v1.0.0) has been archived on Zenodo ( https://doi.org/10.5281/zenodo.22308291 ) 72 .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-026-78437-5",
+    "classification": "public_repository",
+    "repositories": [
+      "PRIDE"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "PXD074072"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD074072",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:42Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD074072"
+    ],
+    "all_links": [
+      "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD074072",
+      "https://www.iprox.cn/page/project.html?id=IPX0015565000",
+      "https://www.nature.com/articles/s41467-026-78437-5",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD074072"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:45Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7221578010"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-026-78437-5"
+    }
+  ]
+}

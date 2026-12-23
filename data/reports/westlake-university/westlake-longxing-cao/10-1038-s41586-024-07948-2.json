@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-longxing-cao::https://openalex.org/W4402827225",
+  "researcher_id": "westlake-longxing-cao",
+  "researcher_name_en": "Longxing Cao",
+  "researcher_name_zh": "曹龙兴",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41586-024-07948-2",
+  "openalex_work_id": "https://openalex.org/W4402827225",
+  "title": "Designed endocytosis-inducing proteins degrade targets and amplify signals",
+  "journal": "Nature",
+  "issn": [
+    "0028-0836",
+    "1476-4687"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41586-024-07948-2",
+  "data_availability": {
+    "present": true,
+    "statement": "The raw data for the flow cytometry, next-generation sequencing, designed binder models and sequences are available at https://doi.org/10.5281/zenodo.11002950 (ref. 52 ). Source data are provided with this paper.",
+    "code_statement": "The Rosetta modelling suite ( https://www.rosettacommons.org ) is available to academic and non-commercial users for free. Commercial licences for the suite are also available through the University of Washington Technology Transfer Office. The source code for RIF docking is available at https://github.com/rifdock/rifdock . The source code for protein inpainting is available at https://github.com/RosettaCommons/RFDesign . The source code for ProteinMPNN is available at https://github.com/dauparas/ProteinMPNN . The scripts used in this paper for binder design applying the above codes, customized image processing and data processing are available at https://doi.org/10.5281/zenodo.11002950 (ref. 52 ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41586-024-07948-2",
+    "classification": "public_repository",
+    "repositories": [
+      "Zenodo",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "Zenodo"
+    ],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://doi.org/10.5281/zenodo.11002950",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-23T08:16:12Z",
+        "error": "HTTP 403"
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://doi.org/10.5281/zenodo.11002950",
+      "https://www.nature.com/articles/s41586-024-07948-2"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified"
+  ],
+  "paper_status": "unverified",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:16Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4402827225"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41586-024-07948-2"
+    }
+  ]
+}

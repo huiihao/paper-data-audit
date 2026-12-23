@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-duanqing-pei::https://openalex.org/W4401094090",
+  "researcher_id": "westlake-duanqing-pei",
+  "researcher_name_en": "Duanqing Pei",
+  "researcher_name_zh": "裴端卿",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-024-50144-z",
+  "openalex_work_id": "https://openalex.org/W4401094090",
+  "title": "Cell fate decision by a morphogen-transcription factor-chromatin modifier axis",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-024-50144-z",
+  "data_availability": {
+    "present": true,
+    "statement": "The scRNA-Seq, bulk RNA-Seq, ATAC-seq and Cut&Tag data have been deposited in the Gene Expression Omnibus database under the accession code GSE242851 . The mass spectrometry proteomics data have been deposited to the ProteomeXchange Consortium via the iProX partner repository 61 , 62 . with the dataset identifier PXD051433 . Source data are provided with this paper.",
+    "code_statement": null,
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-024-50144-z",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "PRIDE",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE242851",
+      "PXD051433"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE242851",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:30Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD051433",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:30Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE242851",
+      "https://www.nature.com/articles/s41467-024-50144-z",
+      "https://www.iprox.cn/page/SCV017.html?query=PXD051433",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD051433"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:32Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4401094090"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-024-50144-z"
+    }
+  ]
+}

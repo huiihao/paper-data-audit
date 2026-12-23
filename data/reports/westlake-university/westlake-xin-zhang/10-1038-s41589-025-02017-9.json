@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-xin-zhang::https://openalex.org/W4414083330",
+  "researcher_id": "westlake-xin-zhang",
+  "researcher_name_en": "Xin Zhang",
+  "researcher_name_zh": "张鑫",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41589-025-02017-9",
+  "openalex_work_id": "https://openalex.org/W4414083330",
+  "title": "Navigating condensate micropolarity to enhance small-molecule drug targeting",
+  "journal": "Nature Chemical Biology",
+  "issn": [
+    "1552-4450",
+    "1552-4469"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "green",
+  "landing_page_url": "https://doi.org/10.1038/s41589-025-02017-9",
+  "data_availability": {
+    "present": true,
+    "statement": "The data that support the findings of this study are available from the figshare platform ( https://doi.org/10.6084/m9.figshare.29459246 ) 56 . Source data are provided with this paper.",
+    "code_statement": "Code is available on GitHub and Zenodo ( https://doi.org/10.5281/zenodo.16038951 ) 57 : small-molecule drug processing and target information extraction ( https://github.com/TingtingLiGroup/CondMicroEnv/tree/main/DataProcess ), machine learning models about IDR clustering ( https://github.com/TingtingLiGroup/CondMicroEnv/tree/main/IDRPredict ) and signature similarity analysis of inhibitors and prediction of potency ( https://github.com/TingtingLiGroup/CondMicroEnv/tree/main/DrugPotency ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41589-025-02017-9",
+    "classification": "public_repository",
+    "repositories": [
+      "figshare",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.29459246",
+        "status": "reachable",
+        "http_status": 202,
+        "checked_at": "2026-12-23T08:16:42Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://doi.org/10.6084/m9.figshare.29459246",
+      "https://www.nature.com/articles/s41589-025-02017-9"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:44Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4414083330"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41589-025-02017-9"
+    }
+  ]
+}

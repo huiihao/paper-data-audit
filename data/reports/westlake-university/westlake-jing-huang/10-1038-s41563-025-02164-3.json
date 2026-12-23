@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jing-huang::https://openalex.org/W4408459591",
+  "researcher_id": "westlake-jing-huang",
+  "researcher_name_en": "Jing Huang",
+  "researcher_name_zh": "黄晶",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41563-025-02164-3",
+  "openalex_work_id": "https://openalex.org/W4408459591",
+  "title": "De novo design of self-assembling peptides with antimicrobial activity guided by deep learning",
+  "journal": "Nature Materials",
+  "issn": [
+    "1476-1122",
+    "1476-4660"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "closed",
+  "landing_page_url": "https://doi.org/10.1038/s41563-025-02164-3",
+  "data_availability": {
+    "present": true,
+    "statement": "The data that support the findings are available within the main text and the Supplementary Information and can be obtained from the corresponding authors upon request. The positive pretrained dataset was collected from the DBAASP database ( https://dbaasp.org/search ). The negative pretrained dataset was collected from the UniProt database ( http://www.uniprot.org ). Datasets and codes for the model are accessible via Science Data Bank at https://doi.org/10.57760/sciencedb.19186 (ref. 46 ). Source data are provided with this paper.",
+    "code_statement": "The TransSAFP model can be accessed via GitHub at https://github.com/LiuHuayang27/TransSAFP (ref. 47 ), which is archived at the Science Data Bank at https://doi.org/10.57760/sciencedb.19186 (ref. 46 ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41563-025-02164-3",
+    "classification": "public_repository",
+    "repositories": [
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://doi.org/10.57760/sciencedb.19186",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:56Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://dbaasp.org/search",
+      "http://www.uniprot.org",
+      "https://doi.org/10.57760/sciencedb.19186",
+      "https://www.nature.com/articles/s41563-025-02164-3"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "partial_on_request_clause"
+  ],
+  "paper_status": "needs_review",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:59Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4408459591"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41563-025-02164-3"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+name: 人工复核条目提案（watchlist）
+description: 在公开具名之前，先与维护者讨论证据是否达到门槛
+title: "[watchlist proposal] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **在获得维护者分配的 `WL-YYYY-NNNN` 编号前，请不要公开附有真人姓名的证据包或直接开 PR。**
+        本 issue 只讨论：质疑点是否具体、证据是否可核验、隐私与回应安排。
+        不要发布未公开的个人信息；不要使用“造假”等结论性指控。
+  - type: input
+    id: researcher
+    attributes:
+      label: 研究者（论文作者）与机构
+      placeholder: "英文姓名 / 机构 / 论文作者位次"
+    validations:
+      required: true
+  - type: input
+    id: doi
+    attributes:
+      label: 论文 DOI / 期刊
+      placeholder: "10.1038/..."
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: 具体、可证伪的质疑点
+      description: 指向图/表/数据/代码/声明，说明需要解释什么。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 已有证据与可复现方法
+      description: 数据来源、分析脚本、截图、哈希或复现步骤；不要粘贴未授权全文。
+    validations:
+      required: true
+  - type: textarea
+    id: counter
+    attributes:
+      label: 已做的反证检查
+      description: 是否查过更正/撤稿、补充材料、替代数据源、版本或方法差异？
+    validations:
+      required: true
+  - type: textarea
+    id: contact
+    attributes:
+      label: 作者/期刊联系与回应安排
+      description: 是否已联系、何时联系、给了多久回应时间；若未联系，说明原因。
+    validations:
+      required: true
+  - type: input
+    id: submitter
+    attributes:
+      label: 提交者公开联系方式
+      description: GitHub @handle 或其他可公开渠道；不要填私人邮箱/电话。
+    validations:
+      required: true
+  - type: textarea
+    id: coi
+    attributes:
+      label: 利益冲突与其他需要维护者知道的事
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我理解自动信号和本仓库均不构成“造假”认定，正式认定由期刊/机构/主管机关作出。
+          required: true
+        - label: 我承诺证据包不含私人信息、未授权全文或与质疑点无关的第三方资料。
+          required: true
+        - label: 我愿意按维护者要求修改措辞、补充证据或等待作者回应。
+          required: true

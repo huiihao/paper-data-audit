@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-xiaofei-gao::https://openalex.org/W4404639186",
+  "researcher_id": "westlake-xiaofei-gao",
+  "researcher_name_en": "Xiaofei Gao",
+  "researcher_name_zh": "高晓飞",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-024-54571-w",
+  "openalex_work_id": "https://openalex.org/W4404639186",
+  "title": "Lenalidomide-induced pure red cell aplasia is associated with elevated expression of MHC-I molecules on erythrocytes",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-024-54571-w",
+  "data_availability": {
+    "present": true,
+    "statement": "The data in this paper have been deposited in the Genome Sequence Archive of the National Genomics Data Center. The assigned accession number of the submission is HRA006868 . The raw data are available under controlled access due to data privacy laws related to patient consent for data sharing. The data should be used for research purposes only. According to the guidelines of GSA-human, all non-profit researchers are allowed access to the data, and the Principal Investigator of any research group can apply for the data following the guidelines at the GSA database portal ( https://ngdc.cncb.ac.cn/gsa-human/ ). The response time for access requests is approximately 8 working days. Once access has been granted, the data will be available for download within one month. The user can also contact the corresponding author directly for inquiries. The mass spectrometry proteomics data have been deposited to the ProteomeXchange Consortium ( https://proteomecentral.proteomexchange.org ) via the iProX partner repository with the dataset identifier PXD055495 . Source data are provided in this paper.",
+    "code_statement": "The R scripts used for single-cell RNA sequencing data analysis are available at https://github.com/Swiftion/single-cell-rna-seq-for-lenalidomide-induced-PRCA .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-024-54571-w",
+    "classification": "controlled_access",
+    "repositories": [
+      "GSA",
+      "PRIDE",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "PXD055495",
+      "HRA006868"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://ngdc.cncb.ac.cn/gsa-human/browse/HRA006868",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:38Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD055495",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:38Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "https://ngdc.cncb.ac.cn/gsa-human/",
+      "https://proteomecentral.proteomexchange.org"
+    ],
+    "all_links": [
+      "https://ngdc.cncb.ac.cn/gsa-human/browse/HRA006868",
+      "https://ngdc.cncb.ac.cn/gsa-human/",
+      "https://proteomecentral.proteomexchange.org",
+      "https://www.iprox.cn/page/project.html?id=IPX0009636000",
+      "https://www.nature.com/articles/s41467-024-54571-w",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD055495"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "controlled_access"
+  ],
+  "paper_status": "controlled_access",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:41Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4404639186"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-024-54571-w"
+    }
+  ]
+}

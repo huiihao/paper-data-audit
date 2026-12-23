@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-tiannan-guo::https://openalex.org/W4406668343",
+  "researcher_id": "westlake-tiannan-guo",
+  "researcher_name_en": "Tiannan Guo",
+  "researcher_name_zh": "郭天南",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-024-54871-1",
+  "openalex_work_id": "https://openalex.org/W4406668343",
+  "title": "iDIA-QC: AI-empowered data-independent acquisition mass spectrometry-based quality control",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-024-54871-1",
+  "data_availability": {
+    "present": true,
+    "statement": "iDIA-QC is developed in Python and is freely available. The latest software version is available at https://github.com/guomics-lab/iDIA-QC . The mass spectrometry raw data and spectral libraries generated and analyzed during the current study have been deposited with the ProteomeXchange Consortium via the PRIDE 51 partner repository. Specifically, the training set and retrospective dataset, which include 2638 files, have been deposited in the PRIDE under dataset identifier PXD051878 , while the prospective dataset, containing 116 files, is stored under identifier PXD055173 . Source data are provided with this paper.",
+    "code_statement": "Code relevant to data analysis in this study is available at https://github.com/guomics-lab/iDIA-QC .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-024-54871-1",
+    "classification": "public_repository",
+    "repositories": [
+      "PRIDE",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "GitHub"
+    ],
+    "accessions": [
+      "PXD051878",
+      "PXD055173"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://github.com/guomics-lab/iDIA-QC",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:42Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD051878",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:42Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD055173",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:42Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD051878",
+      "http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD055173"
+    ],
+    "all_links": [
+      "https://github.com/guomics-lab/iDIA-QC",
+      "https://www.nature.com/articles/s41467-024-54871-1",
+      "http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD051878",
+      "http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD055173",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD051878",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD055173"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:51Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4406668343"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-024-54871-1"
+    }
+  ]
+}

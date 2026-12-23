@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jian-yang::https://openalex.org/W7204665727",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-026-77304-7",
+  "openalex_work_id": "https://openalex.org/W7204665727",
+  "title": "Mapping genetic regulation of gene expression to cellular contexts identifies long non-coding RNAs associated with brain disorders",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-026-77304-7",
+  "data_availability": {
+    "present": true,
+    "statement": "The full summary statistics for PCG-ieQTLs and lncRNA-ieQTLs generated in this study are available through the Brain-ieQTL Atlas ( https://brain.hitxqtl.org.cn/Brain-ieQTLAtlas/#/) . PsychENCODE data: https://www.synapse.org/#!Synapse:syn4921369/files/ . AMP-AD data: https://www.synapse.org/#!Synapse:syn5550382 . Other publicly available datasets used in this study are listed below: Fujita et al. eQTL summary statistics: https://www.synapse.org/Synapse:syn52335807 . Haglund et al. eQTL summary statistics: https://zenodo.org/records/13343729 . MetaBrain ieQTL summary statistics: https://www.metabrain.nl . EPIGABA: https://www.synapse.org/Synapse:syn4588488 . SuperAgerEpiMap: https://www.synapse.org/#!Synapse:syn25672226 . HRS can be accessed through dbGaP under accession phs000428; GTEx can be accessed through dbGaP under accession phs000424. Source data are provided with this paper.",
+    "code_statement": "Custom scripts used in this study are available at GitHub: https://github.com/yrjia1015/Brain-ieQTL .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-026-77304-7",
+    "classification": "controlled_access",
+    "repositories": [
+      "Zenodo",
+      "dbGaP",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "Zenodo"
+    ],
+    "accessions": [
+      "phs000428",
+      "phs000424"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://zenodo.org/records/13343729",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-23T08:15:40Z",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000428",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:40Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000424",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:40Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://brain.hitxqtl.org.cn/Brain-ieQTLAtlas/",
+      "https://www.synapse.org/",
+      "https://www.synapse.org/Synapse:syn52335807",
+      "https://zenodo.org/records/13343729",
+      "https://www.metabrain.nl",
+      "https://www.synapse.org/Synapse:syn4588488",
+      "https://www.nature.com/articles/s41467-026-77304-7",
+      "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000428",
+      "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000424"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified",
+    "link_reachable",
+    "controlled_access"
+  ],
+  "paper_status": "controlled_access",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:47Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7204665727"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-026-77304-7"
+    }
+  ]
+}

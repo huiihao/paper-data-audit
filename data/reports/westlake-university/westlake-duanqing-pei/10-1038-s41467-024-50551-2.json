@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-duanqing-pei::https://openalex.org/W4400916720",
+  "researcher_id": "westlake-duanqing-pei",
+  "researcher_name_en": "Duanqing Pei",
+  "researcher_name_zh": "裴端卿",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-024-50551-2",
+  "openalex_work_id": "https://openalex.org/W4400916720",
+  "title": "Engineering mouse cell fate controller by rational design",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "http://dx.doi.org/10.1038/s41467-024-50551-2",
+  "data_availability": {
+    "present": true,
+    "statement": "The RNA-Seq, CUT&Tag, ATAC-seq data generated in this study have been deposited in the Gene Expression Omnibus database under the accession number GSE243517 . The mass spectrometry proteomics data have been deposited to the ProteomeXchange Consortium via the iProX partner repository with the dataset identifier PXD046008 . All other data generated in this study are available in the Supplementary Information or Source data file. Source data are provided with this paper.",
+    "code_statement": "The code generated in this study is available on GitHub [ https://github.com/LonlyWinter/eCR_Code ].",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-024-50551-2",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "PRIDE",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE243517",
+      "PXD046008"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243517",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:29Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD046008",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:29Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD046008"
+    ],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243517",
+      "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD046008",
+      "https://www.nature.com/articles/s41467-024-50551-2",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD046008"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:31Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4400916720"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-024-50551-2"
+    }
+  ]
+}

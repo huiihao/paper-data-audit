@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-kunliang-guan::https://openalex.org/W4386958139",
+  "researcher_id": "westlake-kunliang-guan",
+  "researcher_name_en": "Kunliang Guan",
+  "researcher_name_zh": "管坤良",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-023-41585-z",
+  "openalex_work_id": "https://openalex.org/W4386958139",
+  "title": "YAP silencing by RB1 mutation is essential for small-cell lung cancer metastasis",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2023,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-023-41585-z",
+  "data_availability": {
+    "present": true,
+    "statement": "The RNA-SEQ, ATAC-SEQ data generated in this study have been deposited in the SRA database under PRJNA752796 [ https://www.ncbi.nlm.nih.gov/bioproject/PRJNA752796/ ]. Mass spectrometry data is available in the supplementary information file labeled supplementary table 1 and supplementary table 2 . All other data supporting the findings of this study are available from the corresponding author upon reasonable request. Source data are provided with this paper.",
+    "code_statement": null,
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-023-41585-z",
+    "classification": "public_repository",
+    "repositories": [
+      "SRA",
+      "GenBank",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "PRJNA752796"
+    ],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA752796/",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:05Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA752796",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:05Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA752796/",
+      "https://www.nature.com/articles/s41467-023-41585-z",
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA752796"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "partial_on_request_clause"
+  ],
+  "paper_status": "needs_review",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:09Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4386958139"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-023-41585-z"
+    }
+  ]
+}

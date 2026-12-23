@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-shouwen-wang::https://openalex.org/W4408771477",
+  "researcher_id": "westlake-shouwen-wang",
+  "researcher_name_en": "Shou-Wen Wang",
+  "researcher_name_zh": "王寿文",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41596-025-01141-z",
+  "openalex_work_id": "https://openalex.org/W4408771477",
+  "title": "DARLIN mouse for in vivo lineage tracing at high efficiency and clonal diversity",
+  "journal": "Nature Protocols",
+  "issn": [
+    "1750-2799",
+    "1754-2189"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "green",
+  "landing_page_url": "https://doi.org/10.1038/s41596-025-01141-z",
+  "data_availability": {
+    "present": true,
+    "statement": "Raw and intermediate data associated with this tutorial can be obtained in https://zenodo.org/records/11929508 .",
+    "code_statement": "The snakemake_DARLIN package for DARLIN data processing is available at https://github.com/ShouWenWang-Lab/snakemake_DARLIN . The companion Python package for downstream analysis is available at https://github.com/ShouWenWang-Lab/MosaicLineage . A tutorial for downstream analyses written in jupyter notebooks can be found at https://github.com/ShouWenWang-Lab/DARLIN_tutorial .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41596-025-01141-z",
+    "classification": "public_repository",
+    "repositories": [
+      "Zenodo",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "Zenodo"
+    ],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://zenodo.org/records/11929508",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-23T08:16:32Z",
+        "error": "HTTP 403"
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://zenodo.org/records/11929508"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified"
+  ],
+  "paper_status": "unverified",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:34Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4408771477"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41596-025-01141-z"
+    }
+  ]
+}

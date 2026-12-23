@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-tiannan-guo::https://openalex.org/W4407683547",
+  "researcher_id": "westlake-tiannan-guo",
+  "researcher_name_en": "Tiannan Guo",
+  "researcher_name_zh": "郭天南",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41586-026-10660-y",
+  "openalex_work_id": "https://openalex.org/W4407683547",
+  "title": "Spatial distribution of the proteome in the human body and in cancers",
+  "journal": "Nature",
+  "issn": [
+    "0028-0836",
+    "1476-4687"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41586-026-10660-y",
+  "data_availability": {
+    "present": true,
+    "statement": "All of the qualitative and quantitative data that were used for analysis in this paper are openly accessible and fully available. Owing to the limits on publication length, the proteome data presented here cover some selected tissues and carcinomas only. To better visualize and present the entire database, we have built a website ( https://db.prottalks.com/ ) that supports both protein-centric and tissue-centric queries. Specifically, pairs of tissues of interest can be subjected to differential expression analysis online, and the DEPs are shown in an instant heat map. Raw data as well as corresponding metadata annotations following the Sample and Data Relationship Format (SDRF-Proteomics) standard have been deposited at the ProteomeXchange Consortium ( https://proteomecentral.proteomexchange.org ) through the iProX 93 , 94 resource (PXD077178, IPX0003578000) and the PRIDE 95 , 96 repository (PXD063370). Source data are provided with this paper.",
+    "code_statement": "The code used for bioinformatic analyses in this study is publicly available on GitHub at https://github.com/guomics-lab/TPHP .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41586-026-10660-y",
+    "classification": "public_repository",
+    "repositories": [
+      "PRIDE"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "PXD077178",
+      "PXD063370"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD077178",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:34Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD063370",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:34Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "https://proteomecentral.proteomexchange.org"
+    ],
+    "all_links": [
+      "https://db.prottalks.com/",
+      "https://proteomecentral.proteomexchange.org",
+      "https://www.nature.com/articles/s41586-026-10660-y",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD077178",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD063370"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:36Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4407683547"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41586-026-10660-y"
+    }
+  ]
+}

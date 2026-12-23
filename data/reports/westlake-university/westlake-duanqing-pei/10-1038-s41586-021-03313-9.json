@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-duanqing-pei::https://openalex.org/W3135900624",
+  "researcher_id": "westlake-duanqing-pei",
+  "researcher_name_en": "Duanqing Pei",
+  "researcher_name_zh": "裴端卿",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41586-021-03313-9",
+  "openalex_work_id": "https://openalex.org/W3135900624",
+  "title": "The RNA m6A reader YTHDC1 silences retrotransposons and guards ES cell identity",
+  "journal": "Nature",
+  "issn": [
+    "0028-0836",
+    "1476-4687"
+  ],
+  "year": 2021,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "closed",
+  "landing_page_url": "https://doi.org/10.1038/s41586-021-03313-9",
+  "data_availability": {
+    "present": true,
+    "statement": "The data supporting the conclusions of this Article, including H3K9me3–YTHDC1 ChIP–seq, m 6 A–YTHDC1 RIP-seq, ChIRP-seq, 4sUDRB-seq and RNA-seq data are available at GEO under accession GSE146467 . The m 6 A RIP-seq data were from GSE52662 19 , GSE61998 8 , GSE145315 20 and GSE133599 14 . The H3K9me3 ChIP-seq data of Setdb1 -KO mouse ES cells was obtained from the BioProject accession PRJNA544540 18 . The raw uncropped data for gels are appended in Supplementary Fig. 1 , and high-resolution images for whole-mount fluorescence imaging are available at Supplementary Fig. 2 . qPCR primers, ChIRP probes and antibodies used in this study are listed in the supplementary tables .",
+    "code_statement": null,
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41586-021-03313-9",
+    "classification": "public_repository",
+    "repositories": [
+      "SRA",
+      "GEO",
+      "GenBank",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "PRJNA544540",
+      "GSE146467",
+      "GSE52662",
+      "GSE61998",
+      "GSE145315",
+      "GSE133599"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE146467",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:38Z",
+        "error": null
+      },
+      {
+        "url": "http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52662",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:38Z",
+        "error": null
+      },
+      {
+        "url": "http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61998",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:38Z",
+        "error": null
+      },
+      {
+        "url": "http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145315",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:38Z",
+        "error": null
+      },
+      {
+        "url": "http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133599",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:39Z",
+        "error": null
+      },
+      {
+        "url": "http://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA544540",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:39Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE146467",
+      "http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52662",
+      "https://www.nature.com/articles/s41586-021-03313-9",
+      "http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61998",
+      "http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145315",
+      "http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133599",
+      "http://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA544540",
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA544540",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE146467",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52662",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61998",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145315",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133599"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:42Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W3135900624"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41586-021-03313-9"
+    }
+  ]
+}

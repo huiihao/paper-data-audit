@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "report.schema.json",
+  "title": "Paper data-availability audit report",
+  "type": "object",
+  "required": [
+    "schema_version", "report_id", "researcher_id", "doi", "title", "journal",
+    "year", "data_availability", "signals", "paper_status", "review_priority",
+    "human_review", "generated_at", "generator"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"type": "string"},
+    "report_id": {"type": "string"},
+    "researcher_id": {"type": "string"},
+    "researcher_name_en": {"type": ["string", "null"]},
+    "researcher_name_zh": {"type": ["string", "null"]},
+    "institution_id": {"type": "string"},
+    "doi": {"type": ["string", "null"]},
+    "openalex_work_id": {"type": ["string", "null"]},
+    "title": {"type": ["string", "null"]},
+    "journal": {"type": ["string", "null"]},
+    "issn": {"type": "array", "items": {"type": "string"}},
+    "year": {"type": ["integer", "null"]},
+    "work_type": {"type": ["string", "null"]},
+    "is_nature_portfolio": {"type": "boolean"},
+    "is_review_article": {"type": "boolean"},
+    "is_retracted": {"type": "boolean"},
+    "open_access": {"type": ["string", "null"]},
+    "landing_page_url": {"type": ["string", "null"]},
+    "data_availability": {
+      "type": "object",
+      "required": ["present", "statement", "classification", "links"],
+      "additionalProperties": false,
+      "properties": {
+        "present": {"type": "boolean"},
+        "statement": {"type": "string"},
+        "code_statement": {"type": ["string", "null"]},
+        "redacted": {"type": "boolean"},
+        "source": {"type": ["string", "null"]},
+        "source_url": {"type": ["string", "null"]},
+        "classification": {
+          "type": "string",
+          "enum": [
+            "public_repository", "controlled_access", "on_request",
+            "not_applicable", "supplementary_only", "unclear", "missing"
+          ]
+        },
+        "repositories": {"type": "array", "items": {"type": "string"}},
+        "code_repositories": {"type": "array", "items": {"type": "string"}},
+        "accessions": {"type": "array", "items": {"type": "string"}},
+        "on_request_clause": {"type": "boolean"},
+        "links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["url", "status", "checked_at"],
+            "additionalProperties": false,
+            "properties": {
+              "url": {"type": "string"},
+              "status": {"type": "string", "enum": ["reachable", "broken", "unverified"]},
+              "http_status": {"type": ["integer", "null"]},
+              "checked_at": {"type": "string"},
+              "error": {"type": ["string", "null"]}
+            }
+          }
+        },
+        "generic_resource_links": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "all_links": {"type": "array", "items": {"type": "string"}},
+        "retrieval_attempts": {
+          "type": "array",
+          "items": {"type": "object", "additionalProperties": true}
+        }
+      }
+    },
+    "signals": {"type": "array", "items": {"type": "string"}},
+    "paper_status": {
+      "type": "string",
+      "enum": [
+        "verified_public", "controlled_access", "not_applicable", "unverified",
+        "needs_review", "not_checked", "retracted", "supplementary_only"
+      ]
+    },
+    "review_priority": {"type": "string", "enum": ["info", "low", "medium", "high"]},
+    "human_review": {
+      "type": "object",
+      "required": ["status"],
+      "additionalProperties": false,
+      "properties": {
+        "status": {"type": "string"},
+        "reviewer": {"type": ["string", "null"]},
+        "reviewed_at": {"type": ["string", "null"]},
+        "decision": {"type": ["string", "null"]},
+        "notes": {"type": ["string", "null"]}
+      }
+    },
+    "generated_at": {"type": "string"},
+    "generator": {"type": "string"},
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "additionalProperties": true,
+        "properties": {
+          "name": {"type": "string"},
+          "url": {"type": ["string", "null"]}
+        }
+      }
+    }
+  }
+}

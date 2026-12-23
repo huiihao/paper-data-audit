@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jijie-chai::https://openalex.org/W4414084636",
+  "researcher_id": "westlake-jijie-chai",
+  "researcher_name_en": "Ji-Jie Chai",
+  "researcher_name_zh": "柴继杰",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41596-025-01249-2",
+  "openalex_work_id": "https://openalex.org/W4414084636",
+  "title": "Purifying recombinant proteins from Nicotiana benthamiana for structural studies",
+  "journal": "Nature Protocols",
+  "issn": [
+    "1750-2799",
+    "1754-2189"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "green",
+  "landing_page_url": "https://doi.org/10.1038/s41596-025-01249-2",
+  "data_availability": {
+    "present": true,
+    "statement": "The Coulomb potential maps for the Sr35 resistosome have been deposited in the EMDB under the accession codes EMD-51504 (C5 consensus refinement) and EMD-51505 (C1 local refinement). The Coulomb potential map and the atomic model of the AvrSr35 homodimer have been deposited in the EMDB under the accession code EMD-51507 , and in the Protein Data Bank (PDB) under the accession code 9GQN . The DNA CDSs used in this study can be found on Zenodo ( https://doi.org/10.5281/zenodo.15188163 ) 29 (file names annotated with _native, _nb, _sf and _sp indicate that the CDS was unaltered, codon altered for expression in N. benthamiana , codon altered for expression in S. frugiperda or contain the native signal peptide, respectively). Source data are provided with this paper.",
+    "code_statement": null,
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41596-025-01249-2",
+    "classification": "public_repository",
+    "repositories": [
+      "Zenodo",
+      "PDB",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "Zenodo"
+    ],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://doi.org/10.5281/zenodo.15188163",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-23T08:15:52Z",
+        "error": "HTTP 403"
+      }
+    ],
+    "generic_resource_links": [
+      "https://www.ebi.ac.uk/emdb/EMD-51504",
+      "https://www.ebi.ac.uk/emdb/EMD-51505",
+      "https://www.ebi.ac.uk/emdb/EMD-51507"
+    ],
+    "all_links": [
+      "https://www.ebi.ac.uk/emdb/EMD-51504",
+      "https://www.ebi.ac.uk/emdb/EMD-51505",
+      "https://www.ebi.ac.uk/emdb/EMD-51507",
+      "https://www.wwpdb.org/pdb?id=pdb_00009gqn",
+      "https://doi.org/10.5281/zenodo.15188163",
+      "https://www.nature.com/articles/s41596-025-01249-2"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified"
+  ],
+  "paper_status": "unverified",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:56Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4414084636"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41596-025-01249-2"
+    }
+  ]
+}

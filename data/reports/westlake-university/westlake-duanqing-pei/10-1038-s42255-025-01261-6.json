@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-duanqing-pei::https://openalex.org/W4409279321",
+  "researcher_id": "westlake-duanqing-pei",
+  "researcher_name_en": "Duanqing Pei",
+  "researcher_name_zh": "裴端卿",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s42255-025-01261-6",
+  "openalex_work_id": "https://openalex.org/W4409279321",
+  "title": "The mitochondrial unfolded protein response inhibits pluripotency acquisition and mesenchymal-to-epithelial transition in somatic cell reprogramming",
+  "journal": "Nature Metabolism",
+  "issn": [
+    "2522-5812"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "closed",
+  "landing_page_url": "https://doi.org/10.1038/s42255-025-01261-6",
+  "data_availability": {
+    "present": true,
+    "statement": "The data and materials that support the findings of this study are available from the corresponding author (X.L.) upon reasonable request. The RNA-seq and CUT&Tag raw data have been deposited in the Genome Sequence Archive at the Beijing Institute of Genomics Data Center at the Chinese Academy of Sciences (RNA-seq accession number: CRA014321 ; CUT&Tag accession number: CRA018794 ). The RNA-seq data for the hepatic differentiation of human ES cells are available in the GEO (accession number: GSE70741 ). All other relevant data supporting the key findings of this study are available within the article and its Supplementary Information files. Source data are provided with this paper.",
+    "code_statement": "There was no custom code used.",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s42255-025-01261-6",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "GSA",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE70741",
+      "CRA014321",
+      "CRA018794"
+    ],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70741",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:22Z",
+        "error": null
+      },
+      {
+        "url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA014321",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:22Z",
+        "error": null
+      },
+      {
+        "url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA018794",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:22Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "http://bigd.big.ac.cn/gsa/browse/CRA014321",
+      "http://bigd.big.ac.cn/gsa/browse/CRA018794",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70741",
+      "https://www.nature.com/articles/s42255-025-01261-6",
+      "https://ngdc.cncb.ac.cn/gsa/browse/CRA014321",
+      "https://ngdc.cncb.ac.cn/gsa/browse/CRA018794"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "partial_on_request_clause"
+  ],
+  "paper_status": "needs_review",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:24Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4409279321"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s42255-025-01261-6"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-heping-xu::https://openalex.org/W7155007885",
+  "researcher_id": "westlake-heping-xu",
+  "researcher_name_en": "Heping Xu",
+  "researcher_name_zh": "徐和平",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41590-026-02495-6",
+  "openalex_work_id": "https://openalex.org/W7155007885",
+  "title": "BLIMP1 shapes germinal center B cell clonal diversity by gating chromatin accessibility during light-to-dark zone transition",
+  "journal": "Nature Immunology",
+  "issn": [
+    "1529-2908",
+    "1529-2916"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41590-026-02495-6",
+  "data_availability": {
+    "present": true,
+    "statement": "All raw and processed data associated with the scRNA-seq analyses have been deposited in GEO: GSE305877 . Source data are provided with this paper.",
+    "code_statement": "The R code defining the clones and all other codes are provided at https://github.com/pitt-csi .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41590-026-02495-6",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE305877"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305877",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:29Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305877",
+      "https://www.nature.com/articles/s41590-026-02495-6"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:31Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7155007885"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41590-026-02495-6"
+    }
+  ]
+}

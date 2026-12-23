@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-tian-xu::https://openalex.org/W4390501292",
+  "researcher_id": "westlake-tian-xu",
+  "researcher_name_en": "Tian Xu",
+  "researcher_name_zh": "许田",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41593-023-01515-0",
+  "openalex_work_id": "https://openalex.org/W4390501292",
+  "title": "Synaptic-like transmission between neural axons and arteriolar smooth muscle cells drives cerebral neurovascular coupling",
+  "journal": "Nature Neuroscience",
+  "issn": [
+    "1097-6256",
+    "1546-1726"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41593-023-01515-0",
+  "data_availability": {
+    "present": true,
+    "statement": "All data generated or analyzed in the current study are included in this published article and its Supplementary Information . The raw RNA-seq data for parenchymal aSMCs (six samples: GSM7493520 – GSM7493525 ) and cerebral cortex (six samples: GSM6568826 – GSM6568831 ) conducted in this study have been uploaded to the NCBI Gene Expression Omnibus (GEO) database under accession number GSE213026 . The following publicly available datasets were used: single-cell RNA-seq database of mouse brain vasculature from the Betsholtz laboratory 23 ( https://betsholtzlab.org/VascularSingleCells/database.html ) and the GEO database under accession number GSE98816 . Bulk RNA-seq data of brain cells from Zhang et al. 71 ( http://www.brainrnaseq.org/ ) are deposited in the GEO under accession number GSE52564 . Source data are provided with this paper.",
+    "code_statement": "The arteriole diameter changes before and after optogenetic stimulations, or during stroke condition were analyzed using custom code performed in MATLAB ( https://github.com/JialabEleven/new_vessel_diameter_detection/ ) and uploaded in GitHub. The ∆ F/F 0 of calcium fluorescence intensity in vitro that is shown in Supplementary Video 4 was visualized by custom code performed using MATLAB ( https://github.com/JialabEleven/calcium_spark_adjustment/ ) uploaded in GitHub. The MATLAB (version 2019a) code of AQuA ( https://github.com/yu-lab-vt/AQuA/ ) under open source in GitHub was applied to analyze the frequency of calcium events in vivo.",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41593-023-01515-0",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE213026",
+      "GSE98816",
+      "GSE52564"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM7493520",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:33Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM7493525",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:33Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6568826",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:33Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6568831",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:33Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213026",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:34Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98816",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:35Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.nature.com/articles/s41593-023-01515-0",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM7493520",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM7493525",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6568826",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6568831",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213026",
+      "https://betsholtzlab.org/VascularSingleCells/database.html",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98816",
+      "http://www.brainrnaseq.org/",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52564"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:37Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4390501292"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41593-023-01515-0"
+    }
+  ]
+}

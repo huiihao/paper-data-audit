@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-kai-lei::https://openalex.org/W4305014070",
+  "researcher_id": "westlake-kai-lei",
+  "researcher_name_en": "Kai Lei",
+  "researcher_name_zh": "雷凯",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41588-022-01197-7",
+  "openalex_work_id": "https://openalex.org/W4305014070",
+  "title": "Deep learning of cross-species single-cell landscapes identifies conserved regulatory programs underlying cell types",
+  "journal": "Nature Genetics",
+  "issn": [
+    "1061-4036",
+    "1546-1718"
+  ],
+  "year": 2022,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "green",
+  "landing_page_url": "https://doi.org/10.1038/s41588-022-01197-7",
+  "data_availability": {
+    "present": true,
+    "statement": "Raw data files for the RNA sequencing analysis reported in this paper have been deposited in is the NCBI Gene Expression Omnibus under accession number GSE178151 . Digital expression matrices are available at https://figshare.com/s/ecc05b1051fb5678fd3e . Nvwa data can be accessed at http://bis.zju.edu.cn/nvwa/ .",
+    "code_statement": "The source code for reproducing our analysis and running and training the Nvwa models is available at GitHub ( https://github.com/JiaqiLiZju/Nvwa/ ) and Zenodo ( https://zenodo.org/record/6806748 ) (JiaqiLiZju/Nvwa: release v.1.0, 2022).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41588-022-01197-7",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "figshare",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE178151"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178151",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:03Z",
+        "error": null
+      },
+      {
+        "url": "https://figshare.com/s/ecc05b1051fb5678fd3e",
+        "status": "reachable",
+        "http_status": 202,
+        "checked_at": "2026-12-23T08:16:03Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178151",
+      "https://figshare.com/s/ecc05b1051fb5678fd3e",
+      "http://bis.zju.edu.cn/nvwa/"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:05Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4305014070"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41588-022-01197-7"
+    }
+  ]
+}

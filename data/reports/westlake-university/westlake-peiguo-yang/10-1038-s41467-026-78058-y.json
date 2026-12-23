@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-peiguo-yang::https://openalex.org/W7214464417",
+  "researcher_id": "westlake-peiguo-yang",
+  "researcher_name_en": "Peiguo Yang",
+  "researcher_name_zh": "杨培国",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-026-78058-y",
+  "openalex_work_id": "https://openalex.org/W7214464417",
+  "title": "PARP10 condensation inhibits viral replication via targeting NAD+ homeostasis",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-026-78058-y",
+  "data_availability": {
+    "present": true,
+    "statement": "The RNA sequencing data are available in Genome Sequence Archive (GSA) ( https://ngdc.cncb.ac.cn/gsa/browse/CRA027841 ) of China National Center for Bioinformation with identifier CRA027841 (Bulk RNA-seq data in BMDM). The metabolomic data are available in OMIX of China National Center for Bioinformation with identifier OMIX012645. The cryo-EM maps were deposited in the Electron Microscopy Data Bank with accession ID: EMD-65291. Source data file contains the raw numbers for graphs and boxplots, raw immunoblot images, metabolite levels and gene levels associated with this manuscript. Source data are provided with this paper.",
+    "code_statement": null,
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-026-78058-y",
+    "classification": "public_repository",
+    "repositories": [
+      "GSA",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "CRA027841"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA027841",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:16Z",
+        "error": null
+      },
+      {
+        "url": "https://ngdc.cncb.ac.cn/omix/release/OMIX012645",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:16Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://ngdc.cncb.ac.cn/gsa/browse/CRA027841",
+      "https://ngdc.cncb.ac.cn/omix/release/OMIX012645",
+      "https://www.nature.com/articles/s41467-026-78058-y"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:17Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7214464417"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-026-78058-y"
+    }
+  ]
+}

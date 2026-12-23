@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-xing-chang::https://openalex.org/W7223152200",
+  "researcher_id": "westlake-xing-chang",
+  "researcher_name_en": "Xing Chang",
+  "researcher_name_zh": "常兴",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41586-026-11205-z",
+  "openalex_work_id": "https://openalex.org/W7223152200",
+  "title": "Programmable design of functional proteins from natural language",
+  "journal": "Nature",
+  "issn": [
+    "0028-0836",
+    "1476-4687"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "green",
+  "landing_page_url": "https://doi.org/10.1038/s41586-026-11205-z",
+  "data_availability": {
+    "present": true,
+    "statement": "Protein sequences were obtained from UniProtKB/Swiss-Prot and UniProtKB/TrEMBL ( https://www.uniprot.org/ , release 2023_03). Predicted protein structures were obtained from the AlphaFold Protein Structure Database ( https://alphafold.ebi.ac.uk/ ). Functional annotations and keywords were obtained from InterPro (version 101.0; https://www.ebi.ac.uk/interpro/ ), and enzyme classification information was obtained from the ENZYME nomenclature database ( https://enzyme.expasy.org/ ). Experimentally determined protein structures used for structural comparisons were obtained from the Protein Data Bank (PDB; https://www.rcsb.org/ ). UniRef100 ( https://www.uniprot.org/help/uniref ) was used for sequence-similarity analyses. Fluorescent-protein reference information was obtained from FPbase ( https://www.fpbase.org/ ). The pretrained Pinal weights can be downloaded from https://huggingface.co/westlake-repl/Pinal . All the other data are available within the paper and the Supplementary Information . Source data are provided with this paper.",
+    "code_statement": "Pinal is open-sourced under the Apache 2.0 license. The code repository is available at GitHub ( https://github.com/westlake-repl/Denovo-Pinal ). The Pinal web server is located at http://www.denovo-pinal.com/ . The SaProt-T/O server, corresponding to the second component of Pinal, is linked from the Pinal web server and can also be accessed directly at http://113.45.254.183:9527/ . The release of large-scale training resources for generative protein design requires careful consideration of potential dual-use biosecurity risks. In developing Pinal, the large-scale structural component of the training corpus was derived from AFDB, whose released protein-structure collection does not include viral proteomes. Accordingly, Pinal was not trained or intended for viral protein design. Nevertheless, unrestricted public release of the full pretraining corpus together with the complete training pipeline could lower the barrier for adapting similar systems to sensitive biological datasets. To mitigate this risk, these full-scale training resources were provided only under confidential access for editorial and peer review assessment. Because they will not be publicly released in full, and to support transparency and reproducibility, we instead provide public access to the inference code, evaluation code, model usage instructions, trained model weights and the web server, in line with common release practices for large-scale protein foundation models such as AlphaFold 69 , 74 , ESM3 38 and ESMFold 68 . Additional information about the composition, sources, filtering strategy, and construction of the training corpus is provided in the Methods and Supplementary Information .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41586-026-11205-z",
+    "classification": "public_repository",
+    "repositories": [
+      "PDB",
+      "Hugging Face",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://huggingface.co/westlake-repl/Pinal",
+        "status": "unverified",
+        "http_status": null,
+        "checked_at": "2026-12-23T08:16:43Z",
+        "error": "URLError: <urlopen error timed out>"
+      }
+    ],
+    "generic_resource_links": [
+      "https://alphafold.ebi.ac.uk/",
+      "https://www.ebi.ac.uk/interpro/",
+      "https://www.rcsb.org/"
+    ],
+    "all_links": [
+      "https://www.uniprot.org/",
+      "https://alphafold.ebi.ac.uk/",
+      "https://www.ebi.ac.uk/interpro/",
+      "https://enzyme.expasy.org/",
+      "https://www.rcsb.org/",
+      "https://www.uniprot.org/help/uniref",
+      "https://www.fpbase.org/",
+      "https://huggingface.co/westlake-repl/Pinal",
+      "https://www.nature.com/articles/s41586-026-11205-z"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified"
+  ],
+  "paper_status": "unverified",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:17:03Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7223152200"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41586-026-11205-z"
+    }
+  ]
+}

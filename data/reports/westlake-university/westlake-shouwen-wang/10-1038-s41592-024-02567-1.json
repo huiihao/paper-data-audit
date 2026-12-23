@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-shouwen-wang::https://openalex.org/W4406443964",
+  "researcher_id": "westlake-shouwen-wang",
+  "researcher_name_en": "Shou-Wen Wang",
+  "researcher_name_zh": "王寿文",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41592-024-02567-1",
+  "openalex_work_id": "https://openalex.org/W4406443964",
+  "title": "High-resolution, noninvasive single-cell lineage tracing in mice and humans based on DNA methylation epimutations",
+  "journal": "Nature Methods",
+  "issn": [
+    "1548-7091",
+    "1548-7105"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "closed",
+  "landing_page_url": "https://doi.org/10.1038/s41592-024-02567-1",
+  "data_availability": {
+    "present": true,
+    "statement": "The sequencing data for human blood has been submitted to the Genome Sequence Archive database under the accession number HRA008624 . Other sequencing data generated in this study have been submitted to NCBI GEO, with the accession number GSE262580 . The methylation rate matrix associated with selected genomic regions for each analyzed dataset in our paper, along with each sample metadata and processed human blood dataset,is available via figshare at https://doi.org/10.6084/m9.figshare.27288630 (ref. 78 ). The accession number and analysis parameters for each analyzed dataset in this study are available in Supplementary Table 1 .",
+    "code_statement": "Scripts for data preprocessing are available at https://github.com/ShouWenWang-Lab/Preprocessing . MethylTree code is available at https://github.com/ShouWenWang-Lab/MethylTree . To reproduce our analysis, please check out our jupyter notebooks at https://github.com/ShouWenWang-Lab/MethylTree_notebooks . A web portal of MethylTree analysis is available at https://wangshouwen.lab.westlake.edu.cn/app/methylserver .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41592-024-02567-1",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "GSA",
+      "figshare",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE262580",
+      "HRA008624"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://ngdc.cncb.ac.cn/gsa-human/browse/HRA008624",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:32Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE262580",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:32Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.27288630",
+        "status": "reachable",
+        "http_status": 202,
+        "checked_at": "2026-12-23T08:16:32Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://ngdc.cncb.ac.cn/gsa-human/browse/HRA008624",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE262580",
+      "https://doi.org/10.6084/m9.figshare.27288630",
+      "https://www.nature.com/articles/s41592-024-02567-1"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:34Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4406443964"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41592-024-02567-1"
+    }
+  ]
+}

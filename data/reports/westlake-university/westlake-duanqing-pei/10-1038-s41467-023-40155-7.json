@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-duanqing-pei::https://openalex.org/W4385415305",
+  "researcher_id": "westlake-duanqing-pei",
+  "researcher_name_en": "Duanqing Pei",
+  "researcher_name_zh": "裴端卿",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-023-40155-7",
+  "openalex_work_id": "https://openalex.org/W4385415305",
+  "title": "Three-dimensional molecular architecture of mouse organogenesis",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2023,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-023-40155-7",
+  "data_availability": {
+    "present": true,
+    "statement": "The mouse organogenesis spatial transcriptomic data and corresponding section images generated in this study have been deposited in the GEO database under accession code GSE237308 and the NODE (The National Omics Data Encyclopedia) database under accession code OEP003721 and can be explored at the web portal ( http://most.ccla.ac.cn ). The MOSTA data at stage E13.5 used in this study are available in the CNGB database under accession code CNP0001543 and the processed data are available at https://db.cngb.org/stomics/mosta . The single cell dataset of heart for deconvolution analysis used in this study is available in the GEO under accession code GSE193346 , and TOME data used in this study are available under accession code GSE186068 . Source data are provided with this paper.",
+    "code_statement": "Source code for STcomm is available on github at https://github.com/gpenglab/STcomm and Zendo at https://doi.org/10.5281/zenodo.7988217 .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-023-40155-7",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "CNGB",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE237308",
+      "GSE193346",
+      "GSE186068",
+      "CNP0001543"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE237308",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:31Z",
+        "error": null
+      },
+      {
+        "url": "https://db.cngb.org/search/project/CNP0001543/",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:31Z",
+        "error": null
+      },
+      {
+        "url": "https://db.cngb.org/stomics/mosta",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:31Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193346",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:31Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE186068%5d",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:31Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE186068",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:31Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE237308",
+      "https://www.biosino.org/node/project/detail/OEP003721",
+      "http://most.ccla.ac.cn",
+      "https://db.cngb.org/search/project/CNP0001543/",
+      "https://db.cngb.org/stomics/mosta",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193346",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE186068%5d",
+      "https://www.nature.com/articles/s41467-023-40155-7",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE186068"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:34Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4385415305"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-023-40155-7"
+    }
+  ]
+}

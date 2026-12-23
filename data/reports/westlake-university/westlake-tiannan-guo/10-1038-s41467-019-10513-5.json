@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-tiannan-guo::https://openalex.org/W2948155661",
+  "researcher_id": "westlake-tiannan-guo",
+  "researcher_name_en": "Tiannan Guo",
+  "researcher_name_zh": "郭天南",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-019-10513-5",
+  "openalex_work_id": "https://openalex.org/W2948155661",
+  "title": "Comparative analysis of mRNA and protein degradation in prostate tissues indicates high stability of proteins",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2019,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-019-10513-5",
+  "data_availability": {
+    "present": true,
+    "statement": "RNA-Seq data have been deposited in the Sequence Read Archive with the BioProject number PRJNA414084 . Regarding proteomic analysis of the clinical cohort, the SWATH raw data and analyzed data as well as assay libraries are deposited to the ProteomeXchange Consortium via the PRIDE partner repository with the data set identifier PXD007841 . Regarding the benchmarking study, the SWATH raw data and analyzed data as well as assay libraries are deposited to the ProteomeXchange Consortium via the PRIDE partner repository with the data set identifier PXD013622 . The source data underlying Figs. 2 – 4 are provided as a Source Data file. A reporting summary for this Article is available as a Supplementary Information file. All other data supporting the findings of this study are available from the corresponding authors on reasonable request.",
+    "code_statement": "To allow for generic evaluation of protein degradation of sample cohorts, PIN is provided as an open-source R package at https://github.com/ProteomicsTools/PIN .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-019-10513-5",
+    "classification": "public_repository",
+    "repositories": [
+      "SRA",
+      "GenBank",
+      "PRIDE",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "PRJNA414084",
+      "PXD007841",
+      "PXD013622"
+    ],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA414084/",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:51Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD007841",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:51Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD013622",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:51Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA414084",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:51Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA414084/",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD007841",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD013622",
+      "https://www.nature.com/articles/s41467-019-10513-5",
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA414084"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "partial_on_request_clause"
+  ],
+  "paper_status": "needs_review",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:54Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W2948155661"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-019-10513-5"
+    }
+  ]
+}

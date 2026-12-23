@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-danyang-he::https://openalex.org/W3164932394",
+  "researcher_id": "westlake-danyang-he",
+  "researcher_name_en": "Danyang He",
+  "researcher_name_zh": "何丹阳",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41590-021-00936-y",
+  "openalex_work_id": "https://openalex.org/W3164932394",
+  "title": "Coupled analysis of transcriptome and BCR mutations reveals role of OXPHOS in affinity maturation",
+  "journal": "Nature Immunology",
+  "issn": [
+    "1529-2908",
+    "1529-2916"
+  ],
+  "year": 2021,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "closed",
+  "landing_page_url": "https://doi.org/10.1038/s41590-021-00936-y",
+  "data_availability": {
+    "present": true,
+    "statement": "The scRNA-seq and bulk BCR-seq data have been deposited in the Gene Expression Omnibus database under accession number GSE154634 . Source data are provided with this paper. All other data that support the findings of this study are available from the corresponding authors upon reasonable request.",
+    "code_statement": "Code used in this study is available at Github: https://github.com/chendianyu/2021_NI_scGCB/.",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41590-021-00936-y",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE154634"
+    ],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE154634",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:22Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE154634",
+      "https://www.nature.com/articles/s41590-021-00936-y"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "partial_on_request_clause"
+  ],
+  "paper_status": "needs_review",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:23Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W3164932394"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41590-021-00936-y"
+    }
+  ]
+}

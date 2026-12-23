@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jusheng-zheng::https://openalex.org/W4403629198",
+  "researcher_id": "westlake-jusheng-zheng",
+  "researcher_name_en": "Ju-Sheng Zheng",
+  "researcher_name_zh": "郑钜圣",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-024-53567-w",
+  "openalex_work_id": "https://openalex.org/W4403629198",
+  "title": "Microbiome-based correction for random errors in nutrient profiles derived from self-reported dietary assessments",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-024-53567-w",
+  "data_availability": {
+    "present": true,
+    "statement": "We only used the data collected by existing studies. Instructions for downloading sequencing data and dietary intakes analyzed in this work can be found in the literature exploring MCTS (MiCrobiome dieT Study) 31 , MLVS (Men’s Lifestyle Validation Study) 36 , 37 , and WE-MACNUTR (Westlake N-of-1 Trials for Macronutrient Intake) 39 . The processed sequencing data and dietary intakes relating to the MCTS are available for download in the supplemental material of the original publication 31 . Sequence data of MLVS have been deposited in the Sequence Read Archive under BioProject ID: PRJNA354235. The data associated with WE-MACNUTR can be shared by contacting Dr. Ju-Sheng Zheng ([redacted-email]). To facilitate the data downloading, the URLs to those datasets are also provided in our GitHub repository ( https://github.com/wt1005203/METRIC ) 52 . Source data are provided with this paper.",
+    "code_statement": "All code for simulations used in this manuscript can be found at https://github.com/wt1005203/METRIC 52 .",
+    "redacted": true,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-024-53567-w",
+    "classification": "public_repository",
+    "repositories": [
+      "SRA",
+      "GenBank",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "GitHub"
+    ],
+    "accessions": [
+      "PRJNA354235"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://github.com/wt1005203/METRIC",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:04Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA354235",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:04Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.nature.com/articles/s41467-024-53567-w",
+      "https://github.com/wt1005203/METRIC",
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA354235"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:07Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4403629198"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-024-53567-w"
+    }
+  ]
+}

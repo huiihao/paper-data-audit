@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jianyang-zeng::https://openalex.org/W4416386395",
+  "researcher_id": "westlake-jianyang-zeng",
+  "researcher_name_en": "Jianyang Zeng",
+  "researcher_name_zh": "曾坚阳",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-025-65090-7",
+  "openalex_work_id": "https://openalex.org/W4416386395",
+  "title": "High-accuracy protein complex structure modeling based on sequence-derived structure complementarity",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-025-65090-7",
+  "data_availability": {
+    "present": true,
+    "statement": "The authors declare that the data supporting the results and conclusions of this study are available within the paper and its Supplementary Information. The all datasets generated in this study have been deposited in the GitHub under accession code 616f52d ( https://github.com/iobio-zjut/DeepSCFold ) and the general repositories Zenodo under accession code No.17015295 ( https://zenodo.org/records/17015295 ) 77 . The original sources of the data are as follows: The CASP15 data including the experimental structures are available at [ https://predictioncenter.org/casp15/index.cgi ]; The antibody-antigen data from SAbDab database is available at [ https://opig.stats.ox.ac.uk/webapps/sabdab-sabpred/sabdab ]; The protein interaction data from STRING database is available at [ https://string-db.org ]. Source data are provided with this paper. The prediction results on these datasets are included in the Supplementary Data file. Source data are provided with this paper.",
+    "code_statement": "The code used to develop the model/perform the analyses and generate results in this study is publicly available and has been deposited in GitHub at ( https://github.com/iobio-zjut/DeepSCFold ), under MIT license. The specific version of the code associated with this publication is archived in Zenodo and is accessible via ( https://doi.org/10.5281/zenodo.17013108 ) 78 . The online server of DeepSCFold is publicly accessible at ( http://zhanglab-bioinf.com/DeepSCFold/ ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-025-65090-7",
+    "classification": "public_repository",
+    "repositories": [
+      "Zenodo",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "GitHub",
+      "Zenodo"
+    ],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://github.com/iobio-zjut/DeepSCFold",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:45Z",
+        "error": null
+      },
+      {
+        "url": "https://zenodo.org/records/17015295",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-23T08:15:45Z",
+        "error": "HTTP 403"
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://github.com/iobio-zjut/DeepSCFold",
+      "https://zenodo.org/records/17015295",
+      "https://www.nature.com/articles/s41467-025-65090-7",
+      "https://predictioncenter.org/casp15/index.cgi",
+      "https://opig.stats.ox.ac.uk/webapps/sabdab-sabpred/sabdab",
+      "https://string-db.org"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified",
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:48Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4416386395"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-025-65090-7"
+    }
+  ]
+}

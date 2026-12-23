@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-shouwen-wang::https://openalex.org/W7166537803",
+  "researcher_id": "westlake-shouwen-wang",
+  "researcher_name_en": "Shou-Wen Wang",
+  "researcher_name_zh": "王寿文",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41592-026-03151-5",
+  "openalex_work_id": "https://openalex.org/W7166537803",
+  "title": "Spatio-DARLIN enables robust and efficient in situ lineage tracing in mice at single-cell resolution",
+  "journal": "Nature Methods",
+  "issn": [
+    "1548-7091",
+    "1548-7105"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "closed",
+  "landing_page_url": "https://doi.org/10.1038/s41592-026-03151-5",
+  "data_availability": {
+    "present": true,
+    "statement": "The spatial transcriptomic datasets and spatial DARLIN datasets were deposited at the NCBI Gene Expression Omnibus under accession numbers GSE296896 and GSE296897 , respectively. Analysis parameters for each dataset used in this study are available in Supplementary Table 2 .",
+    "code_statement": "Scripts for data preprocessing are available at https://github.com/LLi-Lab/spatio_DARLIN .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41592-026-03151-5",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE296896",
+      "GSE296897"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296896",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:32Z",
+        "error": null
+      },
+      {
+        "url": "http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296897",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:32Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296896",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:32Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296897",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:32Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296896",
+      "http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296897",
+      "https://www.nature.com/articles/s41592-026-03151-5",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296896",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296897"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:34Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7166537803"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41592-026-03151-5"
+    }
+  ]
+}

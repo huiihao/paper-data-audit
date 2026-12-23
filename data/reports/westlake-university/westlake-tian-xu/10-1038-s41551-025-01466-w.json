@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-tian-xu::https://openalex.org/W4412708566",
+  "researcher_id": "westlake-tian-xu",
+  "researcher_name_en": "Tian Xu",
+  "researcher_name_zh": "许田",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41551-025-01466-w",
+  "openalex_work_id": "https://openalex.org/W4412708566",
+  "title": "A self-adaptive and versatile tool for eliminating multiple undesirable variations from large-scale transcriptomes",
+  "journal": "Nature Biomedical Engineering",
+  "issn": [
+    "2157-846X"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41551-025-01466-w",
+  "data_availability": {
+    "present": true,
+    "statement": "All transcriptomic datasets in this study are publicly available. RNA-seq profiles of Batch-LINCS and Batch-Quartet can be downloaded from the LINCS ( http://lincsportal.ccs.miami.edu/dcic-portal/ ) and Quartet ( http://chinese-quartet.org ) projects. The microarray of cancer cell lines can be downloaded from the GDSC project ( https://www.cancerrxgene.org/ ). RNA-seq of cancer cell lines can be downloaded from the CCLE project ( https://depmap.org/portal/ ). RNA-seq of human tumour tissues can be downloaded from the TCGA project ( https://www.cancer.gov/ccg/research/genome-sequencing/tcga ). The pre-trained models can be downloaded from Zenodo at https://zenodo.org/records/14664454 .",
+    "code_statement": "The codes of DeepAdapter, Benchmarking methods, fine-tuning steps and detailed tutorials are available in GitHub at https://github.com/mjDelta/DeepAdapter (ref. 46 ). The Python version is 3.9.21.",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41551-025-01466-w",
+    "classification": "public_repository",
+    "repositories": [
+      "Zenodo",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "Zenodo"
+    ],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://zenodo.org/records/14664454",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-23T08:16:33Z",
+        "error": "HTTP 403"
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "http://lincsportal.ccs.miami.edu/dcic-portal/",
+      "http://chinese-quartet.org",
+      "https://www.cancerrxgene.org/",
+      "https://depmap.org/portal/",
+      "https://www.cancer.gov/ccg/research/genome-sequencing/tcga",
+      "https://zenodo.org/records/14664454"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified"
+  ],
+  "paper_status": "unverified",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:35Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4412708566"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41551-025-01466-w"
+    }
+  ]
+}

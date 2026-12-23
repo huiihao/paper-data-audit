@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-feng-ju::https://openalex.org/W4409905113",
+  "researcher_id": "westlake-feng-ju",
+  "researcher_name_en": "Feng Ju",
+  "researcher_name_zh": "鞠峰",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-025-59019-3",
+  "openalex_work_id": "https://openalex.org/W4409905113",
+  "title": "Global diversity and distribution of antibiotic resistance genes in human wastewater treatment systems",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-025-59019-3",
+  "data_availability": {
+    "present": true,
+    "statement": "The DNA sequences of the 16S rRNA gene and metagenomes generated in this study have been deposited in the National Center for Biotechnology Information (NCBI) database under the project accession number PRJNA509305 . The assembled MAG sequences have been deposited in Zenodo under the. [ https://doi.org/10.5281/zenodo.14916172 ]. The source data underlying figures and Supplementary Figs. are provided as a Source Data file with this paper. The raw metagenomic sequences of metagenomic samples from other environments used in this study are available in the European Bioinformatics Institute Sequence Read Archive database (sewage: ERP015409 [ https://www.ebi.ac.uk/ena/browser/view/PRJEB13831 ], soil: ERP020652 [ https://www.ebi.ac.uk/ena/browser/view/PRJEB18701 ], gut: ERP004605 [ https://www.ebi.ac.uk/ena/browser/view/PRJEB5224 ], ocean: [ERP001736 https://www.ebi.ac.uk/ena/browser/view/PRJEB1787 ]). Source data are provided with this paper.",
+    "code_statement": "No custom algorithms or software were used to generate and analyze data. The R script for partial least squares is publicly available on GitHub at https://github.com/congminz/GWMC .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-025-59019-3",
+    "classification": "public_repository",
+    "repositories": [
+      "SRA",
+      "Zenodo",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "Zenodo"
+    ],
+    "accessions": [
+      "PRJNA509305",
+      "PRJEB13831",
+      "PRJEB18701",
+      "PRJEB5224",
+      "PRJEB1787"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA509305",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:29Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.14916172",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-23T08:15:29Z",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB13831",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:29Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB18701",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:29Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB5224",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:31Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB1787",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:31Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA509305",
+      "https://doi.org/10.5281/zenodo.14916172",
+      "https://www.ebi.ac.uk/ena/browser/view/PRJEB13831",
+      "https://www.ebi.ac.uk/ena/browser/view/PRJEB18701",
+      "https://www.ebi.ac.uk/ena/browser/view/PRJEB5224",
+      "https://www.ebi.ac.uk/ena/browser/view/PRJEB1787",
+      "https://www.nature.com/articles/s41467-025-59019-3",
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJEB13831",
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJEB18701",
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJEB5224",
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJEB1787"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified",
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:34Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4409905113"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-025-59019-3"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-tiannan-guo::https://openalex.org/W4389265304",
+  "researcher_id": "westlake-tiannan-guo",
+  "researcher_name_en": "Tiannan Guo",
+  "researcher_name_zh": "郭天南",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41597-023-02779-8",
+  "openalex_work_id": "https://openalex.org/W4389265304",
+  "title": "MultiPro: DDA-PASEF and diaPASEF acquired cell line proteomic datasets with deliberate batch effects",
+  "journal": "Scientific Data",
+  "issn": [
+    "2052-4463"
+  ],
+  "year": 2023,
+  "work_type": "data-paper",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41597-023-02779-8",
+  "data_availability": {
+    "present": true,
+    "statement": "Data Availability StatementThe R scripts for reproducing the main figures are available through the GitHub repository at https://github.com/kaipengl/batcheffectsdataset.",
+    "code_statement": null,
+    "redacted": false,
+    "source": "europepmc",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10693559/fullTextXML",
+    "classification": "public_repository",
+    "repositories": [
+      "linked repository"
+    ],
+    "code_repositories": [
+      "GitHub"
+    ],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://github.com/kaipengl/batcheffectsdataset",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:47Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://github.com/kaipengl/batcheffectsdataset"
+    ],
+    "retrieval_attempts": [
+      {
+        "url": "https://www.nature.com/articles/s41597-023-02779-8",
+        "error": "no non-empty data availability section"
+      }
+    ]
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:51Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4389265304"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10693559/fullTextXML"
+    }
+  ]
+}

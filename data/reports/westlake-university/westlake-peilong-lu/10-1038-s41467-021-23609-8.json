@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-peilong-lu::https://openalex.org/W3171620497",
+  "researcher_id": "westlake-peilong-lu",
+  "researcher_name_en": "Peilong Lu",
+  "researcher_name_zh": "卢培龙",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-021-23609-8",
+  "openalex_work_id": "https://openalex.org/W3171620497",
+  "title": "Anchor extension: a structure-guided approach to design cyclic peptides targeting enzyme active sites",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2021,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-021-23609-8",
+  "data_availability": {
+    "present": true,
+    "statement": "All the structures presented here are deposited in PDB with accession codes 6WHN, 6WHO, 6WHQ, 6WHZ, 6WI3, 6JSW. The raw data for HDAC inhibition assays (presented in Figs. 2 – 5 and Supplementary Table 2 ) are available as a supplementary data file. All relevant data are available from the authors upon request. Source data are provided with this paper.",
+    "code_statement": "Conformational sampling was done with the Rosetta simple_cycpep_predict application and peptide design was carried out with the rosetta_scripts application, both of which are included in the Rosetta software suite. The Rosetta software suite is available free of charge to academic users and can be downloaded from http://www.rosettacommons.org . Instructions and inputs for running these applications, and all other data and coding necessary to support the results and conclusion are provided in extended data files 1. Additionally, the code used for design and instructions on how to run can be found in Peptide_HDACBinders folder in our github repository ( https://github.com/ParisaH-Lab/publications.git ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-021-23609-8",
+    "classification": "public_repository",
+    "repositories": [
+      "PDB"
+    ],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": true,
+    "links": [],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.nature.com/articles/s41467-021-23609-8"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "partial_on_request_clause",
+    "no_link_to_verify"
+  ],
+  "paper_status": "unverified",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:24Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W3171620497"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-021-23609-8"
+    }
+  ]
+}

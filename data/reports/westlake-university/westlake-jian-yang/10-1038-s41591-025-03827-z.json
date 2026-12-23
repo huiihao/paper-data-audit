@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jian-yang::https://openalex.org/W4412515005",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41591-025-03827-z",
+  "openalex_work_id": "https://openalex.org/W4412515005",
+  "title": "Polygenic prediction of body mass index and obesity through the life course and across ancestries",
+  "journal": "Nature Medicine",
+  "issn": [
+    "1078-8956",
+    "1546-170X",
+    "1744-7933"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41591-025-03827-z",
+  "data_availability": {
+    "present": true,
+    "statement": "The PGS variant-level weights for the GIANT-only and GIANT+23andMe multi-ancestry PGSs are available for download through the PGS Catalog ( https://www.pgscatalog.org/ , publication ID PGP000724, score IDs PGS005198–PGS005204). The source data of the figures are provided in the supplementary tables. This research has been conducted using UKBB research under application number 1251. The UKBB genotype and phenotype data are available through the UKBB at https://www.ukbiobank.ac.uk . Pan-UKBB relatedness and ancestry determinations can be obtained via UKBB return 2442. Due to US Department of Veterans Affairs (VA) regulations and our ethics agreements, the analytic datasets used for this study are not permitted to leave the Million Veteran Program (MVP) research environment and the VA firewall. This limitation is consistent with other MVP studies based on VA data. However, the MVP data are made available to researchers with an approved VA and MVP study protocol. Information regarding access to the Bio Me Biobank is available at https://icahn.mssm.edu/research/ipm/programs/biome-biobank . For access to the Uganda GPC-UGR data, contact should be made to the director of the MRC/UVRI & LSHTM Uganda Research Unit, Entebbe, by email to [redacted-email]. The data underlying this article are available upon reasonable request to the PLCO Cancer Data Access System: https://cdas.cancer.gov/plco/ . Requests from researchers to access ALSPAC data and samples are welcomed; relevant procedures can be found at https://www.bristol.ac.uk/alspac/researchers/access/ . Data from the Diabetes Prevention Program (V9) ( https://doi.org/10.58020/3hw5-cf91 ) reported here are available for request at the NIDDK Central Repository (NIDDK-CR) website, Resources for Research (R4R) ( https://repository.niddk.nih.gov/ ). The Diabetes Prevention Program genotype data were downloaded from the dbGaP website under phs000681.v2.p1 . Researchers can access data from the primary Look AHEAD data trial on the NIDDK repository. Due to limitations specified in informed consent, the Look AHEAD genetic data are not publicly available.",
+    "code_statement": "We used publicly available software tools for all analyses. These software tools are listed in the main text and in the Methods . Of particular note, we used PRS-CS ( https://github.com/getian107/PRScs ) and PRS-CSx ( https://github.com/getian107/PRScsx ) to develop the PGSs.",
+    "redacted": true,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41591-025-03827-z",
+    "classification": "controlled_access",
+    "repositories": [
+      "dbGaP",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "phs000681"
+    ],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://doi.org/10.58020/3hw5-cf91",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:43Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000681.v2.p1",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:43Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000681",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:43Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.pgscatalog.org/",
+      "https://www.ukbiobank.ac.uk",
+      "https://icahn.mssm.edu/research/ipm/programs/biome-biobank",
+      "https://cdas.cancer.gov/plco/",
+      "https://www.bristol.ac.uk/alspac/researchers/access/",
+      "https://doi.org/10.58020/3hw5-cf91",
+      "https://repository.niddk.nih.gov/",
+      "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000681.v2.p1",
+      "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000681"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "controlled_access"
+  ],
+  "paper_status": "controlled_access",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:48Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4412515005"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41591-025-03827-z"
+    }
+  ]
+}

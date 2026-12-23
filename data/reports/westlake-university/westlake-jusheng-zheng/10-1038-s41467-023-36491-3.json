@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jusheng-zheng::https://openalex.org/W4321018008",
+  "researcher_id": "westlake-jusheng-zheng",
+  "researcher_name_en": "Ju-Sheng Zheng",
+  "researcher_name_zh": "郑钜圣",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-023-36491-3",
+  "openalex_work_id": "https://openalex.org/W4321018008",
+  "title": "Genome-wide genotype-serum proteome mapping provides insights into the cross-ancestry differences in cardiometabolic disease susceptibility",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2023,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-023-36491-3",
+  "data_availability": {
+    "present": true,
+    "statement": "An interactive web resource ( https://omics.lab.westlake.edu.cn/data/proteins ) was developed to visualize our pQTL data. The raw data for serum proteomics are available in the iProX ( https://www.iprox.cn/page/home.html ) at accession numbers PXD039236, PXD039231, and PXD038253. Other datasets generated during and/or analyzed during this study are available upon reasonable request by bona fide researchers for specified scientific purposes via contacting the corresponding authors.",
+    "code_statement": "Analysis code is available via: https://github.com/nutrition-westlake/Chinese_pQTL/blob/main/Data_analysis .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-023-36491-3",
+    "classification": "public_repository",
+    "repositories": [
+      "PRIDE"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "PXD039236",
+      "PXD039231",
+      "PXD038253"
+    ],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD039236",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:06Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD039231",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:06Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD038253",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:06Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://omics.lab.westlake.edu.cn/data/proteins",
+      "https://www.iprox.cn/page/home.html",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD039236",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD039231",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD038253"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "partial_on_request_clause"
+  ],
+  "paper_status": "needs_review",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:08Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4321018008"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-023-36491-3"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-xiaobo-li::https://openalex.org/W4400303919",
+  "researcher_id": "westlake-xiaobo-li",
+  "researcher_name_en": "Xiaobo Li",
+  "researcher_name_zh": "李小波",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-024-49991-7",
+  "openalex_work_id": "https://openalex.org/W4400303919",
+  "title": "A rapid aureochrome opto-switch enables diatom acclimation to dynamic light",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-024-49991-7",
+  "data_availability": {
+    "present": true,
+    "statement": "All generated and analyzed data from this study are included in the main figures, Supplementary Information, or have been uploaded to public repositories. All unique materials are readily available from the corresponding author on request. RNA sequencing data generated in this study have been deposited in the NCBI database under accession code. The accession number of sequence Read Archive (SRA) data are SAMN34393917, SAMN34393918, SAMN34393919 (for WT in growth light), SAMN34393932, SAMN34393933, SAMN34393934 (for aureo1c-1 in growth light), SAMN34393911, SAMN34393912, SAMN34393913 (for WT in high red light), SAMN34393926, SAMN34393927, SAMN34393928 (for aureo1c-1 in high red light), SAMN34393914, SAMN34393915, SAMN34393916 (for WT in high white light), SAMN34393929, SAMN34393930, SAMN34393931 (for aureo1c-1 in high white light), SAMN34393905, SAMN34393906, SAMN34393907 (for WT in high blue light 1), SAMN34393920, SAMN34393921, SAMN34393922 (for aureo1c-1 in high blue light 1), SAMN34393908, SAMN34393909, SAMN34393910 (for WT in high blue light 2), SAMN34393923, SAMN34393924, SAMN34393925 (for aureo1c-1 in high blue light 2). Accession numbers for each individual transcriptome are also provided in Supplementary Data 3 . The mass spectrometry proteomics data have been deposited to the ProteomeXchange Consortium via the PRIDE 127 partner repository with the dataset identifier PXD045342 for Phaeodactylum tricornutum , PXD045344 for Chlamydomonas reinhardtii carried out in TAP medium, and PXD050435 for Chlamydomonas reinhardtii carried out in HS medium. The DAP-seq data used in this study are available in the NCBI database under accession code SAMN37389769 (incubating AUREO1c-GST fusion protein with DNA in vitro) and SAMN37389768 (incubating GST protein with DNA in vitro, control). Source data are provided with this paper.",
+    "code_statement": null,
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-024-49991-7",
+    "classification": "public_repository",
+    "repositories": [
+      "SRA",
+      "PRIDE"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "PXD045342",
+      "PXD045344",
+      "PXD050435"
+    ],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD045342",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:37Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD045344",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:37Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD050435",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:37Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.nature.com/articles/s41467-024-49991-7",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD045342",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD045344",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD050435"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "partial_on_request_clause"
+  ],
+  "paper_status": "needs_review",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:41Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4400303919"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-024-49991-7"
+    }
+  ]
+}

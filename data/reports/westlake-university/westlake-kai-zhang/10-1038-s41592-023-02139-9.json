@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-kai-zhang::https://openalex.org/W4390669311",
+  "researcher_id": "westlake-kai-zhang",
+  "researcher_name_en": "Kai Zhang",
+  "researcher_name_zh": "张垲",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41592-023-02139-9",
+  "openalex_work_id": "https://openalex.org/W4390669311",
+  "title": "A fast, scalable and versatile tool for analysis of single-cell omics data",
+  "journal": "Nature Methods",
+  "issn": [
+    "1548-7091",
+    "1548-7105"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41592-023-02139-9",
+  "data_availability": {
+    "present": true,
+    "statement": "We processed various public scATAC-seq datasets for our benchmarking analysis, with the datasets listed in Table 1 . These include: 10x Genomics scATAC-seq data for brain (5,000 cells) and PBMCs (10,000 cells), datasets from Chen et al., Ma et al. and Yao et al., available at http://ftp.cbi.pku.edu.cn/pub/glue-download/ ; Buenrostro et al. and synthetic scATAC-seq datasets, accessible on GitHub at https://github.com/pinellolab/scATAC-benchmarking/ ; human PBMC data from the Gene Expression Omnibus (GEO; GSE194122 ); human cerebral cortex data from GSE162170 (GEO); data from both human and mouse primary motor cortex, available from GSE229169 (GEO). Additionally, we utilized scHi-C datasets downloaded from Google Drive at 18 https://drive.google.com/drive/u/0/folders/1j7ffz96kv_Ft3hicu2DRBmfcje0RA1sc/ and scRNA-seq datasets obtained through the ‘DuoClustering2018’ R package, which can be found on Bioconductor. Our study also includes single-cell multiome data for human PBMCs, downloaded from 10x Genomics at https://www.10xgenomics.com/resources/datasets/pbmc-from-a-healthy-donor-granulocytes-removed-through-cell-sorting-10-k-1-standard-2-0-0/ , as well as Paired-Tag data in mouse frontal cortex from GSE224560 (GEO). All the processed datasets generated in our study are made available as Anndata objects and can be accessed at https://osf.io/hfs2v/ . Source data are provided with this paper.",
+    "code_statement": "The source code of SnapATAC2 can be accessed at https://github.com/kaizhang/SnapATAC2/ . The source code for reproducing the benchmarks in this project can be accessed at https://github.com/kaizhang/single-cell-benchmark/ .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41592-023-02139-9",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "OSF",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "GitHub"
+    ],
+    "accessions": [
+      "GSE194122",
+      "GSE162170",
+      "GSE229169",
+      "GSE224560"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://github.com/pinellolab/scATAC-benchmarking",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:04Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE194122",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:04Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162170",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:04Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE229169",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:04Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE224560",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:05Z",
+        "error": null
+      },
+      {
+        "url": "https://osf.io/hfs2v/",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:06Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.nature.com/articles/s41592-023-02139-9",
+      "http://ftp.cbi.pku.edu.cn/pub/glue-download/",
+      "https://github.com/pinellolab/scATAC-benchmarking",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE194122",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162170",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE229169",
+      "https://drive.google.com/drive/u/0/folders/1j7ffz96kv_Ft3hicu2DRBmfcje0RA1sc/",
+      "https://www.10xgenomics.com/resources/datasets/pbmc-from-a-healthy-donor-granulocytes-removed-through-cell-sorting-10-k-1-standard-2-0-0",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE224560",
+      "https://osf.io/hfs2v/"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:08Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4390669311"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41592-023-02139-9"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-dan-ma::https://openalex.org/W4407722307",
+  "researcher_id": "westlake-dan-ma",
+  "researcher_name_en": "Dan Ma",
+  "researcher_name_zh": "马丹",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41586-025-08598-8",
+  "openalex_work_id": "https://openalex.org/W4407722307",
+  "title": "De novo design of transmembrane fluorescence-activating proteins",
+  "journal": "Nature",
+  "issn": [
+    "0028-0836",
+    "1476-4687"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "closed",
+  "landing_page_url": "https://doi.org/10.1038/s41586-025-08598-8",
+  "data_availability": {
+    "present": true,
+    "statement": "The crystal structure models have been deposited in the Protein Data Bank (accession codes 8W6F and 8W6E ). The cryo-EM maps have been deposited in the Electron Microscopy Data Bank under the accession code EMD-60929 , and the associated model has been deposited in the Research Collaboratory for Structural Bioinformatics Protein Data Bank under the accession code 9IVK . All data are available in the paper or in the Supplementary Information . Source data are provided with this paper.",
+    "code_statement": "Design models and all relevant scripts are available via Zenodo at https://doi.org/10.5281/zenodo.14196857 (ref. 63 ). Rosetta Modeling Suite 2019.47.61047 ( https://www.rosettacommons.org/ ) is available to academic and non-commercial users for free. The source code for RIF docking is available via GitHub at https://github.com/rifdock/rifdock . ColabFold is available via GitHub at https://github.com/sokrypton/ColabFold . ColabDesign is available via GitHub at https://github.com/sokrypton/ColabDesign . AF2 weights can be downloaded from https://storage.googleapis.com/alphafold/alphafold_params_2022-12-06.tar . Source data are provided with this paper.",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41586-025-08598-8",
+    "classification": "public_repository",
+    "repositories": [
+      "PDB",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://doi.org/10.2210/pdb8W6F/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:22Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.2210/pdb8W6E/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:22Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.2210/pdb9IVK/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:22Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-60929"
+    ],
+    "all_links": [
+      "https://doi.org/10.2210/pdb8W6F/pdb",
+      "https://doi.org/10.2210/pdb8W6E/pdb",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-60929",
+      "https://doi.org/10.2210/pdb9IVK/pdb",
+      "https://www.nature.com/articles/s41586-025-08598-8"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:26Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4407722307"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41586-025-08598-8"
+    }
+  ]
+}

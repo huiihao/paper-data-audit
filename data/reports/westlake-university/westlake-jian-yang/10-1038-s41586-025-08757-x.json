@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jian-yang::https://openalex.org/W4408613778",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41586-025-08757-x",
+  "openalex_work_id": "https://openalex.org/W4408613778",
+  "title": "Spatially resolved mapping of cells associated with human complex traits",
+  "journal": "Nature",
+  "issn": [
+    "0028-0836",
+    "1476-4687"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41586-025-08757-x",
+  "data_availability": {
+    "present": true,
+    "statement": "This study used GWAS summary statistics for 110 traits, as summarized in Supplementary Table 1 . The mouse embryonic and brain ST data are available at China National GeneBank DataBase (CNGBdb) under accession CNP0001543 . The human embryonic ST data are available at The National Genomics Data Center (NGDC) Genome Sequence Archive (GSA) under accession HRA005567 . The mouse brain MERFISH ST data are available at https://cellxgene.cziscience.com/collections/0cca8620-8dee-45d0-aef5-23f032a5cf09 . The macaque cortical ST data are available at CNGBdb under accession CNP0002035 . The human DLPFC ST data are available at https://research.libd.org/globus/ . The scRNA-seq data from human and mouse are available at: https://cellxgene.cziscience.com/ . The reference LD data, generated from 1KGP3, are available at ftp://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/2013050. The LDSC baseline functional annotations are available at https://data.broadinstitute.org/alkesgroup/LDSCORE . The DrugBank database is available at https://go.drugbank.com/releases/latest . The Drug Repurposing Hub database (version of 24 March 2020) is available at https://repo-hub.broadinstitute.org/repurposing#download-data . The human, mouse, and macaque reference genome data are available at https://nov2020.archive.ensembl.org/index.html . The gsMap results for different traits and ST datasets can be visualized and downloaded at https://yanglab.westlake.edu.cn/gsmap/home . Source data are provided with this paper.",
+    "code_statement": "The source code for gsMap is available on GitHub ( https://github.com/JianYang-Lab/gsMap ) and Zenodo ( https://doi.org/10.5281/zenodo.14744887 (ref. 87 )).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41586-025-08757-x",
+    "classification": "public_repository",
+    "repositories": [
+      "GSA",
+      "CNGB",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "CNP0001543",
+      "HRA005567",
+      "CNP0002035"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://db.cngb.org/search/project/CNP0001543/",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:45Z",
+        "error": null
+      },
+      {
+        "url": "https://ngdc.cncb.ac.cn/gsa-human/browse/HRA005567",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:45Z",
+        "error": null
+      },
+      {
+        "url": "https://db.cngb.org/search/project/CNP0002035/",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:45Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.nature.com/articles/s41586-025-08757-x",
+      "https://db.cngb.org/search/project/CNP0001543/",
+      "https://ngdc.cncb.ac.cn/gsa-human/browse/HRA005567",
+      "https://cellxgene.cziscience.com/collections/0cca8620-8dee-45d0-aef5-23f032a5cf09",
+      "https://db.cngb.org/search/project/CNP0002035/",
+      "https://research.libd.org/globus/",
+      "https://cellxgene.cziscience.com/",
+      "https://data.broadinstitute.org/alkesgroup/LDSCORE",
+      "https://go.drugbank.com/releases/latest",
+      "https://repo-hub.broadinstitute.org/repurposing",
+      "https://nov2020.archive.ensembl.org/index.html",
+      "https://yanglab.westlake.edu.cn/gsmap/home"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:46Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4408613778"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41586-025-08757-x"
+    }
+  ]
+}

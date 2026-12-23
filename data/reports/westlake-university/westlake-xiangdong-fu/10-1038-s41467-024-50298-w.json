@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-xiangdong-fu::https://openalex.org/W4400725044",
+  "researcher_id": "westlake-xiangdong-fu",
+  "researcher_name_en": "Xiang-Dong Fu",
+  "researcher_name_zh": "付向东",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-024-50298-w",
+  "openalex_work_id": "https://openalex.org/W4400725044",
+  "title": "Cockayne Syndrome Linked to Elevated R-Loops Induced by Stalled RNA Polymerase II during Transcription Elongation",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-024-50298-w",
+  "data_availability": {
+    "present": true,
+    "statement": "The raw data FASTQ files and processed bigwig files have been deposited in or obtained from NCBI GEO database under the accession numbers GSE149760 , GSE122736 , GSE175792 , and GSE226204 . Additionally, the brain organoid data was downloaded at: https://www.mdpi.com/article/10.3390/cells13070591/s1 .",
+    "code_statement": null,
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-024-50298-w",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE149760",
+      "GSE122736",
+      "GSE175792",
+      "GSE226204"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149760",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:35Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE122736",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:35Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175792",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:35Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226204",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:35Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149760",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE122736",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175792",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226204",
+      "https://www.mdpi.com/article/10.3390/cells13070591/s1"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:37Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4400725044"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-024-50298-w"
+    }
+  ]
+}

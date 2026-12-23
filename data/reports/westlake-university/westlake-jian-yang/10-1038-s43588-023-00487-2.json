@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jian-yang::https://openalex.org/W4384197803",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s43588-023-00487-2",
+  "openalex_work_id": "https://openalex.org/W4384197803",
+  "title": "Mixed model-based deconvolution of cell-state abundances (MeDuSA) along a one-dimensional trajectory",
+  "journal": "Nature Computational Science",
+  "issn": [
+    "2662-8457"
+  ],
+  "year": 2023,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s43588-023-00487-2",
+  "data_availability": {
+    "present": true,
+    "statement": "All the scRNA-seq, scATAC-seq and bulk RNA-seq data used in this study are available in the public domain with the relevant information summarized in Supplementary Tables 1 and 2 . The GTEx genotype data is available at https://gtexportal.org/home/protectedDataAccess . The GTEx eQTLs summary data is available at https://gtexportal.org/home/datasets . The csd-eQTLs summary data is available at https://doi.org/10.5281/zenodo.8018006 ref. 67 . The GRCh38 genome is available at https://www.ncbi.nlm.nih.gov/projects/genome/guide/human . The GENECODE-v38 transcriptome reference is available at https://www.gencodegenes.org/human . Source data for Figs. 2 – 6 and Extended Data Figs. 1 – 5 are available with this paper.",
+    "code_statement": "The source code of MeDuSA is available at https://github.com/LeonSong1995/MeDuSA ref. 68 .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s43588-023-00487-2",
+    "classification": "public_repository",
+    "repositories": [
+      "Zenodo",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "Zenodo"
+    ],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://doi.org/10.5281/zenodo.8018006",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-23T08:15:48Z",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/projects/genome/guide/human",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:48Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.nature.com/articles/s43588-023-00487-2",
+      "https://gtexportal.org/home/protectedDataAccess",
+      "https://gtexportal.org/home/datasets",
+      "https://doi.org/10.5281/zenodo.8018006",
+      "https://www.ncbi.nlm.nih.gov/projects/genome/guide/human",
+      "https://www.gencodegenes.org/human"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified",
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:53Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4384197803"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s43588-023-00487-2"
+    }
+  ]
+}

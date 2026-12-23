@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-qi-hu::https://openalex.org/W4409383186",
+  "researcher_id": "westlake-qi-hu",
+  "researcher_name_en": "Qi Hu",
+  "researcher_name_zh": "胡奇",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-025-58887-z",
+  "openalex_work_id": "https://openalex.org/W4409383186",
+  "title": "Molecular determinants for the association of human hormone-sensitive lipase with lipid droplets",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-025-58887-z",
+  "data_availability": {
+    "present": true,
+    "statement": "The cryo-EM structure of human HSL has been deposited in the Protein Data Bank ( www.rcsb.org ) with the accession code 8ZVQ . The cryo-EM map has been deposited in the Electron Microscopy Data Bank with the accession code EMD-60512 . All other data are available in the manuscript or the supplementary materials. The crystal structure of the carboxylesterase EST2 ( PDB: 1QZ3 ) was used for structural analysis in this study. Mass spectrometry proteomics data are available in PRIDE with the dataset identifier PXD062014 . Source data are provided with this paper.",
+    "code_statement": null,
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-025-58887-z",
+    "classification": "public_repository",
+    "repositories": [
+      "PRIDE",
+      "PDB",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "PXD062014"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "http://doi.org/10.2210/pdb8ZVQ/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:24Z",
+        "error": null
+      },
+      {
+        "url": "http://doi.org/10.2210/pdb1QZ3/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:24Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD062014",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:24Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "http://www.rcsb.org",
+      "https://www.ebi.ac.uk/emdb/EMD-60512",
+      "http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD062014"
+    ],
+    "all_links": [
+      "http://www.rcsb.org",
+      "http://doi.org/10.2210/pdb8ZVQ/pdb",
+      "https://www.ebi.ac.uk/emdb/EMD-60512",
+      "http://doi.org/10.2210/pdb1QZ3/pdb",
+      "http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD062014",
+      "https://www.nature.com/articles/s41467-025-58887-z",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD062014"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:27Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4409383186"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-025-58887-z"
+    }
+  ]
+}

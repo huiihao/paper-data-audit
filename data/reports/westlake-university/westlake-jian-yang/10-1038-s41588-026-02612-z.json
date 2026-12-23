@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jian-yang::https://openalex.org/W7161701812",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41588-026-02612-z",
+  "openalex_work_id": "https://openalex.org/W7161701812",
+  "title": "Genome-wide associations of structural variants with human traits through imputation from long-read assemblies",
+  "journal": "Nature Genetics",
+  "issn": [
+    "1061-4036",
+    "1546-1718"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41588-026-02612-z",
+  "data_availability": {
+    "present": true,
+    "statement": "The assembly-level SVs and reference panels constructed in this study can be accessed at https://yanglab.westlake.edu.cn/ImputeSV/resource . The individual-level genotype and phenotype data are available upon formal application to the UKB ( http://www.ukbiobank.ac.uk ). The SV-GWAS and VNTR-GWAS summary statistics generated in this study are available at https://yanglab.westlake.edu.cn/data/ukb_sv_gwas . The 29 1KGP3-EUR assemblies generated in this study are available at https://yanglab.westlake.edu.cn/ImputeSV/resource . The HPRCY1 assemblies are available at https://github.com/human-pangenomics/HPP_Year1_Data_Freeze_v1.0 . The HGSVC3 assemblies are available at https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/HGSVC3/working/ . The CPC assemblies are available at https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA011422 . The APR assemblies are available at https://www.mbru.ac.ae/the-arab-pangenome-reference/ . The CN1 assemblies are available at https://genome.zju.edu.cn/Downloads . The YAO assemblies are available at https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA017932 . The GIAB Tier 1 SV benchmark set for HG002 (v0.6) is available at dbVar (accession nstd175) and at https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/NIST_SV_v0.6/ . The GIAB genome stratification (v3.5) is available at https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/genome-stratifications/ . The population-level HGSVC3 Freeze4 SV sets are available at https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/HGSVC3/working/20240415_Freeze4 . The assembly-level HGSVC3 Freeze4 SV sets are available at https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/HGSVC3/working/20240307_PAV_VCF/ . The HPRCY1 pangenome-derived SV sets are available at https://github.com/human-pangenomics/hpp_pangenome_resources . SVs called from the moderate-coverage ONT data of 888 1KGP3 individuals are available at http://1kgp-sv-imputation.s3-website-eu-west-1.amazonaws.com/?prefix=panel/ . SVs called from high-coverage ONT data of 100 1KGP3 individuals are available at https://s3.amazonaws.com/1000g-ont/index.html?prefix=Gustafson_etal_2024_preprint_SUPPLEMENTAL/ . The gnomAD SV set (v4.1) is available at https://gnomad.broadinstitute.org/downloads . The 1000 Genomes Project Phase 3 genotypes are available at https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20201028_3202_phased/ . The GTEx (v8) data are available at https://www.gtexportal.org/home/datasets . The histone ChIP-seq peak and RBP eCLIP peak data are available through the ENCODE portal ( https://www.encodeproject.org ). The 18-state Roadmap model annotation data are available at EpiMap ( https://compbio.mit.edu/epimap/ ). The TAD coordinate data are available at the 3D Genome Browser ( https://3dgenome.fsm.northwestern.edu/datasets ). The deCODE SV-GWAS summary data are available at https://www.decode.com/summarydata/ . The genome partition of LD-independent blocks is available at https://bitbucket.org/nygcresearch/ldetect-data/ .",
+    "code_statement": "The online SV Imputation Server developed in this study can be accessed at https://yanglab.westlake.edu.cn/ImputeSV . The scripts used for reference panel construction and data analysis can be accessed at the Zenodo repository ( https://doi.org/10.5281/zenodo.15825718 ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41588-026-02612-z",
+    "classification": "public_repository",
+    "repositories": [
+      "GenBank",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "GitHub"
+    ],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://github.com/human-pangenomics/HPP_Year1_Data_Freeze_v1.0",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:40Z",
+        "error": null
+      },
+      {
+        "url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA011422",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:40Z",
+        "error": null
+      },
+      {
+        "url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA017932",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:40Z",
+        "error": null
+      },
+      {
+        "url": "https://github.com/human-pangenomics/hpp_pangenome_resources",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:40Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/HGSVC3/working/",
+      "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/NIST_SV_v0.6/",
+      "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/genome-stratifications/",
+      "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/HGSVC3/working/20240415_Freeze4",
+      "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/HGSVC3/working/20240307_PAV_VCF/",
+      "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20201028_3202_phased/"
+    ],
+    "all_links": [
+      "https://yanglab.westlake.edu.cn/ImputeSV/resource",
+      "http://www.ukbiobank.ac.uk",
+      "https://yanglab.westlake.edu.cn/data/ukb_sv_gwas",
+      "https://github.com/human-pangenomics/HPP_Year1_Data_Freeze_v1.0",
+      "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/HGSVC3/working/",
+      "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA011422",
+      "https://www.mbru.ac.ae/the-arab-pangenome-reference/",
+      "https://genome.zju.edu.cn/Downloads",
+      "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA017932",
+      "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/NIST_SV_v0.6/",
+      "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/genome-stratifications/",
+      "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/HGSVC3/working/20240415_Freeze4",
+      "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/HGSVC3/working/20240307_PAV_VCF/",
+      "https://github.com/human-pangenomics/hpp_pangenome_resources",
+      "http://1kgp-sv-imputation.s3-website-eu-west-1.amazonaws.com/?prefix=panel/",
+      "https://s3.amazonaws.com/1000g-ont/index.html?prefix=Gustafson_etal_2024_preprint_SUPPLEMENTAL/",
+      "https://gnomad.broadinstitute.org/downloads",
+      "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20201028_3202_phased/",
+      "https://www.gtexportal.org/home/datasets",
+      "https://www.encodeproject.org",
+      "https://compbio.mit.edu/epimap/",
+      "https://3dgenome.fsm.northwestern.edu/datasets",
+      "https://www.decode.com/summarydata/",
+      "https://bitbucket.org/nygcresearch/ldetect-data/"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:49Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7161701812"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41588-026-02612-z"
+    }
+  ]
+}

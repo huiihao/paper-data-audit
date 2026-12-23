@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jian-yang::https://openalex.org/W7172541009",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41588-026-02799-1",
+  "openalex_work_id": "https://openalex.org/W7172541009",
+  "title": "Multiancestry conditional and joint analysis applied to GWAS summary statistics",
+  "journal": "Nature Genetics",
+  "issn": [
+    "1061-4036",
+    "1546-1718"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41588-026-02799-1",
+  "data_availability": {
+    "present": true,
+    "statement": "UKB and All of Us data are available through formal application to the UKB ( https://www.ukbiobank.ac.uk ) and the All of Us research hub ( https://www.researchallofus.org ), respectively. GWAS summary statistics for the four lipid traits analyzed in this study are publicly available from the GLGC ( https://csg.sph.umich.edu/willer/public/glgc-lipids2021/ ). The 1000 Genomes Project genotype data used for LD reference comparisons are available via figshare at https://doi.org/10.6084/m9.figshare.20802700 (ref. 38 ). Quality-controlled summary statistics used in this study are available via Zenodo at https://doi.org/10.5281/zenodo.21704762 (ref. 37 ). Source data are provided with this paper.",
+    "code_statement": "Manc-COJO is implemented as a publicly available software package. The C++ source code and precompiled executable binaries are available at https://github.com/light156/multi-ancestry-COJO . Usage instructions and full documentation are provided at https://light156.github.io/multi-ancestry-COJO-docs . All customized code developed as part of this project is also available via GitHub ( https://github.com/light156/multi-ancestry-COJO ) and Zenodo at https://doi.org/10.5281/zenodo.21704762 (ref. 37 ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41588-026-02799-1",
+    "classification": "public_repository",
+    "repositories": [
+      "Zenodo",
+      "figshare",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "Zenodo"
+    ],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.20802700",
+        "status": "reachable",
+        "http_status": 202,
+        "checked_at": "2026-12-23T08:15:40Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.21704762",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-23T08:15:40Z",
+        "error": "HTTP 403"
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ukbiobank.ac.uk",
+      "https://www.researchallofus.org",
+      "http://csg.sph.umich.edu/willer/public/glgc-lipids2021/",
+      "https://doi.org/10.6084/m9.figshare.20802700",
+      "https://www.nature.com/articles/s41588-026-02799-1",
+      "https://doi.org/10.5281/zenodo.21704762"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified",
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:43Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7172541009"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41588-026-02799-1"
+    }
+  ]
+}

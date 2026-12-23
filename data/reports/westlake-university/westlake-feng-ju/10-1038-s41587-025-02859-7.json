@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-feng-ju::https://openalex.org/W4415506496",
+  "researcher_id": "westlake-feng-ju",
+  "researcher_name_en": "Feng Ju",
+  "researcher_name_zh": "鞠峰",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41587-025-02859-7",
+  "openalex_work_id": "https://openalex.org/W4415506496",
+  "title": "Democratizing protein language model training, sharing and collaboration",
+  "journal": "Nature Biotechnology",
+  "issn": [
+    "0733-222X",
+    "1087-0156",
+    "1546-1696",
+    "2331-3684"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "green",
+  "landing_page_url": "https://doi.org/10.1038/s41587-025-02859-7",
+  "data_availability": {
+    "present": true,
+    "statement": "The pretraining dataset for training Saprot is available online ( https://huggingface.co/datasets/westlake-repl/AF2_UniRef50 . Downstream task datasets are all stored online ( https://huggingface.co/SaProtHub ). Materials for user study ( https://drive.google.com/file/d/1LdGRnwt2lttnszNBAJ0F967A8rguPq8b/view?usp=sharing ), raw data with detailed wet lab information ( https://drive.google.com/file/d/1IYcOqRuF76LusG7DMI4kEr2mJL6aE7g-/view?usp=sharing ) and additional wet lab experimental results collected from the research community ( https://drive.google.com/file/d/1ZcDl0XYksTcUEaCfPI0tuEVo5CA031dg/view?usp=sharing ) are available from a Google Drive. All unique/stable reagents generated in this study are available from the lead contact ([redacted-email]).",
+    "code_statement": "Saprot is an open-sourced model with MIT license. The code is available from GitHub ( https://github.com/westlake-repl/Saprot ). The code implementation of ColabSaprot notebook is also available from GitHub ( https://github.com/westlake-repl/SaProtHub ). ColabSaprot service (latest version: version 2) is available online ( https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/SaprotHub_v2.ipynb?hl=en ; the previous version is still maintained on the SaprotHub GitHub). All fine-tuned Saprot models can be obtained through SaprotHub ( https://huggingface.co/SaProtHub ) through the dedicated search engine ( https://huggingface.co/spaces/SaProtHub/SaprotHub-search ). Our OPMC members have also implemented ColabSeprot ( https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/ColabSeprot.ipynb?hl=en ), including ColabProTrek (35M and 650M), ColabESM1b (650M), ColabESM2(35M, 150M and 650M), ColabProtBert (420M), SeprotHub ( https://huggingface.co/SeprotHub ) and an independent ColabProtT5 ( https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/ColabProtT5.ipynb ).",
+    "redacted": true,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41587-025-02859-7",
+    "classification": "public_repository",
+    "repositories": [
+      "Hugging Face",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://huggingface.co/datasets/westlake-repl/AF2_UniRef50",
+        "status": "unverified",
+        "http_status": null,
+        "checked_at": "2026-12-23T08:15:29Z",
+        "error": "URLError: <urlopen error timed out>"
+      }
+    ],
+    "generic_resource_links": [
+      "https://huggingface.co/SaProtHub"
+    ],
+    "all_links": [
+      "https://huggingface.co/datasets/westlake-repl/AF2_UniRef50",
+      "https://huggingface.co/SaProtHub",
+      "https://drive.google.com/file/d/1LdGRnwt2lttnszNBAJ0F967A8rguPq8b/view?usp=sharing",
+      "https://drive.google.com/file/d/1IYcOqRuF76LusG7DMI4kEr2mJL6aE7g-/view?usp=sharing",
+      "https://drive.google.com/file/d/1ZcDl0XYksTcUEaCfPI0tuEVo5CA031dg/view?usp=sharing"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified",
+    "partial_on_request_clause"
+  ],
+  "paper_status": "unverified",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:49Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4415506496"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41587-025-02859-7"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "id": "WL-2026-0000",
+  "researcher_id": "westlake-example-name",
+  "status": "under_review",
+  "claims": [
+    {
+      "paper_doi": "10.1038/example",
+      "claim": "Replace with one specific, falsifiable question about the paper; do not state a fraud verdict.",
+      "evidence_refs": ["README.md"]
+    }
+  ],
+  "submitted_by": {
+    "github": "@your-handle",
+    "contact": "@your-handle (GitHub public contact)"
+  },
+  "created_at": "2026-01-01T00:00:00Z",
+  "evidence_bundle": "data/evidence/WL-2026-0000",
+  "right_of_reply": {
+    "notified_at": null,
+    "response": null,
+    "response_url": null
+  },
+  "maintainer_review": {
+    "decision": "pending",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": null
+  }
+}

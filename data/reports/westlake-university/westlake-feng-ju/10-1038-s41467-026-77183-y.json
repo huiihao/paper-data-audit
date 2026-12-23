@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-feng-ju::https://openalex.org/W7213326865",
+  "researcher_id": "westlake-feng-ju",
+  "researcher_name_en": "Feng Ju",
+  "researcher_name_zh": "鞠峰",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-026-77183-y",
+  "openalex_work_id": "https://openalex.org/W7213326865",
+  "title": "Deep learning coupled with scalable domain-specific structural validation expands RNA virus discovery from metatranscriptomes",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-026-77183-y",
+  "data_availability": {
+    "present": true,
+    "statement": "The raw sequence reads from the LucaProt study used in this work are available in the NCBI Sequence Read Archive under BioProject accessions PRJNA956286 and PRJNA956287 . The paired metagenomic and metatranscriptomic reads from the inflammatory bowel disease cohort are available under BioProject accession PRJNA389280 ; the sample-level accessions used in this study are provided in Supplementary Data 14 . The wastewater influent and activated-sludge datasets used for DNA-mapping analyses are available in the European Nucleotide Archive under study accessions ERP111072 and ERP110973 , respectively; the sample-level identifiers used in the analysis are provided with the Zenodo record. The soil metagenomic sequencing data are available in the China National GeneBank DataBase (CNGBdb) under accession CNP0009314 and in the NCBI Sequence Read Archive under BioProject accession PRJNA1506073 . RSDB and RDSDB are available from Zenodo at https://doi.org/10.5281/zenodo.19247869 . The other processed datasets and reproducibility materials are available from Zenodo at https://doi.org/10.5281/zenodo.21699105 45 . Source data are provided with this paper.",
+    "code_statement": "Rider is available under the MIT License at https://github.com/emblab-westlake/Rider . The archived Rider v1.0.1 release is available from Zenodo at https://doi.org/10.5281/zenodo.21809942 46 .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-026-77183-y",
+    "classification": "public_repository",
+    "repositories": [
+      "SRA",
+      "GenBank",
+      "CNGB",
+      "ENA",
+      "Zenodo",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "Zenodo"
+    ],
+    "accessions": [
+      "PRJNA956286",
+      "PRJNA956287",
+      "PRJNA389280",
+      "PRJNA1506073",
+      "CNP0009314"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA956286",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:29Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA956287",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:29Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA389280",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:29Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/ena/browser/view/ERP111072",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:29Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/ena/browser/view/ERP110973",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:30Z",
+        "error": null
+      },
+      {
+        "url": "https://db.cngb.org/search/project/CNP0009314/",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:30Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA956286",
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA956287",
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA389280",
+      "https://www.nature.com/articles/s41467-026-77183-y",
+      "https://www.ebi.ac.uk/ena/browser/view/ERP111072",
+      "https://www.ebi.ac.uk/ena/browser/view/ERP110973",
+      "https://db.cngb.org/search/project/CNP0009314/",
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1506073",
+      "https://doi.org/10.5281/zenodo.19247869",
+      "https://doi.org/10.5281/zenodo.21699105"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:35Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7213326865"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-026-77183-y"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jianyang-zeng::https://openalex.org/W4390011121",
+  "researcher_id": "westlake-jianyang-zeng",
+  "researcher_name_en": "Jianyang Zeng",
+  "researcher_name_zh": "曾坚阳",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-023-44103-3",
+  "openalex_work_id": "https://openalex.org/W4390011121",
+  "title": "Deciphering driver regulators of cell fate decisions from single-cell transcriptomics data with CEFCON",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2023,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-023-44103-3",
+  "data_availability": {
+    "present": true,
+    "statement": "All the datasets analyzed in this study are publicly available. The prior gene interaction network was from NicheNet 25 , which can be downloaded from https://github.com/saeyslab/nichenetr . The scRNA-seq datasets are available in the Gene Expression Omnibus (GEO) under accession codes: GSE75748 [ https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE75748 ] (hESC), GSE81252 [ https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81252 ] (hHep), GSE98664 [ https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98664 ] (mESC), GSE48968 [ https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48968 ] (mDC) and GSE81682 [ https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81682 ] (mHSC). The ChIP-seq and loss-of-function/gain-of-function (lofgof) data for validating the constructed GRN were obtained from BEELINE 21 . The gene expression response data after the forced induction of TFs in mESCs for validating the constructed GRN are available in the GEO database under accession code GSE31381 [ https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE31381 ]. The TF lists of human and mouse for GRN evaluation and analyses are available at the GitHub of pySCENIC ( https://github.com/aertslab/pySCENIC/tree/master/resources ). The three GO gene sets, including GO:0045165 [ https://www.informatics.jax.org/go/term/GO:0045165 ], GO:0019827 [ https://www.informatics.jax.org/go/term/GO:0019827 ] and GO:0007492 [ https://www.informatics.jax.org/go/term/GO:0007492 ], for evaluating the identified driver regulators are available at http://www.informatics.jax.org/vocab/gene_ontology . The lists of the literature-curated key regulators about ESC were directly obtained from refs. 46 , 47 for both human and mouse. All the data used in this study are available at Zenodo ( https://doi.org/10.5281/zenodo.7564872 ). Source data are provided with this paper.",
+    "code_statement": "The CEFCON algorithm is implemented in Python. The source code of CEFCON is available at https://github.com/WPZgithub/CEFCON 89 .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-023-44103-3",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "Zenodo",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "GitHub",
+      "Zenodo"
+    ],
+    "accessions": [
+      "GSE75748",
+      "GSE81252",
+      "GSE98664",
+      "GSE48968",
+      "GSE81682",
+      "GSE31381"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://github.com/saeyslab/nichenetr",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:45Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE75748",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:45Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81252",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:45Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98664",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:45Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48968",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:46Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81682",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:46Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.nature.com/articles/s41467-023-44103-3",
+      "https://github.com/saeyslab/nichenetr",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE75748",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81252",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98664",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48968",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81682",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE31381",
+      "https://github.com/aertslab/pySCENIC/tree/master/resources",
+      "https://www.informatics.jax.org/go/term/GO:0045165",
+      "https://www.informatics.jax.org/go/term/GO:0019827",
+      "https://www.informatics.jax.org/go/term/GO:0007492",
+      "http://www.informatics.jax.org/vocab/gene_ontology",
+      "https://doi.org/10.5281/zenodo.7564872"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:52Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4390011121"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-023-44103-3"
+    }
+  ]
+}

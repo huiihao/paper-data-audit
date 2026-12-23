@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jian-yang::https://openalex.org/W4220827000",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41588-021-00997-7",
+  "openalex_work_id": "https://openalex.org/W4220827000",
+  "title": "Assessing the contribution of rare variants to complex trait heritability from whole-genome sequence data",
+  "journal": "Nature Genetics",
+  "issn": [
+    "1061-4036",
+    "1546-1718"
+  ],
+  "year": 2022,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "green",
+  "landing_page_url": "https://doi.org/10.1038/s41588-021-00997-7",
+  "data_availability": {
+    "present": true,
+    "statement": "The individual-level genotype and phenotype TOPMed data used in this study are available through dbGaP. The dbGaP accession numbers for all TOPMed studies referenced in this paper are listed in Supplementary Table 1 . The genotypic data are under restricted access. This research was conducted under TOPMed proposal ID 3235. Individual-level genotype and phenotype data for the UKB are available through formal application ( http://www.ukbiobank.ac.uk ). The UK10K data are accessible at https://www.uk10k.org . The 1000 Genomes genotype data are available at https://www.internationalgenome.org .",
+    "code_statement": "The code used for the main analysis and figures is available at https://github.com/CNSGenomics/Heritability_WGS . GRM computation, LD score calculations, PC projections and GREML analyses were performed using GCTA 1.92.4 ( https://cnsgenomics.com/software/gcta/#Download ). WGS analyses followed the steps described at https://cnsgenomics.com/software/gcta/#GREMLinWGSorimputeddata . Plink 1.9 ( https://www.cog-genomics.org/plink/1.9 ) and 2.0 were used in the present study ( https://www.cog-genomics.org/plink/2.0 ). R 3.4.1 ( https://www.r-project.org ) and Tidyverse packages ( https://www.tidyverse.org ) were used to generate figures and additional analyses. KING 2.2.6 was used for IBD calculations ( https://www.kingrelatedness.com ). All the parameters used for analyses are described in Methods .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41588-021-00997-7",
+    "classification": "controlled_access",
+    "repositories": [
+      "dbGaP"
+    ],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.nature.com/articles/s41588-021-00997-7",
+      "http://www.ukbiobank.ac.uk",
+      "https://www.uk10k.org/",
+      "https://www.internationalgenome.org"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "controlled_access"
+  ],
+  "paper_status": "controlled_access",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:52Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4220827000"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41588-021-00997-7"
+    }
+  ]
+}

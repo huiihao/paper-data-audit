@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-xing-chang::https://openalex.org/W4414747430",
+  "researcher_id": "westlake-xing-chang",
+  "researcher_name_en": "Xing Chang",
+  "researcher_name_zh": "常兴",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41587-025-02836-0",
+  "openalex_work_id": "https://openalex.org/W4414747430",
+  "title": "A trimodal protein language model enables advanced protein searches",
+  "journal": "Nature Biotechnology",
+  "issn": [
+    "0733-222X",
+    "1087-0156",
+    "1546-1696",
+    "2331-3684"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "green",
+  "landing_page_url": "https://doi.org/10.1038/s41587-025-02836-0",
+  "data_availability": {
+    "present": true,
+    "statement": "The pretrained model weights (650 million and 35 million parameters) of ProTrek can be obtained online ( https://huggingface.co/westlake-repl/ProTrek_650M and https://huggingface.co/westlake-repl/ProTrek_35M , respectively). All precomputed protein sequence, structure and text embeddings for the SWISS-PROT database are available online ( https://huggingface.co/datasets/westlake-repl/faiss_index ). Larger protein databases (TB-scale embeddings) are accessible through ProTrek’s web server ( http://search-protrek.com ) and official GitHub ( https://github.com/westlake-repl/ProTrek ), which contains billions of entries. The structural 3Di sequences are available from GitHub ( https://github.com/steineggerlab/foldseek ). The text descriptions are available from UniProt ( https://www.uniprot.org ).",
+    "code_statement": "ProTrek is open-sourced under the MIT license. The code repository is available from GitHub ( https://github.com/westlake-repl/ProTrek ). The ProTrek web server can be accessed online ( http://search-protrek.com ). ColabProTrek v1 and v2 are available online ( https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/ColabProTrek.ipynb and https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/ColabSeprot.ipynb?hl=en , respectively). For users requiring private database integration, we provide command-line tools to build embeddings for local deployment through GitHub ( https://github.com/westlake-repl/ProTrek#add-custom-database ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41587-025-02836-0",
+    "classification": "public_repository",
+    "repositories": [
+      "Hugging Face",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "GitHub"
+    ],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://huggingface.co/westlake-repl/ProTrek_650M",
+        "status": "unverified",
+        "http_status": null,
+        "checked_at": "2026-12-23T08:16:43Z",
+        "error": "URLError: <urlopen error timed out>"
+      },
+      {
+        "url": "https://huggingface.co/westlake-repl/ProTrek_35M",
+        "status": "unverified",
+        "http_status": null,
+        "checked_at": "2026-12-23T08:16:43Z",
+        "error": "URLError: <urlopen error timed out>"
+      },
+      {
+        "url": "https://huggingface.co/datasets/westlake-repl/faiss_index",
+        "status": "unverified",
+        "http_status": null,
+        "checked_at": "2026-12-23T08:16:43Z",
+        "error": "URLError: <urlopen error timed out>"
+      },
+      {
+        "url": "https://github.com/westlake-repl/ProTrek",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:43Z",
+        "error": null
+      },
+      {
+        "url": "https://github.com/steineggerlab/foldseek",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:48Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://huggingface.co/westlake-repl/ProTrek_650M",
+      "https://huggingface.co/westlake-repl/ProTrek_35M",
+      "https://huggingface.co/datasets/westlake-repl/faiss_index",
+      "http://search-protrek.com",
+      "https://github.com/westlake-repl/ProTrek",
+      "https://github.com/steineggerlab/foldseek",
+      "https://www.uniprot.org"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified",
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:17:04Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4414747430"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41587-025-02836-0"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jusheng-zheng::https://openalex.org/W7171920296",
+  "researcher_id": "westlake-jusheng-zheng",
+  "researcher_name_en": "Ju-Sheng Zheng",
+  "researcher_name_zh": "郑钜圣",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-026-76220-0",
+  "openalex_work_id": "https://openalex.org/W7171920296",
+  "title": "Longitudinal dynamics of the maternal gut virome associate with metabolic features of preterm birth",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-026-76220-0",
+  "data_availability": {
+    "present": true,
+    "statement": "The raw virome metagenomic and 16S rRNA sequencing data generated in this study have been deposited in the National Genomics Data Center (NGDC, https://ngdc.cncb.ac.cn/ ) under accession numbers CRA036881 and CRA014766 , respectively. The raw metabolomics data, clinical metadata, and preprocessed virome and 16S rRNA-derived bacterial datasets are available in the NGDC under accession number OMIX018659 . Source data underlying the figures are provided in the Supplementary Data files.",
+    "code_statement": "The code used for the main analyses in this study is publicly available on GitHub at https://github.com/haonan925/virome_PTB .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-026-76220-0",
+    "classification": "public_repository",
+    "repositories": [
+      "GSA",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "CRA036881",
+      "CRA014766"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA036881",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:02Z",
+        "error": null
+      },
+      {
+        "url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA014766",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:02Z",
+        "error": null
+      },
+      {
+        "url": "https://ngdc.cncb.ac.cn/omix/release/OMIX018659",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:02Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "https://ngdc.cncb.ac.cn/"
+    ],
+    "all_links": [
+      "https://ngdc.cncb.ac.cn/",
+      "https://ngdc.cncb.ac.cn/gsa/browse/CRA036881",
+      "https://ngdc.cncb.ac.cn/gsa/browse/CRA014766",
+      "https://ngdc.cncb.ac.cn/omix/release/OMIX018659"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:04Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7171920296"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-026-76220-0"
+    }
+  ]
+}

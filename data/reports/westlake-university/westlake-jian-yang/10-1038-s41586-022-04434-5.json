@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jian-yang::https://openalex.org/W4223520055",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41586-022-04434-5",
+  "openalex_work_id": "https://openalex.org/W4223520055",
+  "title": "Mapping genomic loci implicates genes and synaptic biology in schizophrenia",
+  "journal": "Nature",
+  "issn": [
+    "0028-0836",
+    "1476-4687"
+  ],
+  "year": 2022,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "green",
+  "landing_page_url": "https://doi.org/10.1038/s41586-022-04434-5",
+  "data_availability": {
+    "present": true,
+    "statement": "Summary statistics for the ‘extended’, ‘core’, ancestry-specific and sex-stratified analyses are available at https://www.med.unc.edu/pgc/download-results/scz/ . Genotype data are available for a subset of cohorts, including dbGAP accession numbers and/or restrictions, as described in the ‘Case–control sample descriptions’ section of the Supplementary Information.",
+    "code_statement": "Core analysis code for RICOPILI can be found at https://sites.google.com/a/broadinstitute.org/ricopili/ . This wraps PLINK ( https://www.cog-genomics.org/plink2/ ), EIGENSOFT ( https://www.hsph.harvard.edu/alkes-price/software/ ), Eagle2 ( https://alkesgroup.broadinstitute.org/Eagle/ ), Minimac3 ( https://genome.sph.umich.edu/wiki/Minimac3 ), SHAPEIT3 ( https://mathgen.stats.ox.ac.uk/genetics_software/shapeit/shapeit.html ), METAL ( https://genome.sph.umich.edu/wiki/METAL_Documentation ) and LDSR ( https://github.com/bulik/ldsc ). For downstream analyses, FINEMAP can be found at http://christianbenner.com/ , and our utility for meta-analysing cohort-specific LD matrices can be found at https://github.com/Pintaius/LDmergeFM . MAGMA can be found at https://ctg.cncr.nl/software/magma and the GO gene sets and automated curation pipeline are provided in https://github.com/janetcharwood/pgc3-scz_wg-genesets . SMR is available at https://cnsgenomics.com/software/smr/ and SbayesS at https://cnsgenomics.com/software/gctb/ .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41586-022-04434-5",
+    "classification": "controlled_access",
+    "repositories": [
+      "dbGaP"
+    ],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.med.unc.edu/pgc/download-results/scz/"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "controlled_access"
+  ],
+  "paper_status": "controlled_access",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:53Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4223520055"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41586-022-04434-5"
+    }
+  ]
+}

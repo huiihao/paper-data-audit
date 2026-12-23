@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-shang-cai::https://openalex.org/W4388217056",
+  "researcher_id": "westlake-shang-cai",
+  "researcher_name_en": "Shang Cai",
+  "researcher_name_zh": "蔡尚",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41592-023-02039-y",
+  "openalex_work_id": "https://openalex.org/W4388217056",
+  "title": "Reconstruction of dynamic mammary mini gland in vitro for normal physiology and oncogenesis",
+  "journal": "Nature Methods",
+  "issn": [
+    "1548-7091",
+    "1548-7105"
+  ],
+  "year": 2023,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "closed",
+  "landing_page_url": "https://doi.org/10.1038/s41592-023-02039-y",
+  "data_availability": {
+    "present": true,
+    "statement": "Sequencing raw data and counts matrices are available under accession number GEO: GSE211527 . Computer code for single-cell transcriptome analysis is available at Supplementary Code . Source data are provided with this paper.",
+    "code_statement": null,
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41592-023-02039-y",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE211527"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211527",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:30Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211527",
+      "https://www.nature.com/articles/s41592-023-02039-y"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:32Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4388217056"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41592-023-02039-y"
+    }
+  ]
+}

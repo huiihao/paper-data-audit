@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-xiaofei-gao::https://openalex.org/W7130642118",
+  "researcher_id": "westlake-xiaofei-gao",
+  "researcher_name_en": "Xiaofei Gao",
+  "researcher_name_zh": "高晓飞",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s43018-026-01125-2",
+  "openalex_work_id": "https://openalex.org/W7130642118",
+  "title": "Erythrocyte–anti-PD1 conjugates in persons with advanced solid tumors resistant to anti-PD1/PDL1: preclinical characterization and results of a phase 1 trial",
+  "journal": "Nature Cancer",
+  "issn": [
+    "2662-1347"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "closed",
+  "landing_page_url": "https://doi.org/10.1038/s43018-026-01125-2",
+  "data_availability": {
+    "present": true,
+    "statement": "scRNA-seq data generated in this study were deposited to the Genome Sequence Archive (GSA) at the National Genomics Data Center under BioProject accession PRJCA018041 , including human datasets ( HRA004979 ) and mouse datasets ( CRA011659 ). The human sequencing data are available under controlled access because of participant privacy considerations and access can be requested through the GSA-controlled access system. Mass cytometry data are available from ImmPort under accession number SDY3359 . The clinical study protocol is available in Supplementary Information . Deidentified individual participant-level data are presented in Figs. 5 – 7 , Table 1 , Extended Data Figs. 8 and 9 , and Supplementary Tables 1 and 2 to support interpretation of the study results. In addition, imaging data for Extended Data Fig. 2e are available from figshare ( https://doi.org/10.6084/m9.figshare.30797153 ) 68 . Further requests for access to participant-level data may be directed to the corresponding authors and will be reviewed with consideration for participant rights, privacy and institutional requirements. All other data supporting the findings of this study are available in the article and its Supplementary Information or from the corresponding authors on reasonable request. Source data are provided with this paper.",
+    "code_statement": "No custom code was created. All analyses were performed using publicly available software or previously published tools, as detailed in Methods . The R scripts for analysis and visualization are archived on Zenodo ( https://doi.org/10.5281/zenodo.17797265 ) 69 and accessible from GitHub ( https://github.com/GaoXlab/aPD1_Ery_scripts ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s43018-026-01125-2",
+    "classification": "controlled_access",
+    "repositories": [
+      "GenBank",
+      "GSA",
+      "figshare",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "HRA004979",
+      "CRA011659"
+    ],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA018041",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:38Z",
+        "error": null
+      },
+      {
+        "url": "https://ngdc.cncb.ac.cn/gsa-human/browse/HRA004979",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:38Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.30797153",
+        "status": "reachable",
+        "http_status": 202,
+        "checked_at": "2026-12-23T08:16:38Z",
+        "error": null
+      },
+      {
+        "url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA011659",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:38Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA018041",
+      "https://ngdc.cncb.ac.cn/gsa-human/browse/HRA004979",
+      "http://bigd.big.ac.cn/gsa/browse/CRA011659",
+      "https://www.immport.org/shared/study/SDY3359",
+      "https://www.nature.com/articles/s43018-026-01125-2",
+      "https://doi.org/10.6084/m9.figshare.30797153",
+      "https://ngdc.cncb.ac.cn/gsa/browse/CRA011659"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "controlled_access"
+  ],
+  "paper_status": "controlled_access",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:39Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7130642118"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s43018-026-01125-2"
+    }
+  ]
+}

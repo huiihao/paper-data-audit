@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-tiannan-guo::https://openalex.org/W7156033759",
+  "researcher_id": "westlake-tiannan-guo",
+  "researcher_name_en": "Tiannan Guo",
+  "researcher_name_zh": "郭天南",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-026-72246-6",
+  "openalex_work_id": "https://openalex.org/W7156033759",
+  "title": "DDA-BERT: end-to-end training for data-dependent acquisition mass spectrometry-based proteomics",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-026-72246-6",
+  "data_availability": {
+    "present": true,
+    "statement": "The training data used in this study were primarily obtained from the ProteomeXchange Consortium PRIDE repository 40 and the iProX database 41 , 42 , with a small portion of the data generated internally by our Lab. Accession numbers, file names, species information, and assignment to the training or validation sets for all datasets are summarized in Supplementary Data 1 . To ensure data reliability, consistency, and reproducibility, only datasets with complete metadata and well-defined experimental conditions were included. The inclusion criteria for the training data were as follows: (i) all data were acquired from raw mass spectrometry files generated using data-dependent acquisition (DDA) mode; (ii) all experiments followed a label-free experimental design; and (iii) data were acquired using Q Exactive or newer instruments (e.g., Q Exactive HF-X, Orbitrap Exploris 480). To further increase peptide sequence diversity in the training set, 450 raw files from a human leukocyte antigen (HLA) immunopeptidomics dataset (accession number: PXD019643) 43 were additionally incorporated into the training data. After standardized preprocessing, all datasets were integrated to construct a high-quality training resource comprising more than 270 million PSMs. The validation set comprised 190 HLA immunopeptidomics raw files (accession number: PXD019643) 43 . To ensure strict independence, stripped peptide sequences present in the training set were excluded from the validation set, resulting in no peptide-level overlap between the two datasets. All datasets used for DDA-BERT training and for validation during model selection have been deposited in the PRIDE repository under accession number PXD072999 . The dataset is provided in a preprocessed.pkl format, consistent with the input used during model development, to facilitate reproducibility and further methodological investigation, and will be made publicly available upon acceptance of the manuscript. Benchmark datasets used for performance evaluation are also publicly available under the following accession numbers: PXD021559 , PXD036024 , PXD041625 , PXD047627 , PXD040158 , PXD041879 , PXD025934 , and iProX: IPX0003458001 . All Source data supporting the plots and results presented in this paper are available in the Zenodo repository at https://zenodo.org/records/19020927 . The raw benchmarking outputs for all algorithms are archived in Zenodo ( https://doi.org/10.5281/zenodo.18907066 ) as Supplementary Data 2 , which provides the underlying data for the Source data files.",
+    "code_statement": "The DDA-BERT source code, model weights, and containerized implementation are available on GitHub ( https://github.com/guomics-lab/DDA-BERT ), with a permanent version archived on Zenodo ( https://doi.org/10.5281/zenodo.18973835 ) 44 . A Docker image for reproducible deployment is provided at https://hub.docker.com/r/guomics2017/dda-bert , and an executable version is accessible via https://guomics.com/software/dda-bert . Inference requires GPU support for bfloat16 (bf16) precision (e.g., NVIDIA A100). The code is distributed under a custom license restricting commercial use and redistribution.",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-026-72246-6",
+    "classification": "public_repository",
+    "repositories": [
+      "PRIDE",
+      "Zenodo",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "Zenodo"
+    ],
+    "accessions": [
+      "PXD019643",
+      "PXD072999",
+      "PXD021559",
+      "PXD036024",
+      "PXD041625",
+      "PXD047627",
+      "PXD040158",
+      "PXD041879",
+      "PXD025934"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://zenodo.org/records/19020927",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-23T08:16:34Z",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.18907066",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-23T08:16:34Z",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD019643",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:34Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD072999",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:34Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD021559",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:37Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD036024",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:37Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "http://proteomecentral.proteomexchange.org/c%20gi/GetDataset?ID=PXD072999",
+      "http://proteomecentral.proteomexchange.org/c%20gi/GetDataset?ID=PXD021559",
+      "http://proteomecentral.proteomexchange.org/c%20gi/GetDataset?ID=PXD036024%5d",
+      "http://proteomecentral.proteomexchange.org/c%20gi/GetDataset?ID=PXD041625",
+      "http://proteomecentral.proteomexchange.org/c%20gi/GetDataset?ID=PXD047627",
+      "http://proteomecentral.proteomexchange.org/c%20gi/GetDataset?ID=PXD040158",
+      "http://proteomecentral.proteomexchange.org/c%20gi/GetDataset?ID=PXD041879",
+      "http://proteomecentral.proteomexchange.org/c%20gi/GetDataset?ID=PXD025934"
+    ],
+    "all_links": [
+      "https://www.nature.com/articles/s41467-026-72246-6",
+      "http://proteomecentral.proteomexchange.org/c%20gi/GetDataset?ID=PXD072999",
+      "http://proteomecentral.proteomexchange.org/c%20gi/GetDataset?ID=PXD021559",
+      "http://proteomecentral.proteomexchange.org/c%20gi/GetDataset?ID=PXD036024%5d",
+      "http://proteomecentral.proteomexchange.org/c%20gi/GetDataset?ID=PXD041625",
+      "http://proteomecentral.proteomexchange.org/c%20gi/GetDataset?ID=PXD047627",
+      "http://proteomecentral.proteomexchange.org/c%20gi/GetDataset?ID=PXD040158",
+      "http://proteomecentral.proteomexchange.org/c%20gi/GetDataset?ID=PXD041879",
+      "http://proteomecentral.proteomexchange.org/c%20gi/GetDataset?ID=PXD025934",
+      "https://www.iprox.cn/page/subproject.html?id=IPX0003458001",
+      "https://zenodo.org/records/19020927",
+      "https://doi.org/10.5281/zenodo.18907066",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD019643",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD072999",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD021559",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD036024",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD041625",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD047627",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD040158",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD041879",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD025934"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified",
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:40Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7156033759"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-026-72246-6"
+    }
+  ]
+}

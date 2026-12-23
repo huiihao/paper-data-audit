@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jian-yang::https://openalex.org/W7147353830",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41586-026-10315-y",
+  "openalex_work_id": "https://openalex.org/W7147353830",
+  "title": "The 1000 Chinese Pangenome empowers medical and population genetics",
+  "journal": "Nature",
+  "issn": [
+    "0028-0836",
+    "1476-4687"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41586-026-10315-y",
+  "data_availability": {
+    "present": true,
+    "statement": "The release of the 1KCP data was approved by the Human Genetic Resources Administration of China (permission numbers 2025BAT00888 and 2025BAT00720). The summary-level data, including the 1KCP pangenome graph, pangenome annotations, variant sites and eQTL summary statistics, are available at the 1KCP data portal ( https://yanglab.westlake.edu.cn/1kcp ). The individual-level data, including raw sequencing reads, genome assemblies and variant genotypes, are available in the repositories of the National Genomics Data Center (NGDC: https://ngdc.cncb.ac.cn ), specifically in the Genome Sequence Archive for Human (GSA-Human: https://ngdc.cncb.ac.cn/gsa-human ), Genome Warehouse (GWH: https://ngdc.cncb.ac.cn/gwh ) and Genome Variation Map (GVM: https://ngdc.cncb.ac.cn/gvm ), under BioProject accession numbers PRJCA036466 and PRJCA039156. The following public datasets were used in this study: GRCh38 genome ( https://gdc.cancer.gov/about-data/gdc-data-processing/gdc-reference-files ); CHM13 genome ( https://github.com/marbl/CHM13 ); HPRC v1 assemblies ( https://github.com/human-pangenomics/HPP_Year1_Assemblies ); CPC assemblies ( https://github.com/Shuhua-Group/Chinese-Pangenome-Consortium-Phase-I ); GENCODE annotation ( https://www.gencodegenes.org/human ); NCBI RefSeq database ( https://ftp.ncbi.nlm.nih.gov/refseq/release ); 1000G high-coverage Illumina variants ( https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20220422_3202_phased_SNV_INDEL_SV ); 1000G-ONT SVs ( https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1KG_ONT_VIENNA/release/v1.0 ); GnomAD variants ( http://www.gnomad-sg.org ); HGSVC3 SVs ( https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/HGSVC3/release/Variant_Calls/1.0 ); OMIM database ( https://www.omim.org ); COSMIC database ( https://cancer.sanger.ac.uk/cosmic ); STRchive database ( https://strchive.org/resources ); IPD-IMGT/HLA database ( https://www.ebi.ac.uk/ipd/imgt/hla ); GWAS catalogue ( https://www.ebi.ac.uk/gwas ); BioBank Japan GWAS ( https://humandbs.dbcls.jp/en/hum0197-v23 ); and EnsembleTR panel ( https://github.com/gymrek-lab/EnsembleTR ).",
+    "code_statement": "The analysis scripts used in this study are available at GitHub ( https://github.com/JianYang-Lab/1KCP-analysis ) and Zenodo ( https://zenodo.org/records/18659653 ) 136 . The PIGA workflow is available at GitHub ( https://github.com/JianYang-Lab/PIGA ) and Zenodo ( https://zenodo.org/records/18659653 ) 136 .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41586-026-10315-y",
+    "classification": "public_repository",
+    "repositories": [
+      "GenBank",
+      "GSA",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "GitHub"
+    ],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://github.com/marbl/CHM13",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:40Z",
+        "error": null
+      },
+      {
+        "url": "https://github.com/human-pangenomics/HPP_Year1_Assemblies",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:40Z",
+        "error": null
+      },
+      {
+        "url": "https://github.com/Shuhua-Group/Chinese-Pangenome-Consortium-Phase-I",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:40Z",
+        "error": null
+      },
+      {
+        "url": "https://github.com/gymrek-lab/EnsembleTR",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:40Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "https://ngdc.cncb.ac.cn",
+      "https://ngdc.cncb.ac.cn/gsa-human",
+      "https://ngdc.cncb.ac.cn/gwh",
+      "https://ngdc.cncb.ac.cn/gvm",
+      "https://ftp.ncbi.nlm.nih.gov/refseq/release",
+      "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20220422_3202_phased_SNV_INDEL_SV",
+      "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1KG_ONT_VIENNA/release/v1.0",
+      "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/HGSVC3/release/Variant_Calls/1.0",
+      "https://www.ebi.ac.uk/ipd/imgt/hla",
+      "https://www.ebi.ac.uk/gwas"
+    ],
+    "all_links": [
+      "https://yanglab.westlake.edu.cn/1kcp",
+      "https://ngdc.cncb.ac.cn",
+      "https://ngdc.cncb.ac.cn/gsa-human",
+      "https://ngdc.cncb.ac.cn/gwh",
+      "https://ngdc.cncb.ac.cn/gvm",
+      "https://gdc.cancer.gov/about-data/gdc-data-processing/gdc-reference-files",
+      "https://github.com/marbl/CHM13",
+      "https://github.com/human-pangenomics/HPP_Year1_Assemblies",
+      "https://github.com/Shuhua-Group/Chinese-Pangenome-Consortium-Phase-I",
+      "https://www.gencodegenes.org/human",
+      "https://ftp.ncbi.nlm.nih.gov/refseq/release",
+      "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20220422_3202_phased_SNV_INDEL_SV",
+      "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1KG_ONT_VIENNA/release/v1.0",
+      "http://www.gnomad-sg.org",
+      "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/HGSVC3/release/Variant_Calls/1.0",
+      "https://www.omim.org",
+      "https://cancer.sanger.ac.uk/cosmic",
+      "https://strchive.org/resources",
+      "https://www.ebi.ac.uk/ipd/imgt/hla",
+      "https://www.ebi.ac.uk/gwas",
+      "https://humandbs.dbcls.jp/en/hum0197-v23",
+      "https://github.com/gymrek-lab/EnsembleTR"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:45Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7147353830"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41586-026-10315-y"
+    }
+  ]
+}

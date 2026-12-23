@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jian-yang::https://openalex.org/W4393260825",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-024-47005-0",
+  "openalex_work_id": "https://openalex.org/W4393260825",
+  "title": "Genetic control of DNA methylation is largely shared across European and East Asian populations",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-024-47005-0",
+  "data_availability": {
+    "present": true,
+    "statement": "The mQTL summary data from the meta-analysis of samples of each European ( n = 3071) and East Asian ( n = 2099) ancestry generated in this study are available at https://yanglab.westlake.edu.cn/software/smr/#mQTLsummarydata . These results have been provided in SMR BESD format (see https://yanglab.westlake.edu.cn/software/smr/#BESDformat ). Access to individual level data for each of the cohorts is as follows: The SGPD DNAm data are available from the Gene Expression Omnibus (GEO) under accession code GSE145361. The LBC DNAm data are available at the European Genome-phenome Archive under accession number EGAS00001000910. DNAm data for the BSGS are available from the Gene Expression Omnibus under accession code GSE56105. Deposit of CHNMND DNAm data in a repository does not comply with the consent process and ethics approval, but sharing data is possible by emailing the corresponding author of the cohort publication. Primary data of the Tibetan and Han Chinese subjects are available through application at https://www.wmubiobank.org . Analysis of the UK Biobank resource was conducted under the application number 12505. The genotype and phenotype data are available upon application to the UKB ( http://www.ukbiobank.ac.uk/ ). Health and Retirement Study data were accessed from dbGaP (accessions: phs000428). The web links for the publicly available datasets used in the study are as follows: The 1000 Genomes Phase 3 data available at https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/phase3/ ; mQTL data from Hawe et al. 31 : https://zenodo.org/record/5196216#.YRZ3TfJxeUk ; mQTL data from Min et al. 83 data: http://mqtldb.godmc.org.uk ; GWAS summary statistics for 220 traits used for SMR from Sakaue et al. 41 : https://pheweb.jp/downloads ; Annotation of Infinium DNA Methylation BeadChip probes: https://zwdzwd.github.io/InfiniumAnnotation .",
+    "code_statement": "The publicly available software tools used for data analysis are described in the “Methods” with the web links as follows: plink (v2.0): https://www.cog-genomics.org/plink/2.0 ; OSCA (v0.46): https://yanglab.westlake.edu.cn/software/osca ; GCTA (v1.93.2beta): https://yanglab.westlake.edu.cn/software/gcta/#Overview ; susieR: https://stephenslab.github.io/susieR ; susieX: https://github.com/getian107/SuSiEx ; SMR (v1.03): https://yanglab.westlake.edu.cn/software/smr/ .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-024-47005-0",
+    "classification": "controlled_access",
+    "repositories": [
+      "GEO",
+      "Zenodo",
+      "dbGaP",
+      "EGA",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "GitHub",
+      "Zenodo"
+    ],
+    "accessions": [
+      "GSE145361",
+      "GSE56105",
+      "EGAS00001000910",
+      "phs000428"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://zenodo.org/record/5196216",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-23T08:15:47Z",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145361",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:47Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE56105",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:47Z",
+        "error": null
+      },
+      {
+        "url": "https://ega-archive.org/studies/EGAS00001000910",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:47Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000428",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:48Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/phase3/"
+    ],
+    "all_links": [
+      "https://yanglab.westlake.edu.cn/software/smr/",
+      "https://www.wmubiobank.org",
+      "http://www.ukbiobank.ac.uk/",
+      "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/phase3/",
+      "https://www.nature.com/articles/s41467-024-47005-0",
+      "https://zenodo.org/record/5196216",
+      "http://mqtldb.godmc.org.uk",
+      "https://pheweb.jp/downloads",
+      "https://zwdzwd.github.io/InfiniumAnnotation",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145361",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE56105",
+      "https://ega-archive.org/studies/EGAS00001000910",
+      "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000428"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified",
+    "link_reachable",
+    "controlled_access"
+  ],
+  "paper_status": "controlled_access",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:55Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4393260825"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-024-47005-0"
+    }
+  ]
+}

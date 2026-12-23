@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jian-yang::https://openalex.org/W3131856571",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-021-21446-3",
+  "openalex_work_id": "https://openalex.org/W3131856571",
+  "title": "Widespread signatures of natural selection across human complex traits and functional genomic categories",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2021,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-021-21446-3",
+  "data_availability": {
+    "present": true,
+    "statement": "This study makes use of individual-level genotype and phenotype data from UK Biobank Resource (application number: 12505) as well as GWAS summary data and functional genomic annotation data from the public domain. UK Biobank: https://www.ukbiobank.ac.uk https://www.ukbiobank.ac.uk; GERA: https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000674.v2.p2 ; UKB GWAS summary data from the Neale Lab: http://www.nealelab.is/uk-biobank ; baseline-LD annotations: https://data.broadinstitute.org/alkesgroup/LDSCORE ; HapMap3: https://www.sanger.ac.uk/resources/downloads/human/hapmap3.html . Sparse LD matrix of ~1.1 million HapMap3 SNPs computed from 50,000 unrelated UKB individuals of European ancestry: https://cnsgenomics.com/software/gctb/#Download .",
+    "code_statement": "SBayesS, SBayesRS and SBayesS-strat have been implemented in the GCTB (genome-wide complex trait Bayesian analyses) software tool, freely available at http://cnsgenomics.com/software/gctb . Other software used in this study include PLINK 1.90 ( https://www.cog-genomics.org/plink2 ), SLiM3 ( https://messerlab.org/slim ), S-LDSC ( https://github.com/bulik/ldsc ), and GCTA ( https://cnsgenomics.com/software/gcta ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-021-21446-3",
+    "classification": "controlled_access",
+    "repositories": [
+      "dbGaP",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "phs000674"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000674.v2.p2",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:55Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000674",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:55Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ukbiobank.ac.uk",
+      "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000674.v2.p2",
+      "http://www.nealelab.is/uk-biobank",
+      "https://data.broadinstitute.org/alkesgroup/LDSCORE",
+      "https://www.sanger.ac.uk/resources/downloads/human/hapmap3.html",
+      "https://cnsgenomics.com/software/gctb/",
+      "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000674"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "controlled_access"
+  ],
+  "paper_status": "controlled_access",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:01Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W3131856571"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-021-21446-3"
+    }
+  ]
+}

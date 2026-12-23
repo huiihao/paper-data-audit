@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "institution-roster.schema.json",
+  "title": "Institution roster",
+  "type": "object",
+  "required": ["schema_version", "institution", "count", "researchers"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"type": "string"},
+    "institution": {
+      "type": "object",
+      "required": ["id", "name", "ror", "source_url", "retrieved_at"],
+      "additionalProperties": true,
+      "properties": {
+        "id": {"type": "string"},
+        "name": {"type": "string"},
+        "ror": {"type": "string"},
+        "source_url": {"type": "string"},
+        "source_json": {"type": "string"},
+        "retrieved_at": {"type": "string"}
+      }
+    },
+    "count": {"type": "integer", "minimum": 0},
+    "researchers": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/researcher"}
+    }
+  },
+  "$defs": {
+    "researcher": {
+      "type": "object",
+      "required": [
+        "id", "name_en", "name_zh", "affiliation", "unit", "profile_url",
+        "status", "openalex_author_id"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+        "institution_id": {"type": "string"},
+        "name_en": {"type": "string"},
+        "name_zh": {"type": "string"},
+        "title_zh": {"type": "string"},
+        "affiliation": {"type": "string"},
+        "unit": {"type": "string"},
+        "unit_zh": {"type": "string"},
+        "appointment_notes": {"type": "string"},
+        "lab": {"type": "string"},
+        "subject": {"type": "string"},
+        "website": {"type": ["string", "null"]},
+        "profile_url": {"type": "string"},
+        "openalex_author_id": {"type": ["string", "null"]},
+        "openalex_match": {"type": ["object", "null"]},
+        "status": {"type": "string"}
+      }
+    }
+  }
+}

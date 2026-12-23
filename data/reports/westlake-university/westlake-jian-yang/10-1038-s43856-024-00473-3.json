@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jian-yang::https://openalex.org/W4394764523",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s43856-024-00473-3",
+  "openalex_work_id": "https://openalex.org/W4394764523",
+  "title": "Unravelling the complex causal effects of substance use behaviours on common diseases",
+  "journal": "Communications Medicine",
+  "issn": [
+    "2730-664X"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s43856-024-00473-3",
+  "data_availability": {
+    "present": true,
+    "statement": "GWAS summary statistics of the seven SUB traits are available at https://yanglab.westlake.edu.cn/pub_data.html or https://doi.org/10.5281/zenodo.10596339 84 . All the data used in this study can be accessed by applying to the UKB . The individual-level original and pre-processed data cannot be directly shared due to restrictions set by the UKB. The numerical data underlying Figs. 1 – 4 can be found in Supplementary Data 2 , 6 , 8 , and 9 , respectively. The numerical data underlying Fig. 5 can be found in Supplementary Data 1 – 4 , 6 , 8 , 9 , and 11. All other data can be obtained from the corresponding author (or other sources, as applicable) upon reasonable request.",
+    "code_statement": "The GSMR/GSMR2 tools are integrated into the GCTA software package (v1.93.3), and the source code for GCTA v1.93.3 is available at https://yanglab.westlake.edu.cn/software/gcta/#GSMR ( https://doi.org/10.5281/zenodo.5226943 ) 85 . The GitHub repositories for the GSMR2 and GSMR R packages can be found at https://github.com/jianyanglab/gsmr2 ( https://doi.org/10.5281/zenodo.10595875 ) 86 and https://github.com/jianyanglab/gsmr ( https://doi.org/10.5281/zenodo.10595809 ) 87 , respectively. The code for the main analyses presented in this manuscript can be accessed at https://github.com/anglixue/MR_SUB ( https://doi.org/10.5281/zenodo.10586538 ) 88 .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s43856-024-00473-3",
+    "classification": "public_repository",
+    "repositories": [
+      "Zenodo",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "Zenodo"
+    ],
+    "accessions": [],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://doi.org/10.5281/zenodo.10596339",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-23T08:15:46Z",
+        "error": "HTTP 403"
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://yanglab.westlake.edu.cn/pub_data.html",
+      "https://doi.org/10.5281/zenodo.10596339",
+      "https://www.nature.com/articles/s43856-024-00473-3",
+      "https://www.ukbiobank.ac.uk/"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified",
+    "partial_on_request_clause"
+  ],
+  "paper_status": "unverified",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:48Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4394764523"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s43856-024-00473-3"
+    }
+  ]
+}

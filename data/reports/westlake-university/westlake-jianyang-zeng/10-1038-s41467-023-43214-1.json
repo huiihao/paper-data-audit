@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jianyang-zeng::https://openalex.org/W4388845139",
+  "researcher_id": "westlake-jianyang-zeng",
+  "researcher_name_en": "Jianyang Zeng",
+  "researcher_name_zh": "曾坚阳",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-023-43214-1",
+  "openalex_work_id": "https://openalex.org/W4388845139",
+  "title": "A knowledge-guided pre-training framework for improving molecular representation learning",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2023,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-023-43214-1",
+  "data_availability": {
+    "present": true,
+    "statement": "All relevant data supporting the key findings of this study are available within the article and its Supplementary Information files. The processed ChEMBL29 dataset and the datasets from the first benchmarking tests in the “Results” section can be accessed via Figshare ( https://doi.org/10.6084/m9.figshare.19914811 ). The datasets from the TDC benchmark platform are available at https://tdcommons.ai/benchmark/overview/ . The datasets from the MoleculeACE benchmark are available at https://github.com/molML/MoleculeACE . The HPK1 and FGFR1 datasets can be accessed via Figshare ( https://doi.org/10.6084/m9.figshare.24290899 ). The FDA dataset is available at https://go.drugbank.com/releases/5-1-10/downloads/approved-structure-links . The reference protein-ligand complex structures for HPK1 and FGFR1 used in this study are available in the Protein Data Bank under accession codes 7SIU [ https://www.rcsb.org/structure/7SIU ] and 5A4C [ https://www.rcsb.org/structure/5A4C ], respectively. Preliminary results from this study have been reported in the conference proceedings of ref. 58 . Source data are provided with this paper.",
+    "code_statement": "The source code of KPGT can be downloaded from the GitHub repository at https://github.com/lihan97/KPGT or the Zenodo repository at https://doi.org/10.5281/zenodo.8418818 94 .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-023-43214-1",
+    "classification": "public_repository",
+    "repositories": [
+      "figshare",
+      "PDB",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "GitHub"
+    ],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.19914811",
+        "status": "reachable",
+        "http_status": 202,
+        "checked_at": "2026-12-23T08:15:45Z",
+        "error": null
+      },
+      {
+        "url": "https://github.com/molML/MoleculeACE",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:45Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.24290899",
+        "status": "reachable",
+        "http_status": 202,
+        "checked_at": "2026-12-23T08:15:45Z",
+        "error": null
+      },
+      {
+        "url": "https://www.rcsb.org/structure/7SIU",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:45Z",
+        "error": null
+      },
+      {
+        "url": "https://www.rcsb.org/structure/5A4C",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:47Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.nature.com/articles/s41467-023-43214-1",
+      "https://doi.org/10.6084/m9.figshare.19914811",
+      "https://tdcommons.ai/benchmark/overview/",
+      "https://github.com/molML/MoleculeACE",
+      "https://doi.org/10.6084/m9.figshare.24290899",
+      "https://go.drugbank.com/releases/5-1-10/downloads/approved-structure-links",
+      "https://www.rcsb.org/structure/7SIU",
+      "https://www.rcsb.org/structure/5A4C"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:52Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4388845139"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-023-43214-1"
+    }
+  ]
+}

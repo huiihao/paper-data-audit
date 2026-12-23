@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-shang-cai::https://openalex.org/W4399740720",
+  "researcher_id": "westlake-shang-cai",
+  "researcher_name_en": "Shang Cai",
+  "researcher_name_zh": "蔡尚",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-024-49106-2",
+  "openalex_work_id": "https://openalex.org/W4399740720",
+  "title": "Progressive senescence programs induce intrinsic vulnerability to aging-related female breast cancer",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-024-49106-2",
+  "data_availability": {
+    "present": true,
+    "statement": "scRNA-seq and ChIP-seq data were deposited in GEO database under the accession number GSE195647. To review GEO accession GSE195647: Go to https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE195647 . TCGA data is from https://www.cancer.gov/ccg/research/genome-sequencing/tcga . The datasets used to perform transcription factor enrichment analysis are from the following site: ENCODE, https://maayanlab.cloud/Harmonizome/dataset/ENCODE+Transcription+Factor+Binding+Site+Profiles ; TRRUST v2, https://www.grnpedia.org/trrust ; CHEA, https://maayanlab.cloud/chea3/ . The mouse genome mm10(M25) was obtained from GENCODE database. Source data are provided as a Source Data file ( https://doi.org/10.6084/m9.figshare.25521706 ). The remaining data are available within the Article, Supplementary Information or Source Data file.",
+    "code_statement": "The custom code used for this paper is available on GitHub ( https://github.com/Liuxiaoqin95/MaSC_aging ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-024-49106-2",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "figshare",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE195647"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE195647",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:30Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.25521706",
+        "status": "reachable",
+        "http_status": 202,
+        "checked_at": "2026-12-23T08:16:30Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE195647",
+      "https://www.cancer.gov/ccg/research/genome-sequencing/tcga",
+      "https://maayanlab.cloud/Harmonizome/dataset/ENCODE+Transcription+Factor+Binding+Site+Profiles",
+      "https://www.grnpedia.org/trrust",
+      "https://maayanlab.cloud/chea3/",
+      "https://doi.org/10.6084/m9.figshare.25521706"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:33Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4399740720"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-024-49106-2"
+    }
+  ]
+}

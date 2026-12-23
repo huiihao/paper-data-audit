@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jian-yang::https://openalex.org/W4220729480",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41586-022-04576-6",
+  "openalex_work_id": "https://openalex.org/W4220729480",
+  "title": "Whole-genome sequencing reveals host factors underlying critical COVID-19",
+  "journal": "Nature",
+  "issn": [
+    "0028-0836",
+    "1476-4687"
+  ],
+  "year": 2022,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41586-022-04576-6",
+  "data_availability": {
+    "present": true,
+    "statement": "All data are available through https://genomicc.org/data . This includes downloadable summary data tables and instructions for applying to access individual-level data. Individual-level genome sequence data for the COVID-19 severe and mild cohorts can be analysed by qualified researchers in the UK Outbreak Data Analysis Platform at the University of Edinburgh by application at https://genomicc.org/data . Genomic data for the 100,000 Genomes Project participants and a subset of COVID-19 cases are also available through the Genomics England research environment, which can be accessed by application at https://www.genomicsengland.co.uk/join-a-gecip-domain . The full GWAS summary statistics for the 23andMe discovery dataset are available through 23andMe to qualified researchers under an agreement with 23andMe that protects the privacy of the 23andMe participants. More information and access to the data are provided at https://research.23andMe.com/dataset-access/ .",
+    "code_statement": "Code to calculate the imputation of P values based on LD SNPs is available at https://github.com/baillielab/GenOMICC_GWAS .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41586-022-04576-6",
+    "classification": "unclear",
+    "repositories": [],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://genomicc.org/data",
+      "https://www.genomicsengland.co.uk/join-a-gecip-domain",
+      "https://research.23andMe.com/dataset-access/"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "statement_unclear"
+  ],
+  "paper_status": "needs_review",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:53Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4220729480"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41586-022-04576-6"
+    }
+  ]
+}

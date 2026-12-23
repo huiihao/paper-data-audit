@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-tiannan-guo::https://openalex.org/W4391752645",
+  "researcher_id": "westlake-tiannan-guo",
+  "researcher_name_en": "Tiannan Guo",
+  "researcher_name_zh": "郭天南",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s43018-024-00725-0",
+  "openalex_work_id": "https://openalex.org/W4391752645",
+  "title": "Integrated multiomic profiling of breast cancer in the Chinese population reveals patient stratification and therapeutic vulnerabilities",
+  "journal": "Nature Cancer",
+  "issn": [
+    "2662-1347"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "green",
+  "landing_page_url": "https://doi.org/10.1038/s43018-024-00725-0",
+  "data_availability": {
+    "present": true,
+    "statement": "WES, CNA, RNA-seq and metabolome data that support the findings of this study have been deposited in the Genome Sequence Archive database under accession code PRJCA017539 . MS data have been deposited in iProX under accession code IPX0006535000 . Human breast cancer genomic, transcriptomic data and protein data were derived from the FUSCC targeted sequencing cohort, TCGA Research Network, Molecular Taxonomy of Breast Cancer International Consortium (METABRIC) and Clinical Proteomic Tumor Analysis Consortium (CPTAC). The datasets derived from TCGA, METABRIC and CPTAC are available at the cBioPortal website ( www.cbioportal.org/ ). FUSCC targeted sequencing data are available in the Fudan Data Portal ( https://data.3steps.cn/cdataportal/ ). All other data supporting the findings of this study are available from the corresponding author on reasonable request. Source data are provided with this paper.",
+    "code_statement": "All data analysis and processing were conducted using published software packages whose details have been previously described and referenced within the Methods . No new code or mathematical algorithms were generated from this manuscript.",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s43018-024-00725-0",
+    "classification": "public_repository",
+    "repositories": [
+      "GSA",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA017539",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:43Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA017539",
+      "https://www.iprox.cn/page/project.html?id=IPX0006535000",
+      "http://www.cbioportal.org/",
+      "https://data.3steps.cn/cdataportal/",
+      "https://www.nature.com/articles/s43018-024-00725-0"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "partial_on_request_clause"
+  ],
+  "paper_status": "needs_review",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:44Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4391752645"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s43018-024-00725-0"
+    }
+  ]
+}

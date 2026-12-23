@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-poyi-ho::https://openalex.org/W4392808757",
+  "researcher_id": "westlake-poyi-ho",
+  "researcher_name_en": "Po-Yi Ho",
+  "researcher_name_zh": "何柏毅",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41564-024-01625-w",
+  "openalex_work_id": "https://openalex.org/W4392808757",
+  "title": "Resource competition predicts assembly of gut bacterial communities in vitro",
+  "journal": "Nature Microbiology",
+  "issn": [
+    "2058-5276"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "green",
+  "landing_page_url": "https://doi.org/10.1038/s41564-024-01625-w",
+  "data_availability": {
+    "present": true,
+    "statement": "All data are available at the Zenodo repository ( https://doi.org/10.5281/zenodo.7535703 ). Metabolomics data are available in the NIH Metabolomics Workbench under ST002832, ST002833 and ST002834. Sequencing data are available under ENA study PRJEB72096 . Source data are provided with this paper.",
+    "code_statement": "All code are available at the Zenodo repository ( https://doi.org/10.5281/zenodo.7535703 ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41564-024-01625-w",
+    "classification": "public_repository",
+    "repositories": [
+      "SRA",
+      "Zenodo",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "Zenodo"
+    ],
+    "accessions": [
+      "PRJEB72096"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://doi.org/10.5281/zenodo.7535703",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-23T08:16:23Z",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJEB72096",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:23Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "https://www.ebi.ac.uk/ena/data/view/PRJEB72096"
+    ],
+    "all_links": [
+      "https://doi.org/10.5281/zenodo.7535703",
+      "https://www.ebi.ac.uk/ena/data/view/PRJEB72096",
+      "https://www.nature.com/articles/s41564-024-01625-w",
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJEB72096"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified",
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:27Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4392808757"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41564-024-01625-w"
+    }
+  ]
+}

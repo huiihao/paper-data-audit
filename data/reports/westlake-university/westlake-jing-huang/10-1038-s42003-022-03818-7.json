@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jing-huang::https://openalex.org/W4292212889",
+  "researcher_id": "westlake-jing-huang",
+  "researcher_name_en": "Jing Huang",
+  "researcher_name_zh": "黄晶",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s42003-022-03818-7",
+  "openalex_work_id": "https://openalex.org/W4292212889",
+  "title": "A thermodynamic investigation of amyloid precursor protein processing by human γ-secretase",
+  "journal": "Communications Biology",
+  "issn": [
+    "2399-3642"
+  ],
+  "year": 2022,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s42003-022-03818-7",
+  "data_availability": {
+    "present": true,
+    "statement": "The initial data and GROMACS/PLUMED input files required in MD simulations to reproduce the results reported in this paper are available on PLUMED-NEST ( www.plumed-nest.org ), the public repository of the PLUMED consortium, as plumID:22.000. Source data corresponding to the figures are provided in the supplementary data.",
+    "code_statement": "All software used for this study are available and the links are provided as follows. For simulation systems setup: CHARMM c42b1 ( https://www.charmm.org/archive/charmm/program/ ). For MD simulations: OpenMM 7.5.0 ( https://simtk.org/projects/openmm ), Gromacs-2018.6 package ( ftp://ftp.gromacs.org/pub/gromacs/gromacs-2018.6.tar.gz ), PLUMED 2.5 plugin ( https://github.com/plumed/plumed2 ). For data analysis: VMD ( http://www.ks.uiuc.edu/Research/vmd/ ), PyMOL ( https://pymol.org/2/ ), METAGUI3 ( https://github.com/metagui/metagui3 ), PLUMED-GUI ( https://github.com/giorginolab/vmd_plumed ), MDAnalysis package ( https://www.mdanalysis.org/ ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s42003-022-03818-7",
+    "classification": "supplementary_only",
+    "repositories": [],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [],
+    "generic_resource_links": [],
+    "all_links": [
+      "http://www.plumed-nest.org"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "supplementary_only"
+  ],
+  "paper_status": "supplementary_only",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:01Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4292212889"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s42003-022-03818-7"
+    }
+  ]
+}

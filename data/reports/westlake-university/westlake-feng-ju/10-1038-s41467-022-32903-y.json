@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-feng-ju::https://openalex.org/W4295488767",
+  "researcher_id": "westlake-feng-ju",
+  "researcher_name_en": "Feng Ju",
+  "researcher_name_zh": "鞠峰",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-022-32903-y",
+  "openalex_work_id": "https://openalex.org/W4295488767",
+  "title": "Polyvinyl chloride degradation by a bacterium isolated from the gut of insect larvae",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2022,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-022-32903-y",
+  "data_availability": {
+    "present": true,
+    "statement": "The 16 S rRNA gene amplicon sequence, complete genome sequence, and raw transcriptomic data of strain EMBL-1 generated in this study have been deposited in the NCBI database under accession code MZ475068, CP079802, and PRJNA866083, respectively. The mass spectrometry proteomics data have been deposited to the ProteomeXchange Consortium via the PRIDE partner repository with the dataset identifier PXD035850. Source data are provided with this paper.",
+    "code_statement": null,
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-022-32903-y",
+    "classification": "public_repository",
+    "repositories": [
+      "SRA",
+      "PRIDE"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "PRJNA866083",
+      "PXD035850"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA866083",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:15:29Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD035850",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:15:29Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.nature.com/articles/s41467-022-32903-y",
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA866083",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD035850"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:15:32Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4295488767"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-022-32903-y"
+    }
+  ]
+}

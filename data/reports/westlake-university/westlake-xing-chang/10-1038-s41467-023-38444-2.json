@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-xing-chang::https://openalex.org/W4376641478",
+  "researcher_id": "westlake-xing-chang",
+  "researcher_name_en": "Xing Chang",
+  "researcher_name_zh": "常兴",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-023-38444-2",
+  "openalex_work_id": "https://openalex.org/W4376641478",
+  "title": "Microbiota-assisted iron uptake promotes immune tolerance in the intestine",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2023,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-023-38444-2",
+  "data_availability": {
+    "present": true,
+    "statement": "The high-throughput sequencing data generated in this paper has been deposited in the GEO under accession number GSE195607 ( https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE195604 ). Taxonomic and functional profiles for HMP2 metabolomes (MBX) and host transcriptomes (HTX) were downloaded from http://ibdmdb.org in July 2020. Mass spectra data in PRISM were downloaded from metabolomics workbench study ST000923. Source data are provided as a Source Data file with the paper. Source data are provided with this paper.",
+    "code_statement": null,
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-023-38444-2",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE195607",
+      "GSE195604"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE195604",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:46Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE195607",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:46Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE195604",
+      "http://ibdmdb.org",
+      "https://www.nature.com/articles/s41467-023-38444-2",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE195607"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:48Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4376641478"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-023-38444-2"
+    }
+  ]
+}

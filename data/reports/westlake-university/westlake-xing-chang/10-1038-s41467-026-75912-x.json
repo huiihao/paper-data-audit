@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-xing-chang::https://openalex.org/W7169788467",
+  "researcher_id": "westlake-xing-chang",
+  "researcher_name_en": "Xing Chang",
+  "researcher_name_zh": "常兴",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-026-75912-x",
+  "openalex_work_id": "https://openalex.org/W7169788467",
+  "title": "Incorporating AI-optimized zinc finger proteins enhances the efficiencies and targeting ranges of miniature base editors",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-026-75912-x",
+  "data_availability": {
+    "present": true,
+    "statement": "RNA-seq dataset generated in this study has been deposited in GEO under accession number GSE294498 . Whole genome sequencing (WGS) dataset has been deposited in SRA under accession number PRJNA1427594 . Source data of Figs. 1 − 6 and Supplementary Figs. 1 – 19 are presented with the paper. Source data are provided with this paper.",
+    "code_statement": null,
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-026-75912-x",
+    "classification": "public_repository",
+    "repositories": [
+      "SRA",
+      "GEO",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "PRJNA1427594",
+      "GSE294498"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE294498",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:43Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1427594",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:43Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE294498",
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1427594",
+      "https://www.nature.com/articles/s41467-026-75912-x"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:45Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7169788467"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-026-75912-x"
+    }
+  ]
+}

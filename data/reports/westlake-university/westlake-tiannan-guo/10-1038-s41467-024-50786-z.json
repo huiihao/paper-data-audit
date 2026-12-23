@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-tiannan-guo::https://openalex.org/W4401165461",
+  "researcher_id": "westlake-tiannan-guo",
+  "researcher_name_en": "Tiannan Guo",
+  "researcher_name_zh": "郭天南",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-024-50786-z",
+  "openalex_work_id": "https://openalex.org/W4401165461",
+  "title": "Proteomic landscape of epithelial ovarian cancer",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-024-50786-z",
+  "data_availability": {
+    "present": true,
+    "statement": "The raw proteomics data generated during this study have been archived in the iProX database and are accessible via the following identifier: PXD053625 , also available as IPX0004169000 . The raw targeted genomic data are available at the Genome Sequence Archive (GSA) under accession ID HRA007126 ; also available under accession number PRJCA024971 . The remaining data are available within the Article, Supplementary Information or Source Data file.",
+    "code_statement": "The specific R codes used in this study is publicly available on Zenodo at https://doi.org/10.5281/zenodo.11284219 120 .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-024-50786-z",
+    "classification": "public_repository",
+    "repositories": [
+      "GSA",
+      "PRIDE",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "PXD053625",
+      "HRA007126"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://ngdc.cncb.ac.cn/gsa-human/browse/HRA007126",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:45Z",
+        "error": null
+      },
+      {
+        "url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA024971",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-23T08:16:45Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD053625",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:45Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD053625"
+    ],
+    "all_links": [
+      "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD053625",
+      "https://www.iprox.cn/page/project.html?id=IPX0004169000",
+      "https://ngdc.cncb.ac.cn/gsa-human/browse/HRA007126",
+      "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA024971",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD053625"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:49Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4401165461"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-024-50786-z"
+    }
+  ]
+}

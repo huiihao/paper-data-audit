@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "watchlist.schema.json",
+  "title": "Human-reviewed watchlist entry",
+  "type": "object",
+  "required": [
+    "schema_version", "id", "researcher_id", "status", "claims",
+    "submitted_by", "created_at", "evidence_bundle", "maintainer_review"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"type": "string"},
+    "id": {"type": "string", "pattern": "^WL-[0-9]{4}-[0-9]{4}$"},
+    "researcher_id": {"type": "string"},
+    "status": {
+      "type": "string",
+      "enum": ["under_review", "evidence_verified", "cleared", "rejected"]
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["paper_doi", "claim", "evidence_refs"],
+        "additionalProperties": false,
+        "properties": {
+          "paper_doi": {"type": "string"},
+          "claim": {"type": "string"},
+          "evidence_refs": {"type": "array", "items": {"type": "string"}, "minItems": 1}
+        }
+      }
+    },
+    "submitted_by": {
+      "type": "object",
+      "required": ["github", "contact"],
+      "additionalProperties": true,
+      "properties": {
+        "github": {"type": "string"},
+        "contact": {"type": "string"},
+        "affiliation": {"type": "string"}
+      }
+    },
+    "created_at": {"type": "string"},
+    "evidence_bundle": {"type": "string"},
+    "right_of_reply": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "notified_at": {"type": ["string", "null"]},
+        "response": {"type": ["string", "null"]},
+        "response_url": {"type": ["string", "null"]}
+      }
+    },
+    "maintainer_review": {
+      "type": "object",
+      "required": ["decision"],
+      "additionalProperties": true,
+      "properties": {
+        "decision": {"type": "string", "enum": ["pending", "accepted", "rejected"]},
+        "reviewer": {"type": ["string", "null"]},
+        "reviewed_at": {"type": ["string", "null"]},
+        "notes": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-jusheng-zheng::https://openalex.org/W4319057789",
+  "researcher_id": "westlake-jusheng-zheng",
+  "researcher_name_en": "Ju-Sheng Zheng",
+  "researcher_name_zh": "郑钜圣",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-023-36256-y",
+  "openalex_work_id": "https://openalex.org/W4319057789",
+  "title": "Comparison of fecal and blood metabolome reveals inconsistent associations of the gut microbiota with cardiometabolic diseases",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2023,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-023-36256-y",
+  "data_availability": {
+    "present": true,
+    "statement": "The raw data of metagenomic sequencing in this study have been deposited in the Genome Sequence Archive (GSA) ( https://ngdc.cncb.ac.cn/gsa/ ) at accession number CRA008796. The fecal and serum metabolomics data have been deposited in the Metabolomics Workbench at study ID ST002337 and ST001669, respectively. UCSC hg19 is available from https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_19/GRCh37.p13.genome.fa.gz . The data associated with this study are presented in the paper (Supplementary Data 1 - 5 and Source Data). The metadata are available under restricted access due to participant consent and privacy regulations of our cohort, access can be obtained by request to the corresponding author (Yu-ming Chen: [redacted-email]) Source data are provided with this paper.",
+    "code_statement": "Analysis codes are available via https://github.com/nutrition-westlake/Paired-comparisons-between-the-fecal-and-blood-metabolites-in-their-associations-with-gut-microbiota/tree/main 56 .",
+    "redacted": true,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-023-36256-y",
+    "classification": "public_repository",
+    "repositories": [
+      "GSA"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "CRA008796"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA008796",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-23T08:16:06Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "https://ngdc.cncb.ac.cn/gsa/",
+      "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_19/GRCh37.p13.genome.fa.gz"
+    ],
+    "all_links": [
+      "https://ngdc.cncb.ac.cn/gsa/",
+      "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_19/GRCh37.p13.genome.fa.gz",
+      "https://www.nature.com/articles/s41467-023-36256-y",
+      "https://ngdc.cncb.ac.cn/gsa/browse/CRA008796"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-23T08:16:07Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4319057789"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-023-36256-y"
+    }
+  ]
+}
