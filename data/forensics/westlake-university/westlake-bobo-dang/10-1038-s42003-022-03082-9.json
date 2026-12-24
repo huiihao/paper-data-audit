@@ -11,7 +11,7 @@
   "journal": "Communications Biology",
   "year": 2022,
   "article_url": "https://www.nature.com/articles/s42003-022-03082-9",
-  "checked_at": "2026-12-23T10:48:47Z",
+  "checked_at": "2026-12-24T03:36:56Z",
   "generator": "paper-data-audit forensics",
   "image_reuse": {
     "status": "checked",
@@ -152,6 +152,7 @@
               "state": "visible",
               "formula_cells": 84,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 18,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 13,
@@ -163,6 +164,7 @@
               "state": "visible",
               "formula_cells": 106,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 18,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 13,
@@ -173,6 +175,7 @@
           "sheet_count": 2,
           "formula_cells": 190,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 36,
           "rng_functions": {},
           "formula_functions": {
             "SUM": 8,
@@ -361,6 +364,296 @@
               "cached_value": "0.25433526011560692"
             }
           ],
+          "derived_formula_samples": [
+            {
+              "sheet": "Sheet1",
+              "cell": "D3",
+              "formula": "C3/173*100",
+              "cached_value": "0",
+              "source_cell": "C3",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet1",
+              "cell": "D4",
+              "formula": "C4/173",
+              "cached_value": "1.1560693641618497E-2",
+              "source_cell": "C4",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet1",
+              "cell": "D5",
+              "formula": "C5/173",
+              "cached_value": "0.25433526011560692",
+              "source_cell": "C5",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet1",
+              "cell": "C42",
+              "formula": "B42*0.5",
+              "cached_value": "2.7575000000000003",
+              "source_cell": "B42",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet1",
+              "cell": "I42",
+              "formula": "H42*0.5",
+              "cached_value": "1.56525",
+              "source_cell": "H42",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet1",
+              "cell": "C43",
+              "formula": "B43*0.5",
+              "cached_value": "4.2872500000000002",
+              "source_cell": "B43",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet1",
+              "cell": "I43",
+              "formula": "H43*0.5",
+              "cached_value": "1.9159999999999999",
+              "source_cell": "H43",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet1",
+              "cell": "E53",
+              "formula": "D53*0.5",
+              "cached_value": "0.40875",
+              "source_cell": "D53",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet1",
+              "cell": "E54",
+              "formula": "D54*0.5",
+              "cached_value": "0.73899999999999999",
+              "source_cell": "D54",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet1",
+              "cell": "K54",
+              "formula": "J54*0.5",
+              "cached_value": "0.4425",
+              "source_cell": "J54",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet1",
+              "cell": "K55",
+              "formula": "J55*0.5",
+              "cached_value": "1.7135",
+              "source_cell": "J55",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet1",
+              "cell": "I58",
+              "formula": "H58*0.5",
+              "cached_value": "11.411750000000001",
+              "source_cell": "H58",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet1",
+              "cell": "C68",
+              "formula": "B68/765.803*100",
+              "cached_value": "1.7560652021472885",
+              "source_cell": "B68",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet1",
+              "cell": "C69",
+              "formula": "B69/765.803*100",
+              "cached_value": "92.554743191134008",
+              "source_cell": "B69",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet1",
+              "cell": "C74",
+              "formula": "B74/318.698*100",
+              "cached_value": "1.1550119548914648",
+              "source_cell": "B74",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet1",
+              "cell": "C75",
+              "formula": "B75/318.698*100",
+              "cached_value": "22.989162153512105",
+              "source_cell": "B75",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet1",
+              "cell": "C82",
+              "formula": "B82/536.59*100",
+              "cached_value": "44.982947874541082",
+              "source_cell": "B82",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet1",
+              "cell": "C83",
+              "formula": "B83/536.59*100",
+              "cached_value": "37.264205445498426",
+              "source_cell": "B83",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet2",
+              "cell": "D3",
+              "formula": "C3/173*100",
+              "cached_value": "0",
+              "source_cell": "C3",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet2",
+              "cell": "D4",
+              "formula": "C4/173",
+              "cached_value": "1.1560693641618497E-2",
+              "source_cell": "C4",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet2",
+              "cell": "D5",
+              "formula": "C5/173",
+              "cached_value": "0.25433526011560692",
+              "source_cell": "C5",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet2",
+              "cell": "C42",
+              "formula": "B42*0.5",
+              "cached_value": "2.7575000000000003",
+              "source_cell": "B42",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet2",
+              "cell": "I42",
+              "formula": "H42*0.5",
+              "cached_value": "1.56525",
+              "source_cell": "H42",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet2",
+              "cell": "C43",
+              "formula": "B43*0.5",
+              "cached_value": "4.2872500000000002",
+              "source_cell": "B43",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet2",
+              "cell": "I43",
+              "formula": "H43*0.5",
+              "cached_value": "1.9159999999999999",
+              "source_cell": "H43",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet2",
+              "cell": "E53",
+              "formula": "D53*0.5",
+              "cached_value": "0.40875",
+              "source_cell": "D53",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet2",
+              "cell": "E54",
+              "formula": "D54*0.5",
+              "cached_value": "0.73899999999999999",
+              "source_cell": "D54",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet2",
+              "cell": "K54",
+              "formula": "J54*0.5",
+              "cached_value": "0.4425",
+              "source_cell": "J54",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet2",
+              "cell": "K55",
+              "formula": "J55*0.5",
+              "cached_value": "1.7135",
+              "source_cell": "J55",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet2",
+              "cell": "I58",
+              "formula": "H58*0.5",
+              "cached_value": "11.411750000000001",
+              "source_cell": "H58",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet2",
+              "cell": "C68",
+              "formula": "B68/765.803*100",
+              "cached_value": "1.7560652021472885",
+              "source_cell": "B68",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet2",
+              "cell": "C69",
+              "formula": "B69/765.803*100",
+              "cached_value": "92.554743191134008",
+              "source_cell": "B69",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet2",
+              "cell": "C74",
+              "formula": "B74/318.698*100",
+              "cached_value": "1.1550119548914648",
+              "source_cell": "B74",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet2",
+              "cell": "C75",
+              "formula": "B75/318.698*100",
+              "cached_value": "22.989162153512105",
+              "source_cell": "B75",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet2",
+              "cell": "C82",
+              "formula": "B82/536.59*100",
+              "cached_value": "44.982947874541082",
+              "source_cell": "B82",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Sheet2",
+              "cell": "C83",
+              "formula": "B83/536.59*100",
+              "cached_value": "37.264205445498426",
+              "source_cell": "B83",
+              "kind": "single_reference_arithmetic"
+            }
+          ],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -371,6 +664,7 @@
           "numeric_columns_checked": 26,
           "numeric_findings": [],
           "signals": [
+            "supplement_formula_derived_values",
             "supplement_formula_present"
           ],
           "notes": []
@@ -389,6 +683,7 @@
       }
     ],
     "signals": [
+      "supplement_formula_derived_values",
       "supplement_formula_present"
     ],
     "notes": [
@@ -396,15 +691,18 @@
     ]
   },
   "signals": [
+    "supplement_formula_derived_values",
     "supplement_formula_present"
   ],
-  "review_priority": "info",
+  "review_priority": "low",
   "human_review": {
     "status": "not_reviewed"
   },
   "limitations": [
     "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
     "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
     "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
   ]
 }

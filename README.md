@@ -38,8 +38,9 @@
 4. 只对**具体记录链接**（仓库记录 URL 或由登记号推导的链接）做可达性检查；UniProt、PDB 首页等“论文使用的通用资源”不算作论文自身数据的公开证据。结果保存成可追溯的 JSON 报告。
 5. 生成机器名单，并支持社区通过 PR 提交更正与带证据的人工复核条目。
 6. 在 CI 中校验 schema、统计一致性、证据包哈希与 PR 必备信息。
-7. 抓取论文图件与补充表格，做图片精确/感知重复、XLSX 公式与数值结构分诊，输出
-   独立于数据可得性报告的机器线索。
+7. 抓取论文图件与补充表格，做图片精确/感知重复、XLSX 公式（随机数公式与
+   `=A1+0.3` 类单引用派生公式）、数值重复块、末位数字卡方与 Benford 首位数字分诊，
+   输出独立于数据可得性报告的机器线索。
 
 **不做：**
 
@@ -60,7 +61,7 @@
 | [`data/lists/no-target-papers.json`](data/lists/no-target-papers.json) | 作者身份已确认，但 2015 年以来没有进入检查范围的论文（不代表没有论文） |
 | [`data/lists/unresolved-authors.json`](data/lists/unresolved-authors.json) | 尚未能确认 OpenAlex 作者身份 |
 | [`data/lists/watchlist.json`](data/lists/watchlist.json) | 人工复核并接受的证据条目，初始为空 |
-| [`data/lists/forensics-flags.json`](data/lists/forensics-flags.json) | 图像/补充表格/数值结构机器线索，状态为 `machine_signal_review`，只收 high/medium，**不是嫌疑名单** |
+| [`data/lists/forensics-flags.json`](data/lists/forensics-flags.json) | 图像/补充表格/数值结构机器线索，状态为 `machine_signal_review`，只收 high/medium（随机数公式、图片精确/近重复），**不是嫌疑名单** |
 
 ### 论文级状态
 

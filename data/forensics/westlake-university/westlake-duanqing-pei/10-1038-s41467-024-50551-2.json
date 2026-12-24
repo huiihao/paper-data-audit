@@ -1,0 +1,668 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-duanqing-pei::https://openalex.org/W4400916720",
+  "researcher_id": "westlake-duanqing-pei",
+  "researcher_name_en": "Duanqing Pei",
+  "researcher_name_zh": "裴端卿",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-024-50551-2",
+  "openalex_work_id": "https://openalex.org/W4400916720",
+  "title": "Engineering mouse cell fate controller by rational design",
+  "journal": "Nature Communications",
+  "year": 2024,
+  "article_url": "https://www.nature.com/articles/s41467-024-50551-2",
+  "checked_at": "2026-12-24T02:47:26Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 4,
+    "figures_fetched": 4,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-50551-2/MediaObjects/41467_2024_50551_Fig1_HTML.png",
+        "filename": "41467_2024_50551_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "b5ff47c054983172200164e7b2b42f4a04482b4d0280b97866febcc0b506ca76",
+        "bytes": 304106,
+        "width": 1200,
+        "height": 716,
+        "dhash": "47a7a3d307727299",
+        "phash": "d9b2ae5449a6b449",
+        "detail_stddev": 57.346,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-50551-2/MediaObjects/41467_2024_50551_Fig2_HTML.png",
+        "filename": "41467_2024_50551_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "91584a048fe3401667eafd86c163294215adff1e248adbd83e2d1bc3bed9d3ca",
+        "bytes": 338723,
+        "width": 1200,
+        "height": 689,
+        "dhash": "90b296b2207a5a9a",
+        "phash": "daa5b54aa568a45a",
+        "detail_stddev": 73.138,
+        "error": null
+      },
+      {
+        "label": "Fig. 3",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-50551-2/MediaObjects/41467_2024_50551_Fig3_HTML.png",
+        "filename": "41467_2024_50551_Fig3_HTML.png",
+        "status": "hashed",
+        "sha256": "a679bffb2106ced1ed08481a81171dce756e4171181222b6e2a4c9e724ce2efa",
+        "bytes": 786410,
+        "width": 1200,
+        "height": 1652,
+        "dhash": "c496ccceceaeaaab",
+        "phash": "b333268cccccd166",
+        "detail_stddev": 56.317,
+        "error": null
+      },
+      {
+        "label": "Fig. 4",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-50551-2/MediaObjects/41467_2024_50551_Fig4_HTML.png",
+        "filename": "41467_2024_50551_Fig4_HTML.png",
+        "status": "hashed",
+        "sha256": "dd9deb42f99efaf0f4b20643c66b952ce892b39b6da7caf3041f0fb8bf0f97dd",
+        "bytes": 863973,
+        "width": 1200,
+        "height": 1498,
+        "dhash": "2c2626b3088626a2",
+        "phash": "d5560a09f15ea6aa",
+        "detail_stddev": 44.763,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "checked",
+    "files_found": 4,
+    "files_inspected": 1,
+    "files_skipped": 3,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-50551-2/MediaObjects/41467_2024_50551_MOESM1_ESM.pdf",
+        "label": "Supplementary Information (download PDF )",
+        "filename": "41467_2024_50551_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-50551-2/MediaObjects/41467_2024_50551_MOESM2_ESM.pdf",
+        "label": "Peer Review File (download PDF )",
+        "filename": "41467_2024_50551_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-50551-2/MediaObjects/41467_2024_50551_MOESM3_ESM.pdf",
+        "label": "Reporting summary (download PDF )",
+        "filename": "41467_2024_50551_MOESM3_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-50551-2/MediaObjects/41467_2024_50551_MOESM4_ESM.xlsx",
+        "label": "source data (download XLSX )",
+        "filename": "41467_2024_50551_MOESM4_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "8fe9f5db02f9b30802685fd821f4a5af66d0e36d7769f410d918c8a0612be22a",
+        "bytes": 16529096,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Fig.1",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 33,
+              "numeric_findings": 20,
+              "protected": false
+            },
+            {
+              "name": "Fig.2",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 9,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig.4",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 16,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig.S1",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 27,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig.S2",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 30,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig.S3",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 56,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig.S4",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 16,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Primer related to fig.1g, S2b",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 2,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Gel related to fig.1g, S2b",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "MS repeat1 for fig.2b",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "MS repeat2 for fig.2b",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Processed IP-MS data",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            }
+          ],
+          "sheet_count": 12,
+          "formula_cells": 0,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 189,
+          "numeric_findings": [
+            {
+              "sheet": "Fig.1",
+              "column": "AA",
+              "kind": "constant",
+              "rows": 11,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Fig.1",
+              "column": "AB",
+              "kind": "constant",
+              "rows": 11,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Fig.1",
+              "column": "AC",
+              "kind": "constant",
+              "rows": 11,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Fig.1",
+              "column": "AD",
+              "kind": "constant",
+              "rows": 11,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Fig.1",
+              "column": "AE",
+              "kind": "constant",
+              "rows": 11,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Fig.1",
+              "column": "AF",
+              "kind": "constant",
+              "rows": 11,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Fig.1",
+              "column": "AG",
+              "kind": "constant",
+              "rows": 11,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Fig.1",
+              "column": "AH",
+              "kind": "constant",
+              "rows": 11,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Fig.1",
+              "column": "AI",
+              "kind": "constant",
+              "rows": 11,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Fig.1",
+              "column": "AJ",
+              "kind": "constant",
+              "rows": 11,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Fig.1",
+              "column": "Q",
+              "kind": "repeated_values",
+              "rows": 16,
+              "detail": "4 unique values among 16 rows; most common value occurs 13 times",
+              "sample": [
+                0,
+                3,
+                10,
+                12,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Fig.1",
+              "column": "R",
+              "kind": "repeated_values",
+              "rows": 16,
+              "detail": "3 unique values among 16 rows; most common value occurs 14 times",
+              "sample": [
+                0,
+                1,
+                3,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Fig.1",
+              "column": "S",
+              "kind": "constant",
+              "rows": 11,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Fig.1",
+              "column": "T",
+              "kind": "constant",
+              "rows": 11,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Fig.1",
+              "column": "U",
+              "kind": "constant",
+              "rows": 11,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Fig.1",
+              "column": "V",
+              "kind": "constant",
+              "rows": 11,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Fig.1",
+              "column": "W",
+              "kind": "constant",
+              "rows": 11,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Fig.1",
+              "column": "X",
+              "kind": "constant",
+              "rows": 11,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Fig.1",
+              "column": "Y",
+              "kind": "constant",
+              "rows": 11,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Fig.1",
+              "column": "Z",
+              "kind": "constant",
+              "rows": 11,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "signals": [
+            "supplement_numeric_anomalies"
+          ],
+          "notes": []
+        }
+      }
+    ],
+    "signals": [
+      "supplement_numeric_anomalies"
+    ],
+    "notes": [
+      "PDFs, movies and other non-tabular supplements are not inspected."
+    ]
+  },
+  "signals": [
+    "supplement_numeric_anomalies"
+  ],
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-tiannan-guo::https://openalex.org/W4290207280",
+  "researcher_id": "westlake-tiannan-guo",
+  "researcher_name_en": "Tiannan Guo",
+  "researcher_name_zh": "郭天南",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41596-022-00727-1",
+  "openalex_work_id": "https://openalex.org/W4290207280",
+  "title": "High-throughput proteomic sample preparation using pressure cycling technology",
+  "journal": "Nature Protocols",
+  "year": 2022,
+  "article_url": "https://www.nature.com/articles/s41596-022-00727-1",
+  "checked_at": "2026-12-24T03:38:41Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 4,
+    "figures_fetched": 4,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41596-022-00727-1/MediaObjects/41596_2022_727_Fig1_HTML.png",
+        "filename": "41596_2022_727_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "21581287ef7a79a0d5b57ba9d259170d41439bee6c5bfd3b3cfcde292afa1a7e",
+        "bytes": 20004,
+        "width": 312,
+        "height": 144,
+        "dhash": "30f2c5355f3332d0",
+        "phash": "e69d64232ba3b146",
+        "detail_stddev": 25.193,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41596-022-00727-1/MediaObjects/41596_2022_727_Fig2_HTML.png",
+        "filename": "41596_2022_727_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "0a0081d4364d00516d1e8bb81ea2dd3f4e0b8a5c1d312c769e1d604abb0606eb",
+        "bytes": 41604,
+        "width": 312,
+        "height": 242,
+        "dhash": "7a3a6aea6aaaa6e7",
+        "phash": "80ffc5bd3c62b024",
+        "detail_stddev": 22.918,
+        "error": null
+      },
+      {
+        "label": "Fig. 3",
+        "kind": "main",
+        "url": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41596-022-00727-1/MediaObjects/41596_2022_727_Fig3_HTML.png",
+        "filename": "41596_2022_727_Fig3_HTML.png",
+        "status": "hashed",
+        "sha256": "b22f1a192aa0fbd11ddab170d5cce0773f1deb1e01063c6e54df8886e0c21a3c",
+        "bytes": 20329,
+        "width": 312,
+        "height": 262,
+        "dhash": "59c82c4ac6e6e0e6",
+        "phash": "ec4ab5b5906832a7",
+        "detail_stddev": 49.583,
+        "error": null
+      },
+      {
+        "label": "Fig. 4",
+        "kind": "main",
+        "url": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41596-022-00727-1/MediaObjects/41596_2022_727_Fig4_HTML.png",
+        "filename": "41596_2022_727_Fig4_HTML.png",
+        "status": "hashed",
+        "sha256": "97a9f0b08c8a38b513cc549e40045e647bac26d07216a8b81517d56ea2217bd6",
+        "bytes": 24497,
+        "width": 280,
+        "height": 312,
+        "dhash": "a0a9a5909cecacec",
+        "phash": "c8b3b06cb7c08cb3",
+        "detail_stddev": 53.582,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "partial",
+    "files_found": 6,
+    "files_inspected": 0,
+    "files_skipped": 4,
+    "files_failed": 2,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41596-022-00727-1/MediaObjects/41596_2022_727_MOESM1_ESM.pdf",
+        "label": "Supplementary Information (download PDF )",
+        "filename": "41596_2022_727_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41596-022-00727-1/MediaObjects/41596_2022_727_MOESM2_ESM.xlsx",
+        "label": "Supplementary Data 1 (download XLSX )",
+        "filename": "41596_2022_727_MOESM2_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "parse_error",
+        "sha256": "036c623d20125feb1b9276e07092f0665c4330cd9c1143fdf6017c1b8df89782",
+        "bytes": 47851436,
+        "error": "ValueError: worksheet 'a_MK_FF' XML is too large",
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41596-022-00727-1/MediaObjects/41596_2022_727_MOESM3_ESM.xlsx",
+        "label": "Supplementary Data 2 (download XLSX )",
+        "filename": "41596_2022_727_MOESM3_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "parse_error",
+        "sha256": "49acc1dd78c8882548e86d841fb2c722ffbf4137989c54040a7a2275ef5f1caf",
+        "bytes": 43637620,
+        "error": "ValueError: package member xl/worksheets/sheet3.xml is too large",
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41596-022-00727-1/MediaObjects/41596_2022_727_MOESM4_ESM.txt",
+        "label": "Supplementary Data 3 (download TXT )",
+        "filename": "41596_2022_727_MOESM4_ESM.txt",
+        "kind": "txt",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41596-022-00727-1/MediaObjects/41596_2022_727_MOESM5_ESM.txt",
+        "label": "Supplementary Data 4 (download TXT )",
+        "filename": "41596_2022_727_MOESM5_ESM.txt",
+        "kind": "txt",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41596-022-00727-1/MediaObjects/41596_2022_727_MOESM6_ESM.mp4",
+        "label": "Supplementary Video (download MP4 )",
+        "filename": "41596_2022_727_MOESM6_ESM.mp4",
+        "kind": "mp4",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      }
+    ],
+    "signals": [],
+    "notes": []
+  },
+  "signals": [],
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

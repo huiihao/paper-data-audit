@@ -1,0 +1,789 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-longxing-cao::https://openalex.org/W4402827225",
+  "researcher_id": "westlake-longxing-cao",
+  "researcher_name_en": "Longxing Cao",
+  "researcher_name_zh": "曹龙兴",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41586-024-07948-2",
+  "openalex_work_id": "https://openalex.org/W4402827225",
+  "title": "Designed endocytosis-inducing proteins degrade targets and amplify signals",
+  "journal": "Nature",
+  "year": 2024,
+  "article_url": "https://www.nature.com/articles/s41586-024-07948-2",
+  "checked_at": "2026-12-24T03:01:40Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 14,
+    "figures_fetched": 14,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41586-024-07948-2/MediaObjects/41586_2024_7948_Fig1_HTML.png",
+        "filename": "41586_2024_7948_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "bb2a728ba1def5f98c81134a9e5224b05ee83639b4f31e194ba81b6582f8e136",
+        "bytes": 1007507,
+        "width": 1200,
+        "height": 1231,
+        "dhash": "b5b515a43fb5b535",
+        "phash": "de8b748b548374e0",
+        "detail_stddev": 70.658,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41586-024-07948-2/MediaObjects/41586_2024_7948_Fig2_HTML.png",
+        "filename": "41586_2024_7948_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "bb050792d5e72201de09dd62c71672f023ce0a88fec8994b13b8a2d24a88dc42",
+        "bytes": 772418,
+        "width": 1200,
+        "height": 1501,
+        "dhash": "9ecececca4a46cb6",
+        "phash": "90d50242cd6ebabb",
+        "detail_stddev": 51.879,
+        "error": null
+      },
+      {
+        "label": "Fig. 3",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41586-024-07948-2/MediaObjects/41586_2024_7948_Fig3_HTML.png",
+        "filename": "41586_2024_7948_Fig3_HTML.png",
+        "status": "hashed",
+        "sha256": "d4d4d3f48a5b60b73a5778a0dfaa828ea690f590cab013d46446477b2516f113",
+        "bytes": 377584,
+        "width": 1200,
+        "height": 760,
+        "dhash": "9690dc426d8dad2d",
+        "phash": "ea91484b97936e91",
+        "detail_stddev": 81.313,
+        "error": null
+      },
+      {
+        "label": "Fig. 4",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41586-024-07948-2/MediaObjects/41586_2024_7948_Fig4_HTML.png",
+        "filename": "41586_2024_7948_Fig4_HTML.png",
+        "status": "hashed",
+        "sha256": "39a17f72c892958a1d89f3e24ce3023b91404797359847ed8492148b7b679fb7",
+        "bytes": 273451,
+        "width": 1200,
+        "height": 909,
+        "dhash": "cccea621cce6a6a6",
+        "phash": "b9e31c84f35aa087",
+        "detail_stddev": 47.48,
+        "error": null
+      },
+      {
+        "label": "Fig. 5",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41586-024-07948-2/MediaObjects/41586_2024_7948_Fig5_HTML.png",
+        "filename": "41586_2024_7948_Fig5_HTML.png",
+        "status": "hashed",
+        "sha256": "723e3d2239770fd00d699b7d62317c8f6a73cba1d82d7f4b1a12600e04cf7375",
+        "bytes": 395545,
+        "width": 1200,
+        "height": 696,
+        "dhash": "25990c3668692829",
+        "phash": "ec1a93686c614cf5",
+        "detail_stddev": 65.627,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 1",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41586-024-07948-2/MediaObjects/41586_2024_7948_Fig6_ESM.jpg",
+        "filename": "41586_2024_7948_Fig6_ESM.jpg",
+        "status": "hashed",
+        "sha256": "3884e3b3c464b0b6bdd011a5a3a1503a2d516a0730a7a605712b01f185121cea",
+        "bytes": 262027,
+        "width": 1200,
+        "height": 1388,
+        "dhash": "90d0db93abababaa",
+        "phash": "9cc5e087e0c6e4b9",
+        "detail_stddev": 38.342,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 2",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41586-024-07948-2/MediaObjects/41586_2024_7948_Fig7_ESM.jpg",
+        "filename": "41586_2024_7948_Fig7_ESM.jpg",
+        "status": "hashed",
+        "sha256": "92404b486bbda220ad40f23b400d1dc78b67f4a17436639cb69170a60a6366a9",
+        "bytes": 315534,
+        "width": 1029,
+        "height": 2206,
+        "dhash": "88ca884a0a5a8888",
+        "phash": "d329e402bfb7d024",
+        "detail_stddev": 52.902,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 3",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41586-024-07948-2/MediaObjects/41586_2024_7948_Fig8_ESM.jpg",
+        "filename": "41586_2024_7948_Fig8_ESM.jpg",
+        "status": "hashed",
+        "sha256": "771f4f676ee0770f3fb3247a0736e68ab28f7287b61161704553db45d44670f6",
+        "bytes": 290691,
+        "width": 1200,
+        "height": 1680,
+        "dhash": "9a4a98c8d818c8c8",
+        "phash": "d410a125adc7d766",
+        "detail_stddev": 47.551,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 4",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41586-024-07948-2/MediaObjects/41586_2024_7948_Fig9_ESM.jpg",
+        "filename": "41586_2024_7948_Fig9_ESM.jpg",
+        "status": "hashed",
+        "sha256": "f2d44ec7ec74a107177d679d8a66804e1c391d9516e319d03f72f7025a67eb16",
+        "bytes": 225847,
+        "width": 1200,
+        "height": 1409,
+        "dhash": "8c8c8c8ccc4c6ccc",
+        "phash": "d6813e2be94e4aa1",
+        "detail_stddev": 104.503,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 5",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41586-024-07948-2/MediaObjects/41586_2024_7948_Fig10_ESM.jpg",
+        "filename": "41586_2024_7948_Fig10_ESM.jpg",
+        "status": "hashed",
+        "sha256": "e605cbad4a6fb4713e39ab53728d9895e07b83a144e4d1dc27e158eada4c5a0b",
+        "bytes": 223025,
+        "width": 1200,
+        "height": 1672,
+        "dhash": "9a9a54d454cc3646",
+        "phash": "80bf5a6a8e5abd02",
+        "detail_stddev": 40.232,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 6",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41586-024-07948-2/MediaObjects/41586_2024_7948_Fig11_ESM.jpg",
+        "filename": "41586_2024_7948_Fig11_ESM.jpg",
+        "status": "hashed",
+        "sha256": "7cd0099d3036ded58f0d524cf094b05530587d82003aefce98c34e9176758ff8",
+        "bytes": 184844,
+        "width": 1200,
+        "height": 1691,
+        "dhash": "9cccd8dc98dc9851",
+        "phash": "dd22c30ad2d29b78",
+        "detail_stddev": 41.142,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 7",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41586-024-07948-2/MediaObjects/41586_2024_7948_Fig12_ESM.jpg",
+        "filename": "41586_2024_7948_Fig12_ESM.jpg",
+        "status": "hashed",
+        "sha256": "e7866e33258762a9832008c0bb79e03902134f32d2bf9174d5e2275195fc9046",
+        "bytes": 184418,
+        "width": 1200,
+        "height": 1262,
+        "dhash": "a0a6a4a49a929392",
+        "phash": "991969e6c01594ef",
+        "detail_stddev": 92.34,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 8",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41586-024-07948-2/MediaObjects/41586_2024_7948_Fig13_ESM.jpg",
+        "filename": "41586_2024_7948_Fig13_ESM.jpg",
+        "status": "hashed",
+        "sha256": "0bff9e7e2aff5749307d0845fd900095e438540537c3e8f88e65a8d749c705de",
+        "bytes": 55969,
+        "width": 1200,
+        "height": 422,
+        "dhash": "154cd8b4c2e4d8e4",
+        "phash": "d674ab1fa104952e",
+        "detail_stddev": 55.636,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 9",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41586-024-07948-2/MediaObjects/41586_2024_7948_Fig14_ESM.jpg",
+        "filename": "41586_2024_7948_Fig14_ESM.jpg",
+        "status": "hashed",
+        "sha256": "978a90f28377415db1dc0621acd045bdd687eb3b184821bc2fcd381cb1e17f76",
+        "bytes": 326947,
+        "width": 1200,
+        "height": 1686,
+        "dhash": "9595959d958db595",
+        "phash": "8de2a2e3f2a2f0a2",
+        "detail_stddev": 111.59,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "checked",
+    "files_found": 4,
+    "files_inspected": 1,
+    "files_skipped": 3,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-07948-2/MediaObjects/41586_2024_7948_MOESM1_ESM.pdf",
+        "label": "Supplementary Information (download PDF )",
+        "filename": "41586_2024_7948_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-07948-2/MediaObjects/41586_2024_7948_MOESM2_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "41586_2024_7948_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-07948-2/MediaObjects/41586_2024_7948_MOESM3_ESM.pdf",
+        "label": "Peer Review File (download PDF )",
+        "filename": "41586_2024_7948_MOESM3_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-07948-2/MediaObjects/41586_2024_7948_MOESM4_ESM.xlsx",
+        "label": "Source Data Fig. 2 (download XLSX )",
+        "filename": "41586_2024_7948_MOESM4_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "cd8aca48e5f7521e09c40a0a0beff3fd357a757b158de8bf45073638995c1a80",
+        "bytes": 2515782,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Fig2g",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 45,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Tumor size",
+              "state": "visible",
+              "formula_cells": 292,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 40,
+              "numeric_findings": 1,
+              "protected": false
+            },
+            {
+              "name": "Body Weight",
+              "state": "visible",
+              "formula_cells": 576,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 4,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 15,
+              "numeric_findings": 3,
+              "protected": false
+            },
+            {
+              "name": "WB-quantification",
+              "state": "visible",
+              "formula_cells": 24,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 3,
+              "protected": false
+            },
+            {
+              "name": "Survival",
+              "state": "visible",
+              "formula_cells": 396,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 70,
+              "numeric_findings": 2,
+              "protected": false
+            }
+          ],
+          "sheet_count": 5,
+          "formula_cells": 1288,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 4,
+          "rng_functions": {},
+          "formula_functions": {
+            "AVERAGE": 4
+          },
+          "rng_samples": [],
+          "formula_samples": [
+            {
+              "sheet": "Tumor size",
+              "cell": "G3",
+              "formula": "E3*E3*F3/2",
+              "cached_value": "44.696896000000002"
+            },
+            {
+              "sheet": "Tumor size",
+              "cell": "K3",
+              "formula": "I3*I3*J3/2",
+              "cached_value": "56.700600499999993"
+            },
+            {
+              "sheet": "Tumor size",
+              "cell": "O3",
+              "formula": "M3*M3*N3/2",
+              "cached_value": "75.775495500000005"
+            },
+            {
+              "sheet": "Tumor size",
+              "cell": "S3",
+              "formula": "Q3*Q3*R3/2",
+              "cached_value": "88.347891000000004"
+            },
+            {
+              "sheet": "Tumor size",
+              "cell": "W3",
+              "formula": "U3*U3*V3/2",
+              "cached_value": "145.61856000000003"
+            },
+            {
+              "sheet": "Tumor size",
+              "cell": "AA3",
+              "formula": "Y3*Y3*Z3/2",
+              "cached_value": "177.31742399999999"
+            },
+            {
+              "sheet": "Tumor size",
+              "cell": "AE3",
+              "formula": "AC3*AC3*AD3/2",
+              "cached_value": "169.070652"
+            },
+            {
+              "sheet": "Tumor size",
+              "cell": "AI3",
+              "formula": "AG3*AG3*AH3/2",
+              "cached_value": "335.35165049999995"
+            },
+            {
+              "sheet": "Tumor size",
+              "cell": "AM3",
+              "formula": "AK3*AK3*AL3/2",
+              "cached_value": "550.65067199999999"
+            },
+            {
+              "sheet": "Tumor size",
+              "cell": "AQ3",
+              "formula": "AO3*AO3*AP3/2",
+              "cached_value": "781.51679999999999"
+            },
+            {
+              "sheet": "Tumor size",
+              "cell": "AU3",
+              "formula": "AS3*AS3*AT3/2",
+              "cached_value": "955.5669200000001"
+            },
+            {
+              "sheet": "Tumor size",
+              "cell": "AY3",
+              "formula": "AW3*AW3*AX3/2",
+              "cached_value": "1300.3961420000001"
+            },
+            {
+              "sheet": "Tumor size",
+              "cell": "BB3",
+              "formula": "AVERAGE(BA3:BA8)",
+              "cached_value": "887.62166666666656"
+            },
+            {
+              "sheet": "Tumor size",
+              "cell": "BB9",
+              "formula": "AVERAGE(BA9:BA14)",
+              "cached_value": "226.7833333333333"
+            },
+            {
+              "sheet": "Tumor size",
+              "cell": "BB15",
+              "formula": "AVERAGE(BA15:BA20)",
+              "cached_value": "85.866666666666674"
+            },
+            {
+              "sheet": "Tumor size",
+              "cell": "BB21",
+              "formula": "AVERAGE(BA21:BA26)",
+              "cached_value": "482.93833333333333"
+            },
+            {
+              "sheet": "Body Weight",
+              "cell": "E29",
+              "formula": "E3/$E3*100",
+              "cached_value": "100"
+            },
+            {
+              "sheet": "Body Weight",
+              "cell": "F29",
+              "formula": "F3/$E3*100",
+              "cached_value": "98.498498498498492"
+            },
+            {
+              "sheet": "Body Weight",
+              "cell": "E30",
+              "formula": "E4/$E4*100",
+              "cached_value": "100"
+            },
+            {
+              "sheet": "Body Weight",
+              "cell": "O50",
+              "formula": "O24/$E24*100",
+              "cached_value": "102.52435783879538"
+            },
+            {
+              "sheet": "Body Weight",
+              "cell": "E55",
+              "formula": "E29-100",
+              "cached_value": "0"
+            },
+            {
+              "sheet": "Body Weight",
+              "cell": "F55",
+              "formula": "F29-100",
+              "cached_value": "-1.5015015015015081"
+            },
+            {
+              "sheet": "Body Weight",
+              "cell": "E56",
+              "formula": "E30-100",
+              "cached_value": "0"
+            },
+            {
+              "sheet": "Body Weight",
+              "cell": "P76",
+              "formula": "P50-100",
+              "cached_value": "2.4357838795394287"
+            },
+            {
+              "sheet": "WB-quantification",
+              "cell": "F2",
+              "formula": "B2/D2",
+              "cached_value": "0.98737164770136088"
+            },
+            {
+              "sheet": "WB-quantification",
+              "cell": "G2",
+              "formula": "F2/$F$2*100",
+              "cached_value": "100"
+            },
+            {
+              "sheet": "WB-quantification",
+              "cell": "F3",
+              "formula": "B3/D3",
+              "cached_value": "1.095553639323267"
+            },
+            {
+              "sheet": "WB-quantification",
+              "cell": "G3",
+              "formula": "F3/$F$2*100",
+              "cached_value": "110.95656249333854"
+            },
+            {
+              "sheet": "Survival",
+              "cell": "G3",
+              "formula": "E3*E3*F3/2",
+              "cached_value": "37.93294800000001"
+            },
+            {
+              "sheet": "Survival",
+              "cell": "K3",
+              "formula": "I3*I3*J3/2",
+              "cached_value": "38.122171499999993"
+            }
+          ],
+          "derived_formula_samples": [
+            {
+              "sheet": "Body Weight",
+              "cell": "E55",
+              "formula": "E29-100",
+              "cached_value": "0",
+              "source_cell": "E29",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Body Weight",
+              "cell": "F55",
+              "formula": "F29-100",
+              "cached_value": "-1.5015015015015081",
+              "source_cell": "F29",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Body Weight",
+              "cell": "E56",
+              "formula": "E30-100",
+              "cached_value": "0",
+              "source_cell": "E30",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Body Weight",
+              "cell": "P76",
+              "formula": "P50-100",
+              "cached_value": "2.4357838795394287",
+              "source_cell": "P50",
+              "kind": "single_reference_arithmetic"
+            }
+          ],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 174,
+          "numeric_findings": [
+            {
+              "sheet": "Tumor size",
+              "column": "A",
+              "kind": "repeated_values",
+              "rows": 24,
+              "detail": "4 unique values among 24 rows; most common value occurs 6 times",
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "sheet": "Body Weight",
+              "column": "A",
+              "kind": "repeated_values",
+              "rows": 72,
+              "detail": "4 unique values among 72 rows; most common value occurs 18 times",
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "sheet": "Body Weight",
+              "column": "C",
+              "kind": "repeated_value_block",
+              "rows": 72,
+              "detail": "block of 24 consecutive values repeats at positions 1-24 and 49-72 (numeric series order)",
+              "sample": [
+                2812,
+                2803,
+                2800,
+                2796,
+                2797,
+                2748,
+                2807,
+                2783
+              ],
+              "block_length": 24,
+              "positions": [
+                1,
+                49
+              ]
+            },
+            {
+              "sheet": "Body Weight",
+              "column": "D",
+              "kind": "repeated_value_block",
+              "rows": 72,
+              "detail": "block of 24 consecutive values repeats at positions 1-24 and 49-72 (numeric series order)",
+              "sample": [
+                5973,
+                5954,
+                5951,
+                5942,
+                5943,
+                5844,
+                5963,
+                5975
+              ],
+              "block_length": 24,
+              "positions": [
+                1,
+                49
+              ]
+            },
+            {
+              "sheet": "WB-quantification",
+              "column": "A",
+              "kind": "arithmetic_sequence",
+              "rows": 12,
+              "detail": "consecutive difference is approximately 1.0",
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "sheet": "WB-quantification",
+              "column": "C",
+              "kind": "arithmetic_sequence",
+              "rows": 12,
+              "detail": "consecutive difference is approximately 1.0",
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "sheet": "WB-quantification",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "C"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 12,
+              "rows": 12,
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "detail": "block of 12 consecutive values appears in columns A (rows 1-12) and C (rows 1-12)"
+            },
+            {
+              "sheet": "Survival",
+              "column": "A",
+              "kind": "repeated_values",
+              "rows": 18,
+              "detail": "3 unique values among 18 rows; most common value occurs 6 times",
+              "sample": [
+                1,
+                2,
+                3,
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "sheet": "Survival",
+              "column": "D",
+              "kind": "repeated_values",
+              "rows": 18,
+              "detail": "4 unique values among 18 rows; most common value occurs 5 times",
+              "sample": [
+                586,
+                587,
+                588,
+                585,
+                587,
+                588,
+                588
+              ]
+            }
+          ],
+          "signals": [
+            "supplement_formula_derived_values",
+            "supplement_formula_present",
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
+          ],
+          "notes": []
+        }
+      }
+    ],
+    "signals": [
+      "supplement_formula_derived_values",
+      "supplement_formula_present",
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks"
+    ],
+    "notes": [
+      "PDFs, movies and other non-tabular supplements are not inspected."
+    ]
+  },
+  "signals": [
+    "supplement_formula_derived_values",
+    "supplement_formula_present",
+    "supplement_numeric_anomalies",
+    "supplement_repeated_value_blocks"
+  ],
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

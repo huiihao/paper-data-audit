@@ -1,0 +1,874 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-jing-huang::https://openalex.org/W4292212889",
+  "researcher_id": "westlake-jing-huang",
+  "researcher_name_en": "Jing Huang",
+  "researcher_name_zh": "黄晶",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s42003-022-03818-7",
+  "openalex_work_id": "https://openalex.org/W4292212889",
+  "title": "A thermodynamic investigation of amyloid precursor protein processing by human γ-secretase",
+  "journal": "Communications Biology",
+  "year": 2022,
+  "article_url": "https://www.nature.com/articles/s42003-022-03818-7",
+  "checked_at": "2026-12-24T02:47:52Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 7,
+    "figures_fetched": 7,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42003-022-03818-7/MediaObjects/42003_2022_3818_Fig1_HTML.png",
+        "filename": "42003_2022_3818_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "1de5bbbc72259a2a968a2bb902c22088e536a31d92f4c28e44193d027a5fb7d2",
+        "bytes": 913285,
+        "width": 1200,
+        "height": 1318,
+        "dhash": "f024df6b4b6bb292",
+        "phash": "e2cab602639da566",
+        "detail_stddev": 53.486,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42003-022-03818-7/MediaObjects/42003_2022_3818_Fig2_HTML.png",
+        "filename": "42003_2022_3818_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "ed0366eeba58e6645f4378419333aba1dc8a8178c8970d52a69bc936c0c504ef",
+        "bytes": 184582,
+        "width": 1200,
+        "height": 514,
+        "dhash": "64657b705494a5d6",
+        "phash": "ee6a0e33391b9234",
+        "detail_stddev": 53.074,
+        "error": null
+      },
+      {
+        "label": "Fig. 3",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42003-022-03818-7/MediaObjects/42003_2022_3818_Fig3_HTML.png",
+        "filename": "42003_2022_3818_Fig3_HTML.png",
+        "status": "hashed",
+        "sha256": "a39b4bb34041080b8f843191596f8339753e7893eef8b4573a8117616b925a8b",
+        "bytes": 309177,
+        "width": 1200,
+        "height": 471,
+        "dhash": "a4a48484d9cdc9de",
+        "phash": "ed311e1ec29de1c0",
+        "detail_stddev": 65.384,
+        "error": null
+      },
+      {
+        "label": "Fig. 4",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42003-022-03818-7/MediaObjects/42003_2022_3818_Fig4_HTML.png",
+        "filename": "42003_2022_3818_Fig4_HTML.png",
+        "status": "hashed",
+        "sha256": "2e0531a8333c957deacfc9c57b49a5e850da6c80c68f77e1698f7c2e7104be43",
+        "bytes": 145555,
+        "width": 1200,
+        "height": 492,
+        "dhash": "35656c1a12d2cdda",
+        "phash": "db2aa2b1b12c8a75",
+        "detail_stddev": 49.373,
+        "error": null
+      },
+      {
+        "label": "Fig. 5",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42003-022-03818-7/MediaObjects/42003_2022_3818_Fig5_HTML.png",
+        "filename": "42003_2022_3818_Fig5_HTML.png",
+        "status": "hashed",
+        "sha256": "0bd772d3cc7f9729ee1f4cab16602ff717557c1cf980d3aee93d3b600edcab6c",
+        "bytes": 315600,
+        "width": 1200,
+        "height": 1014,
+        "dhash": "c2e6c54184e4a1c6",
+        "phash": "e02295ed922df992",
+        "detail_stddev": 54.015,
+        "error": null
+      },
+      {
+        "label": "Fig. 6",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42003-022-03818-7/MediaObjects/42003_2022_3818_Fig6_HTML.png",
+        "filename": "42003_2022_3818_Fig6_HTML.png",
+        "status": "hashed",
+        "sha256": "0c26c6ac130003c9d9bbefac01358ea3f1faaee6ef7f4758585a27b47373a847",
+        "bytes": 371540,
+        "width": 1200,
+        "height": 949,
+        "dhash": "d999b7d9cb9139cb",
+        "phash": "8f3d700b9af0c307",
+        "detail_stddev": 52.422,
+        "error": null
+      },
+      {
+        "label": "Fig. 7",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42003-022-03818-7/MediaObjects/42003_2022_3818_Fig7_HTML.png",
+        "filename": "42003_2022_3818_Fig7_HTML.png",
+        "status": "hashed",
+        "sha256": "6d077298ef852b6e076519fa576287505a1801a0d91f58a240b166a16a514057",
+        "bytes": 211017,
+        "width": 1200,
+        "height": 522,
+        "dhash": "05a82c3c0c2ea6cc",
+        "phash": "afc2c9358b4936c8",
+        "detail_stddev": 60.302,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "checked",
+    "files_found": 5,
+    "files_inspected": 1,
+    "files_skipped": 4,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-022-03818-7/MediaObjects/42003_2022_3818_MOESM1_ESM.pdf",
+        "label": "Peer Review File (download PDF )",
+        "filename": "42003_2022_3818_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-022-03818-7/MediaObjects/42003_2022_3818_MOESM2_ESM.pdf",
+        "label": "Supplemental Information (download PDF )",
+        "filename": "42003_2022_3818_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-022-03818-7/MediaObjects/42003_2022_3818_MOESM3_ESM.pdf",
+        "label": "Description of Additional Supplementary Files (download PDF )",
+        "filename": "42003_2022_3818_MOESM3_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-022-03818-7/MediaObjects/42003_2022_3818_MOESM4_ESM.xlsx",
+        "label": "Supplementary Data 1 (download XLSX )",
+        "filename": "42003_2022_3818_MOESM4_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "0a8b20e1f6d7ef29ba3d1b9babf8d59ad59a02f557e6c2bc301b13c7c6c3fb5f",
+        "bytes": 2177236,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Unwinding free energy",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 9,
+              "numeric_findings": 2,
+              "protected": false
+            },
+            {
+              "name": "couple-f",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 2,
+              "protected": false
+            },
+            {
+              "name": "couple-cut-f",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 2,
+              "protected": false
+            },
+            {
+              "name": "cg-cg distance",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 3,
+              "numeric_findings": 3,
+              "protected": false
+            },
+            {
+              "name": "cg-COMD257-D385 distance",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 3,
+              "protected": false
+            },
+            {
+              "name": "coor.Num for ab48-ab49",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 9,
+              "numeric_findings": 4,
+              "protected": false
+            },
+            {
+              "name": "Coor.Num free energy of ab48-49",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 12,
+              "numeric_findings": 8,
+              "protected": false
+            },
+            {
+              "name": "Hbond occupancy",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 10,
+              "numeric_findings": 0,
+              "protected": false
+            }
+          ],
+          "sheet_count": 8,
+          "formula_cells": 0,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 22,
+          "protected_sheets": [],
+          "numeric_columns_checked": 55,
+          "numeric_findings": [
+            {
+              "sheet": "Unwinding free energy",
+              "column": "A",
+              "kind": "arithmetic_sequence",
+              "rows": 73,
+              "detail": "consecutive difference is approximately 0.014285714",
+              "sample": [
+                0,
+                0.014285714,
+                0.028571429,
+                0.042857143,
+                0.057142857,
+                0.071428571,
+                0.085714286,
+                0.1
+              ]
+            },
+            {
+              "sheet": "Unwinding free energy",
+              "column": "E",
+              "kind": "repeated_values",
+              "rows": 73,
+              "detail": "16 unique values among 73 rows; most common value occurs 53 times",
+              "sample": [
+                2.514955,
+                1.774767,
+                1.98585,
+                2.135649,
+                2.251799,
+                0.799325,
+                0.054949,
+                0.372687
+              ]
+            },
+            {
+              "sheet": "couple-f",
+              "column": "A",
+              "kind": "repeated_value_block",
+              "rows": 1254,
+              "detail": "block of 598 consecutive values repeats at positions 1-598 and 657-1254 (numeric series order)",
+              "sample": [
+                0,
+                0.014285714,
+                0.028571429,
+                0.042857143,
+                0.057142857,
+                0.071428571,
+                0.085714286,
+                0.1
+              ],
+              "block_length": 598,
+              "positions": [
+                1,
+                657
+              ]
+            },
+            {
+              "sheet": "couple-f",
+              "column": "B",
+              "kind": "terminal_digit_bias",
+              "rows": 1239,
+              "detail": "last-digit counts [162, 81, 162, 162, 81, 105, 162, 81, 81, 162]; chi-square=121, p=8.83e-22 under a uniform 0-9 null (alpha=0.0001)",
+              "sample": [
+                162,
+                81,
+                162,
+                162,
+                81,
+                105,
+                162,
+                81,
+                81,
+                162
+              ],
+              "test": "chi_square_terminal_digit_uniformity",
+              "statistic": 120.878935,
+              "p_value": 8.828887093835861e-22,
+              "counts": [
+                162,
+                81,
+                162,
+                162,
+                81,
+                105,
+                162,
+                81,
+                81,
+                162
+              ]
+            },
+            {
+              "sheet": "couple-cut-f",
+              "column": "A",
+              "kind": "repeated_value_block",
+              "rows": 1254,
+              "detail": "block of 598 consecutive values repeats at positions 1-598 and 657-1254 (numeric series order)",
+              "sample": [
+                0,
+                0.014285714,
+                0.028571429,
+                0.042857143,
+                0.057142857,
+                0.071428571,
+                0.085714286,
+                0.1
+              ],
+              "block_length": 598,
+              "positions": [
+                1,
+                657
+              ]
+            },
+            {
+              "sheet": "couple-cut-f",
+              "column": "B",
+              "kind": "terminal_digit_bias",
+              "rows": 1239,
+              "detail": "last-digit counts [162, 81, 162, 162, 81, 105, 162, 81, 81, 162]; chi-square=121, p=8.83e-22 under a uniform 0-9 null (alpha=0.0001)",
+              "sample": [
+                162,
+                81,
+                162,
+                162,
+                81,
+                105,
+                162,
+                81,
+                81,
+                162
+              ],
+              "test": "chi_square_terminal_digit_uniformity",
+              "statistic": 120.878935,
+              "p_value": 8.828887093835861e-22,
+              "counts": [
+                162,
+                81,
+                162,
+                162,
+                81,
+                105,
+                162,
+                81,
+                81,
+                162
+              ]
+            },
+            {
+              "sheet": "cg-cg distance",
+              "column": "A",
+              "kind": "repeated_value_block",
+              "rows": 1667,
+              "detail": "block of 602 consecutive values repeats at positions 66-667 and 1066-1667 (numeric series order)",
+              "sample": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "block_length": 602,
+              "positions": [
+                66,
+                1066
+              ]
+            },
+            {
+              "sheet": "cg-cg distance",
+              "column": "A",
+              "kind": "repeated_value_block",
+              "rows": 1667,
+              "detail": "block of 20 consecutive values repeats at positions 1-20 and 31-50 (numeric series order)",
+              "sample": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "block_length": 20,
+              "positions": [
+                1,
+                31
+              ]
+            },
+            {
+              "sheet": "cg-cg distance",
+              "column": "A",
+              "kind": "repeated_value_block",
+              "rows": 1667,
+              "detail": "block of 5 consecutive values repeats at positions 21-25 and 61-65 (numeric series order)",
+              "sample": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "block_length": 5,
+              "positions": [
+                21,
+                61
+              ]
+            },
+            {
+              "sheet": "cg-COMD257-D385 distance",
+              "column": "A",
+              "kind": "arithmetic_sequence",
+              "rows": 1250,
+              "detail": "consecutive difference is approximately 1.0",
+              "sample": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "sheet": "cg-COMD257-D385 distance",
+              "column": "D",
+              "kind": "arithmetic_sequence",
+              "rows": 1250,
+              "detail": "consecutive difference is approximately 1.0",
+              "sample": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "sheet": "cg-COMD257-D385 distance",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "D"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 1250,
+              "rows": 1250,
+              "sample": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "detail": "block of 1250 consecutive values appears in columns A (rows 1-1250) and D (rows 1-1250)"
+            },
+            {
+              "sheet": "coor.Num for ab48-ab49",
+              "column": "A",
+              "kind": "arithmetic_sequence",
+              "rows": 556,
+              "detail": "consecutive difference is approximately 1.0",
+              "sample": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "sheet": "coor.Num for ab48-ab49",
+              "column": "E",
+              "kind": "arithmetic_sequence",
+              "rows": 556,
+              "detail": "consecutive difference is approximately 1.0",
+              "sample": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "sheet": "coor.Num for ab48-ab49",
+              "column": "I",
+              "kind": "arithmetic_sequence",
+              "rows": 555,
+              "detail": "consecutive difference is approximately 1.0",
+              "sample": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "sheet": "coor.Num for ab48-ab49",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "E"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 556,
+              "rows": 556,
+              "sample": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "detail": "block of 556 consecutive values appears in columns A (rows 1-556) and E (rows 1-556)"
+            },
+            {
+              "sheet": "Coor.Num free energy of ab48-49",
+              "column": "A",
+              "kind": "repeated_value_block",
+              "rows": 416,
+              "detail": "block of 202 consecutive values repeats at positions 13-214 and 215-416 (numeric series order)",
+              "sample": [
+                3.6,
+                3.9,
+                4.2,
+                4.5,
+                4.8,
+                5.1,
+                5.4,
+                5.7
+              ],
+              "block_length": 202,
+              "positions": [
+                13,
+                215
+              ]
+            },
+            {
+              "sheet": "Coor.Num free energy of ab48-49",
+              "column": "E",
+              "kind": "repeated_value_block",
+              "rows": 416,
+              "detail": "block of 202 consecutive values repeats at positions 13-214 and 215-416 (numeric series order)",
+              "sample": [
+                3.6,
+                3.9,
+                4.2,
+                4.5,
+                4.8,
+                5.1,
+                5.4,
+                5.7
+              ],
+              "block_length": 202,
+              "positions": [
+                13,
+                215
+              ]
+            },
+            {
+              "sheet": "Coor.Num free energy of ab48-49",
+              "column": "G",
+              "kind": "repeated_values",
+              "rows": 419,
+              "detail": "101 unique values among 419 rows; most common value occurs 316 times",
+              "sample": [
+                28.592394069,
+                0,
+                6.104538823,
+                6.661875468,
+                6.706489477,
+                15.243107168,
+                14.040684724,
+                14.057214928
+              ]
+            },
+            {
+              "sheet": "Coor.Num free energy of ab48-49",
+              "column": "I",
+              "kind": "repeated_value_block",
+              "rows": 415,
+              "detail": "block of 202 consecutive values repeats at positions 12-213 and 214-415 (numeric series order)",
+              "sample": [
+                3.3,
+                3.6,
+                3.9,
+                4.2,
+                4.5,
+                4.8,
+                5.1,
+                5.4
+              ],
+              "block_length": 202,
+              "positions": [
+                12,
+                214
+              ]
+            },
+            {
+              "sheet": "Coor.Num free energy of ab48-49",
+              "column": "M",
+              "kind": "repeated_value_block",
+              "rows": 415,
+              "detail": "block of 202 consecutive values repeats at positions 12-213 and 214-415 (numeric series order)",
+              "sample": [
+                3.3,
+                3.6,
+                3.9,
+                4.2,
+                4.5,
+                4.8,
+                5.1,
+                5.4
+              ],
+              "block_length": 202,
+              "positions": [
+                12,
+                214
+              ]
+            },
+            {
+              "sheet": "Coor.Num free energy of ab48-49",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "E"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 416,
+              "rows": 416,
+              "sample": [
+                0,
+                0.3,
+                0.6,
+                0.9,
+                1.2,
+                1.5,
+                1.8,
+                2.1
+              ],
+              "detail": "block of 416 consecutive values appears in columns A (rows 1-416) and E (rows 1-416)"
+            },
+            {
+              "sheet": "Coor.Num free energy of ab48-49",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "I",
+                "M"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 415,
+              "rows": 415,
+              "sample": [
+                0,
+                0.3,
+                0.6,
+                0.9,
+                1.2,
+                1.5,
+                1.8,
+                2.1
+              ],
+              "detail": "block of 415 consecutive values appears in columns I (rows 1-415) and M (rows 1-415)"
+            },
+            {
+              "sheet": "Coor.Num free energy of ab48-49",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "B",
+                "F"
+              ],
+              "positions": [
+                98,
+                98
+              ],
+              "block_length": 318,
+              "rows": 415,
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ],
+              "detail": "block of 318 consecutive values appears in columns B (rows 98-415) and F (rows 98-415)"
+            }
+          ],
+          "signals": [
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks",
+            "supplement_digit_bias"
+          ],
+          "notes": []
+        }
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-022-03818-7/MediaObjects/42003_2022_3818_MOESM5_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "42003_2022_3818_MOESM5_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      }
+    ],
+    "signals": [
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks",
+      "supplement_digit_bias"
+    ],
+    "notes": [
+      "PDFs, movies and other non-tabular supplements are not inspected."
+    ]
+  },
+  "signals": [
+    "supplement_digit_bias",
+    "supplement_numeric_anomalies",
+    "supplement_repeated_value_blocks"
+  ],
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

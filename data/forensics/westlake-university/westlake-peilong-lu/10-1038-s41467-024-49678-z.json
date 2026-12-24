@@ -1,0 +1,1582 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-peilong-lu::https://openalex.org/W4400319638",
+  "researcher_id": "westlake-peilong-lu",
+  "researcher_name_en": "Peilong Lu",
+  "researcher_name_zh": "卢培龙",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-024-49678-z",
+  "openalex_work_id": "https://openalex.org/W4400319638",
+  "title": "Enhancing extracellular vesicle cargo loading and functional delivery by engineering protein-lipid interactions",
+  "journal": "Nature Communications",
+  "year": 2024,
+  "article_url": "https://www.nature.com/articles/s41467-024-49678-z",
+  "checked_at": "2026-12-24T02:47:28Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 7,
+    "figures_fetched": 7,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-49678-z/MediaObjects/41467_2024_49678_Fig1_HTML.png",
+        "filename": "41467_2024_49678_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "c9f32cfceda9107a503dec32beff57a1d66e084ff36747dfb0513c944164d7aa",
+        "bytes": 497933,
+        "width": 1200,
+        "height": 882,
+        "dhash": "8e8aa6ab99a4aeac",
+        "phash": "bb8c03ceb1d8b4c4",
+        "detail_stddev": 70.359,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-49678-z/MediaObjects/41467_2024_49678_Fig2_HTML.png",
+        "filename": "41467_2024_49678_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "17efcf9d250b94f0572364181f6fb7571b04a0613dce0fa326ac3fee301394e9",
+        "bytes": 323488,
+        "width": 1200,
+        "height": 1562,
+        "dhash": "a650c84048c9525a",
+        "phash": "d626c3aaa6c2345e",
+        "detail_stddev": 56.591,
+        "error": null
+      },
+      {
+        "label": "Fig. 3",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-49678-z/MediaObjects/41467_2024_49678_Fig3_HTML.png",
+        "filename": "41467_2024_49678_Fig3_HTML.png",
+        "status": "hashed",
+        "sha256": "7573f3ab8e15e469eefea639d1aa9063e3d1d73deb657467a33c795d73cfbee4",
+        "bytes": 496683,
+        "width": 1200,
+        "height": 1129,
+        "dhash": "112b6b6a62b3d8ec",
+        "phash": "9ee33c832c763c22",
+        "detail_stddev": 60.842,
+        "error": null
+      },
+      {
+        "label": "Fig. 4",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-49678-z/MediaObjects/41467_2024_49678_Fig4_HTML.png",
+        "filename": "41467_2024_49678_Fig4_HTML.png",
+        "status": "hashed",
+        "sha256": "7fa09ef3494d2310b1b8b909815e998743baa0e18eae3b9c2bab4e76a7acde62",
+        "bytes": 340171,
+        "width": 1002,
+        "height": 1972,
+        "dhash": "d555c4e492d0d0f4",
+        "phash": "916eaac6c69195ca",
+        "detail_stddev": 63.64,
+        "error": null
+      },
+      {
+        "label": "Fig. 5",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-49678-z/MediaObjects/41467_2024_49678_Fig5_HTML.png",
+        "filename": "41467_2024_49678_Fig5_HTML.png",
+        "status": "hashed",
+        "sha256": "6e773416502d23b45df38a7b61a03f86b078745a129741bf308a92baa04e2dc7",
+        "bytes": 343832,
+        "width": 1200,
+        "height": 1243,
+        "dhash": "92a2ba61e62c9492",
+        "phash": "8652ad99932fa9a1",
+        "detail_stddev": 54.39,
+        "error": null
+      },
+      {
+        "label": "Fig. 6",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-49678-z/MediaObjects/41467_2024_49678_Fig6_HTML.png",
+        "filename": "41467_2024_49678_Fig6_HTML.png",
+        "status": "hashed",
+        "sha256": "b8487e17f90c81a53ca5aa0ef845f7406597fd2b49b4e469d6b14eca8da8e5c2",
+        "bytes": 258101,
+        "width": 1200,
+        "height": 1004,
+        "dhash": "6cf2d2d4cde3d9c8",
+        "phash": "b399ccb38c84c63a",
+        "detail_stddev": 63.556,
+        "error": null
+      },
+      {
+        "label": "Fig. 7",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-49678-z/MediaObjects/41467_2024_49678_Fig7_HTML.png",
+        "filename": "41467_2024_49678_Fig7_HTML.png",
+        "status": "hashed",
+        "sha256": "e0b768eb33f4aa9cba3c75c148e2d110bc68bcbb80140c2ce00337696e615e71",
+        "bytes": 600751,
+        "width": 1200,
+        "height": 1184,
+        "dhash": "ef57918de2e266e6",
+        "phash": "ed689396984a6b2c",
+        "detail_stddev": 74.055,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "checked",
+    "files_found": 5,
+    "files_inspected": 1,
+    "files_skipped": 4,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-49678-z/MediaObjects/41467_2024_49678_MOESM1_ESM.pdf",
+        "label": "Supplementary Information (download PDF )",
+        "filename": "41467_2024_49678_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-49678-z/MediaObjects/41467_2024_49678_MOESM2_ESM.pdf",
+        "label": "Peer Review File (download PDF )",
+        "filename": "41467_2024_49678_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-49678-z/MediaObjects/41467_2024_49678_MOESM3_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "41467_2024_49678_MOESM3_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-49678-z/MediaObjects/41467_2024_49678_MOESM4_ESM.zip",
+        "label": "Plasmid Maps (download ZIP )",
+        "filename": "41467_2024_49678_MOESM4_ESM.zip",
+        "kind": "zip",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-49678-z/MediaObjects/41467_2024_49678_MOESM5_ESM.xlsx",
+        "label": "Source Data (download XLSX )",
+        "filename": "41467_2024_49678_MOESM5_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "636601859bf0c2ee38e98ba0c9bb078b752e12646ed4d58d6ec1c4233f37672f",
+        "bytes": 2250510,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Figure 1",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 9,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Figure 2_SI Figure 4",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 35,
+              "numeric_findings": 16,
+              "protected": false
+            },
+            {
+              "name": "Figure 3",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 24,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Figure 4",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 29,
+              "numeric_findings": 1,
+              "protected": false
+            },
+            {
+              "name": "Figure 5",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 32,
+              "numeric_findings": 5,
+              "protected": false
+            },
+            {
+              "name": "Figure 6_SI Figure 18 and 19",
+              "state": "visible",
+              "formula_cells": 84,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 36,
+              "numeric_findings": 17,
+              "protected": false
+            },
+            {
+              "name": "Figure 7",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 28,
+              "numeric_findings": 1,
+              "protected": false
+            },
+            {
+              "name": "SI Figure 1",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 3,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "SI Figure 2",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 19,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "SI Figure 3 ",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 20,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "SI Figure 5",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 61,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "SI Figure 6",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 62,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "SI Figure 7",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 56,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "SI Figure 8",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 61,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "SI Figure 9",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 57,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "SI Figure 10",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 56,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "SI Figure 11",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 3,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "SI Figure 13",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 60,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "SI Figure 15",
+              "state": "visible",
+              "formula_cells": 48,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 1,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 16,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "SI Figure 16",
+              "state": "visible",
+              "formula_cells": 33,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 6,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 16,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "SI Figure 17",
+              "state": "visible",
+              "formula_cells": 50,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 2,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 21,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "SI Figure 21",
+              "state": "visible",
+              "formula_cells": 8,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 8,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 5,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "SI Figure 23",
+              "state": "visible",
+              "formula_cells": 18,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 3,
+              "numeric_findings": 0,
+              "protected": false
+            }
+          ],
+          "sheet_count": 23,
+          "formula_cells": 241,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 17,
+          "rng_functions": {},
+          "formula_functions": {
+            "AVERAGE": 1
+          },
+          "rng_samples": [],
+          "formula_samples": [
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "F4",
+              "formula": "C4/E4",
+              "cached_value": "3.1657022103876595E-2"
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "G4",
+              "formula": "D4/E4",
+              "cached_value": "2.8438440479902141E-2"
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "H4",
+              "formula": "C4/D4",
+              "cached_value": "1.1131771492972362"
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "F5",
+              "formula": "C5/E5",
+              "cached_value": "4.7023331083147955E-2"
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "G5",
+              "formula": "D5/E5",
+              "cached_value": "3.196989117770075E-2"
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "H5",
+              "formula": "C5/D5",
+              "cached_value": "1.4708630324005325"
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "G9",
+              "formula": "D9/E9",
+              "cached_value": "0.20847166673067194"
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "F21",
+              "formula": "C21/E21",
+              "cached_value": "0.24426894026598464"
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "G21",
+              "formula": "D21/E21",
+              "cached_value": "0.20847166673067194"
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "H21",
+              "formula": "C21/D21",
+              "cached_value": "1.1717128955540985"
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "G22",
+              "formula": "D22/E22",
+              "cached_value": "0.12162733150866435"
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "F37",
+              "formula": "C37/E37",
+              "cached_value": "5.5398158765814273E-3"
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "G37",
+              "formula": "D37/E37",
+              "cached_value": "1.8422887103421246E-2"
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "H37",
+              "formula": "C37/D37",
+              "cached_value": "0.30070291618693401"
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "F53",
+              "formula": "C53/E53",
+              "cached_value": "3.1657022103876595E-2"
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "G53",
+              "formula": "D53/E53",
+              "cached_value": "2.8438440479902141E-2"
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "H53",
+              "formula": "C53/D53",
+              "cached_value": "1.1131771492972362"
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "F54",
+              "formula": "C54/E54",
+              "cached_value": "4.7023331083147955E-2"
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "G54",
+              "formula": "D54/E54",
+              "cached_value": "3.196989117770075E-2"
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "cell": "H54",
+              "formula": "C54/D54",
+              "cached_value": "1.4708630324005325"
+            },
+            {
+              "sheet": "SI Figure 15",
+              "cell": "AM12",
+              "formula": "AF12/$AJ12",
+              "cached_value": "0.27093447563927492"
+            },
+            {
+              "sheet": "SI Figure 15",
+              "cell": "Z23",
+              "formula": "Y23*$AC$24+$AC$25",
+              "cached_value": "1081.2538967999999"
+            },
+            {
+              "sheet": "SI Figure 15",
+              "cell": "AF23",
+              "formula": "Y23*$AC$24+$AC$25",
+              "cached_value": "1081.2538967999999"
+            },
+            {
+              "sheet": "SI Figure 15",
+              "cell": "AG23",
+              "formula": "Y24*$AC$24+$AC$25",
+              "cached_value": "869.38503960000003"
+            },
+            {
+              "sheet": "SI Figure 15",
+              "cell": "AM23",
+              "formula": "AF23/$AJ23",
+              "cached_value": "0.21711563779157897"
+            },
+            {
+              "sheet": "SI Figure 15",
+              "cell": "Z24",
+              "formula": "Y24*$AC$24+$AC$25",
+              "cached_value": "869.38503960000003"
+            },
+            {
+              "sheet": "SI Figure 15",
+              "cell": "AF24",
+              "formula": "Y25*$AC$24+$AC$25",
+              "cached_value": "452.80173219999995"
+            },
+            {
+              "sheet": "SI Figure 15",
+              "cell": "AG24",
+              "formula": "Y26*$AC$24+$AC$25",
+              "cached_value": "352.59181330000001"
+            },
+            {
+              "sheet": "SI Figure 15",
+              "cell": "AF25",
+              "formula": "Y27*$AC$24+$AC$25",
+              "cached_value": "647.58366109999997"
+            },
+            {
+              "sheet": "SI Figure 15",
+              "cell": "AG25",
+              "formula": "Y28*$AC$24+$AC$25",
+              "cached_value": "264.81796609999998"
+            }
+          ],
+          "derived_formula_samples": [
+            {
+              "sheet": "SI Figure 15",
+              "cell": "AD41",
+              "formula": "0.9841*Y41+25.661",
+              "cached_value": "1081.2538967999999",
+              "source_cell": "Y41",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "SI Figure 16",
+              "cell": "AC13",
+              "formula": "AA13*0.1753",
+              "cached_value": "34.507629700000003",
+              "source_cell": "AA13",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "SI Figure 16",
+              "cell": "AJ13",
+              "formula": "AG13*0.185",
+              "cached_value": "37.919635",
+              "source_cell": "AG13",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "SI Figure 16",
+              "cell": "AC14",
+              "formula": "AA14*0.1753",
+              "cached_value": "239.72748310000003",
+              "source_cell": "AA14",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "SI Figure 16",
+              "cell": "AJ14",
+              "formula": "AG14*0.185",
+              "cached_value": "1.132385",
+              "source_cell": "AG14",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "SI Figure 16",
+              "cell": "AO26",
+              "formula": "AO27*0.5",
+              "cached_value": "46.875",
+              "source_cell": "AO27",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "SI Figure 16",
+              "cell": "AO32",
+              "formula": "AO33*0.5",
+              "cached_value": "3000",
+              "source_cell": "AO33",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "SI Figure 17",
+              "cell": "AT24",
+              "formula": "AS24*0.4695+69.456",
+              "cached_value": "103.155771",
+              "source_cell": "AS24",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "SI Figure 17",
+              "cell": "AT25",
+              "formula": "AS25*0.4695+69.456",
+              "cached_value": "92.43802500000001",
+              "source_cell": "AS25",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "SI Figure 21",
+              "cell": "P7",
+              "formula": "Q7*0.5",
+              "cached_value": "500",
+              "source_cell": "Q7",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "SI Figure 21",
+              "cell": "Q7",
+              "formula": "R7*0.5",
+              "cached_value": "1000",
+              "source_cell": "R7",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "SI Figure 21",
+              "cell": "R7",
+              "formula": "S7*0.5",
+              "cached_value": "2000",
+              "source_cell": "S7",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "SI Figure 21",
+              "cell": "O25",
+              "formula": "O17*0.123",
+              "cached_value": "0",
+              "source_cell": "O17",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "SI Figure 21",
+              "cell": "P25",
+              "formula": "P17*0.123",
+              "cached_value": "7.6408830000000005",
+              "source_cell": "P17",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "SI Figure 21",
+              "cell": "Q25",
+              "formula": "Q17*0.123",
+              "cached_value": "82.510860000000008",
+              "source_cell": "Q17",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "SI Figure 21",
+              "cell": "R25",
+              "formula": "R17*0.123",
+              "cached_value": "0",
+              "source_cell": "R17",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "SI Figure 21",
+              "cell": "S25",
+              "formula": "S17*0.123",
+              "cached_value": "234.76013699999999",
+              "source_cell": "S17",
+              "kind": "single_reference_arithmetic"
+            }
+          ],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 712,
+          "numeric_findings": [
+            {
+              "sheet": "Figure 2_SI Figure 4",
+              "column": "AC",
+              "kind": "repeated_values",
+              "rows": 47,
+              "detail": "4 unique values among 47 rows; most common value occurs 41 times",
+              "sample": [
+                0,
+                1,
+                4,
+                6,
+                1,
+                1,
+                0
+              ]
+            },
+            {
+              "sheet": "Figure 2_SI Figure 4",
+              "column": "AD",
+              "kind": "repeated_values",
+              "rows": 274,
+              "detail": "7 unique values among 274 rows; most common value occurs 260 times",
+              "sample": [
+                0,
+                1,
+                3,
+                2,
+                4,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Figure 2_SI Figure 4",
+              "column": "AE",
+              "kind": "repeated_values",
+              "rows": 309,
+              "detail": "5 unique values among 309 rows; most common value occurs 294 times",
+              "sample": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Figure 2_SI Figure 4",
+              "column": "AU",
+              "kind": "repeated_values",
+              "rows": 141,
+              "detail": "6 unique values among 141 rows; most common value occurs 117 times",
+              "sample": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Figure 2_SI Figure 4",
+              "column": "AV",
+              "kind": "repeated_values",
+              "rows": 309,
+              "detail": "6 unique values among 309 rows; most common value occurs 283 times",
+              "sample": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Figure 2_SI Figure 4",
+              "column": "AW",
+              "kind": "repeated_values",
+              "rows": 309,
+              "detail": "4 unique values among 309 rows; most common value occurs 289 times",
+              "sample": [
+                0,
+                2,
+                1,
+                4,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Figure 2_SI Figure 4",
+              "column": "B",
+              "kind": "repeated_values",
+              "rows": 81,
+              "detail": "10 unique values among 81 rows; most common value occurs 50 times",
+              "sample": [
+                3,
+                3.3,
+                3.45,
+                3.6,
+                2.4,
+                3,
+                3,
+                3
+              ]
+            },
+            {
+              "sheet": "Figure 2_SI Figure 4",
+              "column": "BD",
+              "kind": "repeated_values",
+              "rows": 141,
+              "detail": "3 unique values among 141 rows; most common value occurs 115 times",
+              "sample": [
+                0,
+                1,
+                2,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Figure 2_SI Figure 4",
+              "column": "BE",
+              "kind": "repeated_values",
+              "rows": 309,
+              "detail": "3 unique values among 309 rows; most common value occurs 257 times",
+              "sample": [
+                0,
+                1,
+                2,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Figure 2_SI Figure 4",
+              "column": "BF",
+              "kind": "repeated_values",
+              "rows": 309,
+              "detail": "3 unique values among 309 rows; most common value occurs 298 times",
+              "sample": [
+                0,
+                1,
+                2,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Figure 2_SI Figure 4",
+              "column": "C",
+              "kind": "repeated_values",
+              "rows": 311,
+              "detail": "13 unique values among 311 rows; most common value occurs 210 times",
+              "sample": [
+                3,
+                3.3,
+                3.45,
+                3.15,
+                3.6,
+                3,
+                3,
+                3
+              ]
+            },
+            {
+              "sheet": "Figure 2_SI Figure 4",
+              "column": "D",
+              "kind": "repeated_values",
+              "rows": 309,
+              "detail": "12 unique values among 309 rows; most common value occurs 246 times",
+              "sample": [
+                3,
+                3.3,
+                3.15,
+                2.85,
+                2.4,
+                3,
+                3,
+                3
+              ]
+            },
+            {
+              "sheet": "Figure 2_SI Figure 4",
+              "column": "K",
+              "kind": "repeated_values",
+              "rows": 81,
+              "detail": "4 unique values among 81 rows; most common value occurs 70 times",
+              "sample": [
+                0,
+                2,
+                1,
+                5,
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Figure 2_SI Figure 4",
+              "column": "L",
+              "kind": "repeated_values",
+              "rows": 309,
+              "detail": "5 unique values among 309 rows; most common value occurs 282 times",
+              "sample": [
+                0,
+                2,
+                1,
+                3,
+                5,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Figure 2_SI Figure 4",
+              "column": "M",
+              "kind": "repeated_values",
+              "rows": 309,
+              "detail": "3 unique values among 309 rows; most common value occurs 299 times",
+              "sample": [
+                0,
+                1,
+                2,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Figure 2_SI Figure 4",
+              "column": "V",
+              "kind": "repeated_values",
+              "rows": 309,
+              "detail": "59 unique values among 309 rows; most common value occurs 164 times",
+              "sample": [
+                3,
+                2.97857143,
+                3.10714286,
+                3.08571429,
+                3.04285714,
+                3,
+                2.7375,
+                3
+              ]
+            },
+            {
+              "sheet": "Figure 4",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "AC",
+                "AM"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 5,
+              "rows": 5,
+              "sample": [
+                24,
+                32,
+                40,
+                24,
+                40
+              ],
+              "detail": "block of 5 consecutive values appears in columns AC (rows 1-5) and AM (rows 1-5)"
+            },
+            {
+              "sheet": "Figure 5",
+              "column": "AF",
+              "kind": "constant",
+              "rows": 24,
+              "detail": "all numeric values are equal",
+              "sample": [
+                8260000000,
+                9909166667,
+                10200000000,
+                12300000000,
+                0.237296528,
+                0.151842152,
+                2.436862443,
+                1.888008263
+              ]
+            },
+            {
+              "sheet": "Figure 5",
+              "column": "AG",
+              "kind": "constant",
+              "rows": 19,
+              "detail": "all numeric values are equal",
+              "sample": [
+                1280000000,
+                6613750000,
+                1560000000,
+                8100000000,
+                8260000000,
+                9320000000,
+                16700000000,
+                14000000000
+              ]
+            },
+            {
+              "sheet": "Figure 5",
+              "column": "AH",
+              "kind": "constant",
+              "rows": 9,
+              "detail": "all numeric values are equal",
+              "sample": [
+                9320000000,
+                9770000000,
+                10800000000,
+                11980000000,
+                1280000000,
+                1410000000,
+                2520000000,
+                2140000000
+              ]
+            },
+            {
+              "sheet": "Figure 5",
+              "column": "AI",
+              "kind": "constant",
+              "rows": 9,
+              "detail": "all numeric values are equal",
+              "sample": [
+                1410000000,
+                8880000000,
+                1660000000,
+                9580000000,
+                10200000000,
+                10800000000,
+                12100000000,
+                13400000000
+              ]
+            },
+            {
+              "sheet": "Figure 5",
+              "column": "AJ",
+              "kind": "constant",
+              "rows": 9,
+              "detail": "all numeric values are equal",
+              "sample": [
+                16700000000,
+                17270000000,
+                12100000000,
+                14377500000,
+                1560000000,
+                1660000000,
+                1860000000,
+                2100000000
+              ]
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "column": "C",
+              "kind": "repeated_value_block",
+              "rows": 28,
+              "detail": "block of 9 consecutive values repeats at positions 6-14 and 15-23 (numeric series order)",
+              "sample": [
+                1227.60507,
+                625.57315085,
+                597.254754,
+                1069.218077,
+                36.21363235,
+                221.637295,
+                1086.6372975,
+                51.95923985
+              ],
+              "block_length": 9,
+              "positions": [
+                6,
+                15
+              ]
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "column": "C",
+              "kind": "repeated_value_block",
+              "rows": 28,
+              "detail": "block of 5 consecutive values repeats at positions 1-5 and 24-28 (numeric series order)",
+              "sample": [
+                95.485445435,
+                161.583850899,
+                348.26020566,
+                404.094916532,
+                280.094032085
+              ],
+              "block_length": 5,
+              "positions": [
+                1,
+                24
+              ]
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "column": "D",
+              "kind": "repeated_value_block",
+              "rows": 28,
+              "detail": "block of 9 consecutive values repeats at positions 6-14 and 15-23 (numeric series order)",
+              "sample": [
+                1047.701254,
+                611.35765335,
+                298.24429435,
+                1169.50995335,
+                120.429934,
+                138.7594505,
+                434.3734205,
+                204.558921
+              ],
+              "block_length": 9,
+              "positions": [
+                6,
+                15
+              ]
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "column": "D",
+              "kind": "repeated_value_block",
+              "rows": 28,
+              "detail": "block of 5 consecutive values repeats at positions 1-5 and 24-28 (numeric series order)",
+              "sample": [
+                85.77740344,
+                109.856490605,
+                217.119233251,
+                224.184158311,
+                211.350605749
+              ],
+              "block_length": 5,
+              "positions": [
+                1,
+                24
+              ]
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "column": "E",
+              "kind": "repeated_value_block",
+              "rows": 28,
+              "detail": "block of 9 consecutive values repeats at positions 6-14 and 15-23 (numeric series order)",
+              "sample": [
+                5025.629,
+                5026.4825,
+                4186.9825,
+                7524.564,
+                6536.974,
+                6646.403,
+                6493.1355,
+                8682.52
+              ],
+              "block_length": 9,
+              "positions": [
+                6,
+                15
+              ]
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "column": "E",
+              "kind": "repeated_value_block",
+              "rows": 28,
+              "detail": "block of 5 consecutive values repeats at positions 1-5 and 24-28 (numeric series order)",
+              "sample": [
+                3016.2485,
+                3436.2485,
+                1397.6775,
+                2067.688,
+                1023.774
+              ],
+              "block_length": 5,
+              "positions": [
+                1,
+                24
+              ]
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "column": "I",
+              "kind": "repeated_value_block",
+              "rows": 28,
+              "detail": "block of 9 consecutive values repeats at positions 6-14 and 15-23 (numeric series order)",
+              "sample": [
+                0.734943,
+                0.243551,
+                -0.378544,
+                0.01735,
+                0.000468489,
+                0.176863798,
+                0.30057389,
+                0.178325729
+              ],
+              "block_length": 9,
+              "positions": [
+                6,
+                15
+              ]
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "column": "I",
+              "kind": "repeated_value_block",
+              "rows": 28,
+              "detail": "block of 5 consecutive values repeats at positions 1-5 and 24-28 (numeric series order)",
+              "sample": [
+                -0.026674788,
+                0.193355004,
+                0.49340123,
+                0.262838975,
+                0.39736743
+              ],
+              "block_length": 5,
+              "positions": [
+                1,
+                24
+              ]
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "column": "J",
+              "kind": "repeated_value_block",
+              "rows": 28,
+              "detail": "block of 9 consecutive values repeats at positions 6-14 and 15-23 (numeric series order)",
+              "sample": [
+                0.588252598,
+                0.439665147,
+                0.59358175,
+                0.4562194,
+                0.527329059,
+                0.470269287,
+                0.430759821,
+                0.533434533
+              ],
+              "block_length": 9,
+              "positions": [
+                6,
+                15
+              ]
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "column": "J",
+              "kind": "repeated_value_block",
+              "rows": 28,
+              "detail": "block of 5 consecutive values repeats at positions 1-5 and 24-28 (numeric series order)",
+              "sample": [
+                0.233986667,
+                0.567036,
+                0.591983333,
+                0.31748325,
+                0.479077467
+              ],
+              "block_length": 5,
+              "positions": [
+                1,
+                24
+              ]
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "column": "K",
+              "kind": "repeated_value_block",
+              "rows": 20,
+              "detail": "block of 6 consecutive values repeats at positions 5-10 and 11-16 (numeric series order)",
+              "sample": [
+                1.801498604,
+                0.242773248,
+                0.226605986,
+                0.337291463,
+                0.354509378,
+                0.486639455
+              ],
+              "block_length": 6,
+              "positions": [
+                5,
+                11
+              ]
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "column": "L",
+              "kind": "constant",
+              "rows": 28,
+              "detail": "all numeric values are equal",
+              "sample": [
+                8261458333.333333,
+                9323690476.190475,
+                16660416666.666664,
+                13996190476.190475,
+                15306833333.333332,
+                6971600000,
+                5981700000,
+                5873300000
+              ]
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "column": "M",
+              "kind": "constant",
+              "rows": 28,
+              "detail": "all numeric values are equal",
+              "sample": [
+                10183166666.666666,
+                10780500000,
+                12144750000,
+                13362750000,
+                7043000000,
+                8156800000,
+                6899800000,
+                8736600000
+              ]
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "column": "N",
+              "kind": "repeated_value_block",
+              "rows": 28,
+              "detail": "block of 9 consecutive values repeats at positions 6-14 and 15-23 (numeric series order)",
+              "sample": [
+                190.95,
+                184.6,
+                185.8,
+                190.25,
+                173.75,
+                181.55,
+                174.8,
+                172.4
+              ],
+              "block_length": 9,
+              "positions": [
+                6,
+                15
+              ]
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "column": "N",
+              "kind": "repeated_value_block",
+              "rows": 28,
+              "detail": "block of 5 consecutive values repeats at positions 1-5 and 24-28 (numeric series order)",
+              "sample": [
+                197.35,
+                202.7,
+                205.7,
+                207.6,
+                203.45
+              ],
+              "block_length": 5,
+              "positions": [
+                1,
+                24
+              ]
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "column": "O",
+              "kind": "repeated_value_block",
+              "rows": 28,
+              "detail": "block of 9 consecutive values repeats at positions 6-14 and 15-23 (numeric series order)",
+              "sample": [
+                160.25,
+                158.55,
+                159.6,
+                161.75,
+                151.25,
+                148.9,
+                148.3,
+                155.2
+              ],
+              "block_length": 9,
+              "positions": [
+                6,
+                15
+              ]
+            },
+            {
+              "sheet": "Figure 6_SI Figure 18 and 19",
+              "column": "O",
+              "kind": "repeated_value_block",
+              "rows": 28,
+              "detail": "block of 5 consecutive values repeats at positions 1-5 and 24-28 (numeric series order)",
+              "sample": [
+                160.1,
+                165.7,
+                164.45,
+                171.3,
+                161.9
+              ],
+              "block_length": 5,
+              "positions": [
+                1,
+                24
+              ]
+            },
+            {
+              "sheet": "Figure 7",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "AC",
+                "AE"
+              ],
+              "positions": [
+                19,
+                6
+              ],
+              "block_length": 6,
+              "rows": 11,
+              "sample": [
+                0.09233,
+                -0.05,
+                -3.567,
+                -7.113,
+                -0.1033,
+                -0.1433
+              ],
+              "detail": "block of 6 consecutive values appears in columns AC (rows 19-24) and AE (rows 6-11)"
+            }
+          ],
+          "signals": [
+            "supplement_formula_derived_values",
+            "supplement_formula_present",
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
+          ],
+          "notes": []
+        }
+      }
+    ],
+    "signals": [
+      "supplement_formula_derived_values",
+      "supplement_formula_present",
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks"
+    ],
+    "notes": [
+      "PDFs, movies and other non-tabular supplements are not inspected."
+    ]
+  },
+  "signals": [
+    "supplement_formula_derived_values",
+    "supplement_formula_present",
+    "supplement_numeric_anomalies",
+    "supplement_repeated_value_blocks"
+  ],
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-tiannan-guo::https://openalex.org/W4210617595",
+  "researcher_id": "westlake-tiannan-guo",
+  "researcher_name_en": "Tiannan Guo",
+  "researcher_name_zh": "郭天南",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41392-022-00883-6",
+  "openalex_work_id": "https://openalex.org/W4210617595",
+  "title": "sRAGE alleviates SARS-CoV-2-induced pneumonia in hamster",
+  "journal": "Signal Transduction and Targeted Therapy",
+  "year": 2022,
+  "article_url": "https://www.nature.com/articles/s41392-022-00883-6",
+  "checked_at": "2026-12-24T02:47:21Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 1,
+    "figures_fetched": 1,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41392-022-00883-6/MediaObjects/41392_2022_883_Fig1_HTML.png",
+        "filename": "41392_2022_883_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "44f0b342504a6589107a40ae4ea722515a5bacc056cd4d799220a3e05fc494a9",
+        "bytes": 1525525,
+        "width": 1200,
+        "height": 1606,
+        "dhash": "87c4d49c936cdc40",
+        "phash": "a3946b7b908ccccc",
+        "detail_stddev": 47.746,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "checked",
+    "files_found": 2,
+    "files_inspected": 1,
+    "files_skipped": 1,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41392-022-00883-6/MediaObjects/41392_2022_883_MOESM1_ESM.pdf",
+        "label": "Supplementary information-clean (download PDF )",
+        "filename": "41392_2022_883_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41392-022-00883-6/MediaObjects/41392_2022_883_MOESM2_ESM.xlsx",
+        "label": "Dataset 1 (download XLSX )",
+        "filename": "41392_2022_883_MOESM2_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "8ac4b9e8fc5dd9d5015c915ed970fdf9284f7e09a3ae9d8943b52b13c5a683fb",
+        "bytes": 2893032,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Description",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Sample_info",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Protein_data",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 25,
+              "numeric_findings": 10,
+              "protected": false
+            },
+            {
+              "name": "DEPs",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 7731,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 16,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "KEGG",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 5,
+              "numeric_findings": 1,
+              "protected": false
+            },
+            {
+              "name": "Reactome",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 5,
+              "numeric_findings": 1,
+              "protected": false
+            }
+          ],
+          "sheet_count": 6,
+          "formula_cells": 0,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 7731,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 2,
+          "protected_sheets": [],
+          "numeric_columns_checked": 51,
+          "numeric_findings": [
+            {
+              "sheet": "Protein_data",
+              "column": "C",
+              "kind": "benford_leading_digit_bias",
+              "rows": 200,
+              "detail": "leading-digit counts [96, 1, 0, 3, 3, 8, 16, 34, 39]; chi-square=260, p=1.19e-51 under Benford's law (alpha=0.0001)",
+              "sample": [
+                96,
+                1,
+                0,
+                3,
+                3,
+                8,
+                16,
+                34,
+                39
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 260.185153,
+              "p_value": 1.1917116628294057e-51,
+              "counts": [
+                96,
+                1,
+                0,
+                3,
+                3,
+                8,
+                16,
+                34,
+                39
+              ]
+            },
+            {
+              "sheet": "Protein_data",
+              "column": "F",
+              "kind": "benford_leading_digit_bias",
+              "rows": 200,
+              "detail": "leading-digit counts [60, 13, 11, 7, 19, 27, 19, 23, 21]; chi-square=80.2, p=4.4e-14 under Benford's law (alpha=0.0001)",
+              "sample": [
+                60,
+                13,
+                11,
+                7,
+                19,
+                27,
+                19,
+                23,
+                21
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 80.227821,
+              "p_value": 4.3989372296641194e-14,
+              "counts": [
+                60,
+                13,
+                11,
+                7,
+                19,
+                27,
+                19,
+                23,
+                21
+              ]
+            },
+            {
+              "sheet": "Protein_data",
+              "column": "G",
+              "kind": "benford_leading_digit_bias",
+              "rows": 200,
+              "detail": "leading-digit counts [63, 7, 2, 4, 7, 14, 39, 33, 31]; chi-square=229, p=5.77e-45 under Benford's law (alpha=0.0001)",
+              "sample": [
+                63,
+                7,
+                2,
+                4,
+                7,
+                14,
+                39,
+                33,
+                31
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 228.628622,
+              "p_value": 5.774605795255751e-45,
+              "counts": [
+                63,
+                7,
+                2,
+                4,
+                7,
+                14,
+                39,
+                33,
+                31
+              ]
+            },
+            {
+              "sheet": "Protein_data",
+              "column": "I",
+              "kind": "benford_leading_digit_bias",
+              "rows": 200,
+              "detail": "leading-digit counts [54, 6, 3, 7, 13, 20, 32, 37, 28]; chi-square=201, p=4.63e-39 under Benford's law (alpha=0.0001)",
+              "sample": [
+                54,
+                6,
+                3,
+                7,
+                13,
+                20,
+                32,
+                37,
+                28
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 200.663042,
+              "p_value": 4.6321672186773744e-39,
+              "counts": [
+                54,
+                6,
+                3,
+                7,
+                13,
+                20,
+                32,
+                37,
+                28
+              ]
+            },
+            {
+              "sheet": "Protein_data",
+              "column": "J",
+              "kind": "benford_leading_digit_bias",
+              "rows": 200,
+              "detail": "leading-digit counts [63, 5, 3, 5, 17, 28, 28, 29, 22]; chi-square=148, p=5.71e-28 under Benford's law (alpha=0.0001)",
+              "sample": [
+                63,
+                5,
+                3,
+                5,
+                17,
+                28,
+                28,
+                29,
+                22
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 147.775034,
+              "p_value": 5.706508470694045e-28,
+              "counts": [
+                63,
+                5,
+                3,
+                5,
+                17,
+                28,
+                28,
+                29,
+                22
+              ]
+            },
+            {
+              "sheet": "Protein_data",
+              "column": "K",
+              "kind": "benford_leading_digit_bias",
+              "rows": 200,
+              "detail": "leading-digit counts [76, 1, 0, 2, 3, 12, 18, 47, 41]; chi-square=335, p=1.41e-67 under Benford's law (alpha=0.0001)",
+              "sample": [
+                76,
+                1,
+                0,
+                2,
+                3,
+                12,
+                18,
+                47,
+                41
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 335.038747,
+              "p_value": 1.4096286327422087e-67,
+              "counts": [
+                76,
+                1,
+                0,
+                2,
+                3,
+                12,
+                18,
+                47,
+                41
+              ]
+            },
+            {
+              "sheet": "Protein_data",
+              "column": "L",
+              "kind": "benford_leading_digit_bias",
+              "rows": 200,
+              "detail": "leading-digit counts [53, 8, 3, 10, 23, 28, 38, 22, 15]; chi-square=142, p=7.71e-27 under Benford's law (alpha=0.0001)",
+              "sample": [
+                53,
+                8,
+                3,
+                10,
+                23,
+                28,
+                38,
+                22,
+                15
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 142.34734,
+              "p_value": 7.707354957278819e-27,
+              "counts": [
+                53,
+                8,
+                3,
+                10,
+                23,
+                28,
+                38,
+                22,
+                15
+              ]
+            },
+            {
+              "sheet": "Protein_data",
+              "column": "M",
+              "kind": "benford_leading_digit_bias",
+              "rows": 200,
+              "detail": "leading-digit counts [93, 2, 1, 4, 9, 11, 16, 20, 44]; chi-square=232, p=1.42e-45 under Benford's law (alpha=0.0001)",
+              "sample": [
+                93,
+                2,
+                1,
+                4,
+                9,
+                11,
+                16,
+                20,
+                44
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 231.50861,
+              "p_value": 1.4200631574486197e-45,
+              "counts": [
+                93,
+                2,
+                1,
+                4,
+                9,
+                11,
+                16,
+                20,
+                44
+              ]
+            },
+            {
+              "sheet": "Protein_data",
+              "column": "T",
+              "kind": "benford_leading_digit_bias",
+              "rows": 200,
+              "detail": "leading-digit counts [123, 2, 0, 2, 3, 3, 11, 18, 38]; chi-square=253, p=4.53e-50 under Benford's law (alpha=0.0001)",
+              "sample": [
+                123,
+                2,
+                0,
+                2,
+                3,
+                3,
+                11,
+                18,
+                38
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 252.738546,
+              "p_value": 4.525280969840632e-50,
+              "counts": [
+                123,
+                2,
+                0,
+                2,
+                3,
+                3,
+                11,
+                18,
+                38
+              ]
+            },
+            {
+              "sheet": "Protein_data",
+              "column": "V",
+              "kind": "benford_leading_digit_bias",
+              "rows": 200,
+              "detail": "leading-digit counts [74, 3, 0, 3, 8, 15, 35, 40, 22]; chi-square=227, p=1.04e-44 under Benford's law (alpha=0.0001)",
+              "sample": [
+                74,
+                3,
+                0,
+                3,
+                8,
+                15,
+                35,
+                40,
+                22
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 227.420693,
+              "p_value": 1.0398722588126592e-44,
+              "counts": [
+                74,
+                3,
+                0,
+                3,
+                8,
+                15,
+                35,
+                40,
+                22
+              ]
+            },
+            {
+              "sheet": "KEGG",
+              "column": "D",
+              "kind": "constant",
+              "rows": 52,
+              "detail": "all numeric values are equal",
+              "sample": [
+                9606,
+                9606,
+                9606,
+                9606,
+                9606,
+                9606,
+                9606,
+                9606
+              ]
+            },
+            {
+              "sheet": "Reactome",
+              "column": "D",
+              "kind": "constant",
+              "rows": 15,
+              "detail": "all numeric values are equal",
+              "sample": [
+                9606,
+                9606,
+                9606,
+                9606,
+                9606,
+                9606,
+                9606,
+                9606
+              ]
+            }
+          ],
+          "signals": [
+            "supplement_hidden_rows_columns",
+            "supplement_numeric_anomalies",
+            "supplement_digit_bias"
+          ],
+          "notes": []
+        }
+      }
+    ],
+    "signals": [
+      "supplement_hidden_rows_columns",
+      "supplement_numeric_anomalies",
+      "supplement_digit_bias"
+    ],
+    "notes": [
+      "PDFs, movies and other non-tabular supplements are not inspected."
+    ]
+  },
+  "signals": [
+    "supplement_digit_bias",
+    "supplement_hidden_rows_columns",
+    "supplement_numeric_anomalies"
+  ],
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

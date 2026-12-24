@@ -11,7 +11,7 @@
   "journal": "Nature",
   "year": 2026,
   "article_url": "https://www.nature.com/articles/s41586-026-11205-z",
-  "checked_at": "2026-12-23T10:39:24Z",
+  "checked_at": "2026-12-24T02:47:47Z",
   "generator": "paper-data-audit forensics",
   "image_reuse": {
     "status": "checked",
@@ -317,6 +317,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 12,
@@ -328,6 +329,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 49,
@@ -339,6 +341,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 3,
@@ -350,10 +353,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 12,
-              "numeric_findings": 0,
+              "numeric_findings": 4,
               "protected": false
             },
             {
@@ -361,6 +365,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 3,
@@ -371,10 +376,12 @@
           "sheet_count": 5,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -383,8 +390,135 @@
           "defined_names": 0,
           "protected_sheets": [],
           "numeric_columns_checked": 79,
-          "numeric_findings": [],
-          "signals": [],
+          "numeric_findings": [
+            {
+              "sheet": "Figure 5h",
+              "column": "C",
+              "kind": "benford_leading_digit_bias",
+              "rows": 121,
+              "detail": "leading-digit counts [30, 20, 7, 5, 2, 20, 5, 20, 12]; chi-square=71.8, p=2.1e-12 under Benford's law (alpha=0.0001)",
+              "sample": [
+                30,
+                20,
+                7,
+                5,
+                2,
+                20,
+                5,
+                20,
+                12
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 71.849016,
+              "p_value": 2.1035317467300454e-12,
+              "counts": [
+                30,
+                20,
+                7,
+                5,
+                2,
+                20,
+                5,
+                20,
+                12
+              ]
+            },
+            {
+              "sheet": "Figure 5h",
+              "column": "E",
+              "kind": "benford_leading_digit_bias",
+              "rows": 121,
+              "detail": "leading-digit counts [30, 19, 7, 3, 5, 15, 7, 24, 11]; chi-square=76.9, p=2.01e-13 under Benford's law (alpha=0.0001)",
+              "sample": [
+                30,
+                19,
+                7,
+                3,
+                5,
+                15,
+                7,
+                24,
+                11
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 76.944152,
+              "p_value": 2.010748807359507e-13,
+              "counts": [
+                30,
+                19,
+                7,
+                3,
+                5,
+                15,
+                7,
+                24,
+                11
+              ]
+            },
+            {
+              "sheet": "Figure 5h",
+              "column": "M",
+              "kind": "benford_leading_digit_bias",
+              "rows": 121,
+              "detail": "leading-digit counts [40, 12, 10, 4, 3, 13, 4, 26, 9]; chi-square=85.6, p=3.63e-15 under Benford's law (alpha=0.0001)",
+              "sample": [
+                40,
+                12,
+                10,
+                4,
+                3,
+                13,
+                4,
+                26,
+                9
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 85.594006,
+              "p_value": 3.6338642116209745e-15,
+              "counts": [
+                40,
+                12,
+                10,
+                4,
+                3,
+                13,
+                4,
+                26,
+                9
+              ]
+            },
+            {
+              "sheet": "Figure 5h",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "B",
+                "D"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 121,
+              "rows": 121,
+              "sample": [
+                7.00002,
+                7.00835,
+                7.01668,
+                7.02502,
+                7.03335,
+                7.04168,
+                7.05002,
+                7.05835
+              ],
+              "detail": "block of 121 consecutive values appears in columns B (rows 1-121) and D (rows 1-121)"
+            }
+          ],
+          "signals": [
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks",
+            "supplement_digit_bias"
+          ],
           "notes": []
         }
       },
@@ -404,6 +538,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 5,
@@ -415,6 +550,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 3,
@@ -425,10 +561,12 @@
           "sheet_count": 2,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -478,6 +616,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 4,
@@ -488,10 +627,12 @@
           "sheet_count": 1,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -521,20 +662,23 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 6,
-              "numeric_findings": 0,
+              "numeric_findings": 1,
               "protected": false
             }
           ],
           "sheet_count": 1,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -543,8 +687,38 @@
           "defined_names": 0,
           "protected_sheets": [],
           "numeric_columns_checked": 6,
-          "numeric_findings": [],
-          "signals": [],
+          "numeric_findings": [
+            {
+              "sheet": "Extended Data Fig. 9c",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "B",
+                "D"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 601,
+              "rows": 601,
+              "sample": [
+                5.00002,
+                5.00835,
+                5.01668,
+                5.02502,
+                5.03335,
+                5.04168,
+                5.05002,
+                5.05835
+              ],
+              "detail": "block of 601 consecutive values appears in columns B (rows 1-601) and D (rows 1-601)"
+            }
+          ],
+          "signals": [
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
+          ],
           "notes": []
         }
       },
@@ -564,6 +738,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 3,
@@ -575,6 +750,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 0,
@@ -585,10 +761,12 @@
           "sheet_count": 2,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -604,14 +782,18 @@
       }
     ],
     "signals": [
-      "supplement_numeric_anomalies"
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks",
+      "supplement_digit_bias"
     ],
     "notes": [
       "PDFs, movies and other non-tabular supplements are not inspected."
     ]
   },
   "signals": [
-    "supplement_numeric_anomalies"
+    "supplement_digit_bias",
+    "supplement_numeric_anomalies",
+    "supplement_repeated_value_blocks"
   ],
   "review_priority": "low",
   "human_review": {
@@ -620,6 +802,8 @@
   "limitations": [
     "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
     "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
     "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
   ]
 }

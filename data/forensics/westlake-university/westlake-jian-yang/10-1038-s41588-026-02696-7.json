@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-jian-yang::https://openalex.org/W7203440515",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41588-026-02696-7",
+  "openalex_work_id": "https://openalex.org/W7203440515",
+  "title": "SpatialVista as a unified ecosystem for high-performance visualization and exploration of 3D spatial transcriptomics data",
+  "journal": "Nature Genetics",
+  "year": 2026,
+  "article_url": "https://www.nature.com/articles/s41588-026-02696-7",
+  "checked_at": "2026-12-24T02:47:45Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 1,
+    "figures_fetched": 1,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41588-026-02696-7/MediaObjects/41588_2026_2696_Fig1_HTML.png",
+        "filename": "41588_2026_2696_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "0a7d215fd3385d32a15feffc74ec55c1fa19f2e7cc29a53f9c05b75a5b2ab115",
+        "bytes": 59049,
+        "width": 280,
+        "height": 312,
+        "dhash": "96b2b29606a47a7e",
+        "phash": "daa8c3703c4fc6b0",
+        "detail_stddev": 39.135,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "no_inspectable_files",
+    "files_found": 1,
+    "files_inspected": 0,
+    "files_skipped": 1,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41588-026-02696-7/MediaObjects/41588_2026_2696_MOESM1_ESM.pdf",
+        "label": "Supplementary Information (download PDF )",
+        "filename": "41588_2026_2696_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      }
+    ],
+    "signals": [],
+    "notes": []
+  },
+  "signals": [],
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

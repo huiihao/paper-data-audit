@@ -1,0 +1,944 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-jian-yang::https://openalex.org/W4412515005",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41591-025-03827-z",
+  "openalex_work_id": "https://openalex.org/W4412515005",
+  "title": "Polygenic prediction of body mass index and obesity through the life course and across ancestries",
+  "journal": "Nature Medicine",
+  "year": 2025,
+  "article_url": "https://www.nature.com/articles/s41591-025-03827-z",
+  "checked_at": "2026-12-24T02:47:55Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 13,
+    "figures_fetched": 13,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41591-025-03827-z/MediaObjects/41591_2025_3827_Fig1_HTML.png",
+        "filename": "41591_2025_3827_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "14cfd6519e899832d1faa8e3d1bce45bf17b8c9a708b9f22a82a13e220bca8f4",
+        "bytes": 233377,
+        "width": 1200,
+        "height": 1185,
+        "dhash": "554c6ea67096aaec",
+        "phash": "80c6b97ce03f169c",
+        "detail_stddev": 45.134,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41591-025-03827-z/MediaObjects/41591_2025_3827_Fig2_HTML.png",
+        "filename": "41591_2025_3827_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "fed4819d6eda3d91d678b39cb8ab944070e3ab6290717439d2e6c824c2da2363",
+        "bytes": 178912,
+        "width": 1200,
+        "height": 1182,
+        "dhash": "4658ec6810d86864",
+        "phash": "80b6a56f73125b23",
+        "detail_stddev": 29.31,
+        "error": null
+      },
+      {
+        "label": "Fig. 3",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41591-025-03827-z/MediaObjects/41591_2025_3827_Fig3_HTML.png",
+        "filename": "41591_2025_3827_Fig3_HTML.png",
+        "status": "hashed",
+        "sha256": "3eaf3da5d21f43a8ec80fd5e76406f56f66813e1d386e61a6b2e6398c9dc6273",
+        "bytes": 252814,
+        "width": 1200,
+        "height": 849,
+        "dhash": "9879d998dea858b0",
+        "phash": "b9c0ee339ec61e20",
+        "detail_stddev": 45.311,
+        "error": null
+      },
+      {
+        "label": "Fig. 4",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41591-025-03827-z/MediaObjects/41591_2025_3827_Fig4_HTML.png",
+        "filename": "41591_2025_3827_Fig4_HTML.png",
+        "status": "hashed",
+        "sha256": "50cf67299bd32e7ad7dd78959d1d301bc014994712db68ee8dd70d52f223c3c7",
+        "bytes": 163951,
+        "width": 1200,
+        "height": 907,
+        "dhash": "53120ccccc16c0a2",
+        "phash": "e60e8d1f8d6d9901",
+        "detail_stddev": 32.332,
+        "error": null
+      },
+      {
+        "label": "Fig. 5",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41591-025-03827-z/MediaObjects/41591_2025_3827_Fig5_HTML.png",
+        "filename": "41591_2025_3827_Fig5_HTML.png",
+        "status": "hashed",
+        "sha256": "015c2a0b7e274055eafb4dad0729e13cc50880e6525979c5635b13420c113c4c",
+        "bytes": 211215,
+        "width": 1200,
+        "height": 1010,
+        "dhash": "d4d4d4ccccccd480",
+        "phash": "afced1c1d0c0e12e",
+        "detail_stddev": 84.801,
+        "error": null
+      },
+      {
+        "label": "Fig. 6",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41591-025-03827-z/MediaObjects/41591_2025_3827_Fig6_HTML.png",
+        "filename": "41591_2025_3827_Fig6_HTML.png",
+        "status": "hashed",
+        "sha256": "34f647e6d9ba91e54e6b9b2da72ef9ad787e6491356913123456b6b35dc3da7d",
+        "bytes": 173570,
+        "width": 1200,
+        "height": 597,
+        "dhash": "4e27ada5a4a5a5a5",
+        "phash": "a0fd6680ef278985",
+        "detail_stddev": 46.489,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 1",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41591-025-03827-z/MediaObjects/41591_2025_3827_Fig7_ESM.jpg",
+        "filename": "41591_2025_3827_Fig7_ESM.jpg",
+        "status": "hashed",
+        "sha256": "7216dfee1d927c2dcc24fbd8dee928eff038d788548522f53bef6a57aa49a0b6",
+        "bytes": 111581,
+        "width": 1200,
+        "height": 975,
+        "dhash": "acac33ccccb6340c",
+        "phash": "a727d807d862d8d8",
+        "detail_stddev": 53.424,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 2",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41591-025-03827-z/MediaObjects/41591_2025_3827_Fig8_ESM.jpg",
+        "filename": "41591_2025_3827_Fig8_ESM.jpg",
+        "status": "hashed",
+        "sha256": "d8c7a701d021be3c9a510cb968cfbe4dc46217d56f1756caceb3c3d82d65568d",
+        "bytes": 171015,
+        "width": 1200,
+        "height": 2226,
+        "dhash": "310f72f131077ef0",
+        "phash": "d8a58f1e0f1e2d0a",
+        "detail_stddev": 36.175,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 3",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41591-025-03827-z/MediaObjects/41591_2025_3827_Fig9_ESM.jpg",
+        "filename": "41591_2025_3827_Fig9_ESM.jpg",
+        "status": "hashed",
+        "sha256": "dd6c2bc4035d6473fa5062678f8d58901b2b56ed87f8dc7447b0385fbd21d54a",
+        "bytes": 46596,
+        "width": 1200,
+        "height": 312,
+        "dhash": "a851483594888a60",
+        "phash": "8126aa3e37511d3e",
+        "detail_stddev": 31.745,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 4",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41591-025-03827-z/MediaObjects/41591_2025_3827_Fig10_ESM.jpg",
+        "filename": "41591_2025_3827_Fig10_ESM.jpg",
+        "status": "hashed",
+        "sha256": "24a37275066ca79329812da307ee54fa126e51769ddc319e0de65a8fa6db01c0",
+        "bytes": 244960,
+        "width": 1200,
+        "height": 1051,
+        "dhash": "5555557171555545",
+        "phash": "8c149dfa22b8dd85",
+        "detail_stddev": 35.311,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 5",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41591-025-03827-z/MediaObjects/41591_2025_3827_Fig11_ESM.jpg",
+        "filename": "41591_2025_3827_Fig11_ESM.jpg",
+        "status": "hashed",
+        "sha256": "f11fc9e5474190ad050344cb2cbc48f1940b272651bcf5d49903b192fa23af69",
+        "bytes": 47509,
+        "width": 1200,
+        "height": 874,
+        "dhash": "521c32604a80a8d2",
+        "phash": "9261ee1c3133b716",
+        "detail_stddev": 30.86,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 6",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41591-025-03827-z/MediaObjects/41591_2025_3827_Fig12_ESM.jpg",
+        "filename": "41591_2025_3827_Fig12_ESM.jpg",
+        "status": "hashed",
+        "sha256": "5b019b3330b322da463a5131bf1e67f707600569a7c6c776f1ff8784fd6ff33f",
+        "bytes": 104637,
+        "width": 1200,
+        "height": 725,
+        "dhash": "aea8a9babaee6ea1",
+        "phash": "aa9cc1639acbd262",
+        "detail_stddev": 69.329,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 7",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41591-025-03827-z/MediaObjects/41591_2025_3827_Fig13_ESM.jpg",
+        "filename": "41591_2025_3827_Fig13_ESM.jpg",
+        "status": "hashed",
+        "sha256": "993b1a92082055c1075e36bc26b534960d0303c3c222c6c3a854fda0a364cd4c",
+        "bytes": 185927,
+        "width": 1200,
+        "height": 1625,
+        "dhash": "ccccccccdccccccc",
+        "phash": "9d1dfe27a2a21990",
+        "detail_stddev": 34.08,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "checked",
+    "files_found": 3,
+    "files_inspected": 1,
+    "files_skipped": 2,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-025-03827-z/MediaObjects/41591_2025_3827_MOESM1_ESM.pdf",
+        "label": "Contains full acknowledgements and full lists of consortium authors and their affiliations. (download PDF )",
+        "filename": "41591_2025_3827_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-025-03827-z/MediaObjects/41591_2025_3827_MOESM2_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "41591_2025_3827_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-025-03827-z/MediaObjects/41591_2025_3827_MOESM3_ESM.xlsx",
+        "label": "Supplementary Table 1 (download XLSX )",
+        "filename": "41591_2025_3827_MOESM3_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "ab58e5b8d1f2c3056249870588c0f05242d38433c891f6e813b5427739851e77",
+        "bytes": 248189,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "T1 BMI GWAS studies",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 1,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "T2 BMI GWAS - 23andMe",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "T3 PGS Studies",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 8,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "T4 Participants",
+              "state": "visible",
+              "formula_cells": 90,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 12,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "T5 Tuning",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 2,
+              "protected": false
+            },
+            {
+              "name": "T6 PRS-CSx linear weights",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 1,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "T7 Testing",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 3,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "T8 Testing by agesex (UKB-EUR)",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 3,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "T9 Association metrics",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 3,
+              "numeric_findings": 2,
+              "protected": false
+            },
+            {
+              "name": "T10 Nagelkerke R2",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 3,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "T11 AUC",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 3,
+              "numeric_findings": 3,
+              "protected": false
+            },
+            {
+              "name": "T12 tail comparisons",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 3,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "T13 trajectories",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 3,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "T14 adiposity rebound",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 2,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "T15 Added value for BMI at 18y",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 1,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "T16 Weight and BMI change",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 3,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "T17 AUC for obesity at age 50",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 1,
+              "protected": false
+            },
+            {
+              "name": "T18 GWAS p-value truncation",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 1,
+              "protected": false
+            }
+          ],
+          "sheet_count": 18,
+          "formula_cells": 90,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [
+            {
+              "sheet": "T4 Participants",
+              "cell": "C11",
+              "formula": "B11/B6*100",
+              "cached_value": "0.11374715632109196"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "E11",
+              "formula": "D11/D6*100",
+              "cached_value": "0.20597322348094746"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "G11",
+              "formula": "F11/F6*100",
+              "cached_value": "2.3684210526315792"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "I11",
+              "formula": "H11/H6*100",
+              "cached_value": "0.46499999999999997"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "K11",
+              "formula": "J11/J6*100",
+              "cached_value": "0.19317450096587252"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "M11",
+              "formula": "L11/L6*100",
+              "cached_value": "0.52467207995003118"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "C12",
+              "formula": "B12/B6*100",
+              "cached_value": "18.329541761455964"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "E12",
+              "formula": "D12/D6*100",
+              "cached_value": "36.148300720906285"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "G12",
+              "formula": "F12/F6*100",
+              "cached_value": "33.571428571428569"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "I12",
+              "formula": "H12/H6*100",
+              "cached_value": "32.855000000000004"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "K12",
+              "formula": "J12/J6*100",
+              "cached_value": "22.215067611075337"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "M12",
+              "formula": "L12/L6*100",
+              "cached_value": "13.516552154903186"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "C13",
+              "formula": "B13/B6*100",
+              "cached_value": "41.160220994475139"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "E13",
+              "formula": "D13/D6*100",
+              "cached_value": "40.164778578784762"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "G13",
+              "formula": "F13/F6*100",
+              "cached_value": "44.022556390977442"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "I13",
+              "formula": "H13/H6*100",
+              "cached_value": "42.230000000000004"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "K13",
+              "formula": "J13/J6*100",
+              "cached_value": "44.430135222150675"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "M13",
+              "formula": "L13/L6*100",
+              "cached_value": "45.084322298563393"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "C14",
+              "formula": "B14/B6*100",
+              "cached_value": "25.723106922326945"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "E14",
+              "formula": "D14/D6*100",
+              "cached_value": "17.610710607621009"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "G14",
+              "formula": "F14/F6*100",
+              "cached_value": "16.691729323308273"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "I14",
+              "formula": "H14/H6*100",
+              "cached_value": "17.745000000000001"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "K14",
+              "formula": "J14/J6*100",
+              "cached_value": "22.343850611719255"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "M14",
+              "formula": "L14/L6*100",
+              "cached_value": "30.106183635227985"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "C15",
+              "formula": "B15/B6*100",
+              "cached_value": "9.7660058498537534"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "E15",
+              "formula": "D15/D6*100",
+              "cached_value": "4.3254376930998966"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "G15",
+              "formula": "F15/F6*100",
+              "cached_value": "2.8195488721804511"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "I15",
+              "formula": "H15/H6*100",
+              "cached_value": "4.8"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "K15",
+              "formula": "J15/J6*100",
+              "cached_value": "6.889890534449453"
+            },
+            {
+              "sheet": "T4 Participants",
+              "cell": "M15",
+              "formula": "L15/L6*100",
+              "cached_value": "8.2198625858838223"
+            }
+          ],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 61,
+          "numeric_findings": [
+            {
+              "sheet": "T5 Tuning",
+              "column": "C",
+              "kind": "repeated_values",
+              "rows": 68,
+              "detail": "4 unique values among 68 rows; most common value occurs 17 times",
+              "sample": [
+                1e-06,
+                0.0001,
+                0.01,
+                1,
+                1,
+                0.01,
+                0.0001
+              ]
+            },
+            {
+              "sheet": "T5 Tuning",
+              "column": "C",
+              "kind": "repeated_value_block",
+              "rows": 68,
+              "detail": "block of 9 consecutive values repeats at positions 4-12 and 60-68 (numeric series order)",
+              "sample": [
+                1e-06,
+                1,
+                0.01,
+                0.0001,
+                1e-06,
+                1,
+                0.01,
+                0.0001
+              ],
+              "block_length": 9,
+              "positions": [
+                4,
+                60
+              ]
+            },
+            {
+              "sheet": "T9 Association metrics",
+              "column": "C",
+              "kind": "benford_leading_digit_bias",
+              "rows": 204,
+              "detail": "leading-digit counts [47, 23, 18, 26, 21, 14, 31, 15, 9]; chi-square=46.7, p=1.73e-07 under Benford's law (alpha=0.0001)",
+              "sample": [
+                47,
+                23,
+                18,
+                26,
+                21,
+                14,
+                31,
+                15,
+                9
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 46.72723,
+              "p_value": 1.728359180614877e-07,
+              "counts": [
+                47,
+                23,
+                18,
+                26,
+                21,
+                14,
+                31,
+                15,
+                9
+              ]
+            },
+            {
+              "sheet": "T9 Association metrics",
+              "column": "E",
+              "kind": "benford_leading_digit_bias",
+              "rows": 204,
+              "detail": "leading-digit counts [57, 22, 16, 23, 19, 16, 14, 29, 8]; chi-square=44.3, p=5.01e-07 under Benford's law (alpha=0.0001)",
+              "sample": [
+                57,
+                22,
+                16,
+                23,
+                19,
+                16,
+                14,
+                29,
+                8
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 44.293006,
+              "p_value": 5.008360953319489e-07,
+              "counts": [
+                57,
+                22,
+                16,
+                23,
+                19,
+                16,
+                14,
+                29,
+                8
+              ]
+            },
+            {
+              "sheet": "T11 AUC",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "C",
+                "D"
+              ],
+              "positions": [
+                7,
+                7
+              ],
+              "block_length": 8,
+              "rows": 176,
+              "sample": [
+                0.52,
+                0.65,
+                0.72,
+                0.72,
+                0.61,
+                0.73,
+                0.54,
+                0.69
+              ],
+              "detail": "block of 8 consecutive values appears in columns C (rows 7-14) and D (rows 7-14)"
+            },
+            {
+              "sheet": "T11 AUC",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "C",
+                "D"
+              ],
+              "positions": [
+                130,
+                134
+              ],
+              "block_length": 7,
+              "rows": 176,
+              "sample": [
+                0.58,
+                0.62,
+                0.65,
+                0.59,
+                0.6,
+                0.64,
+                0.66
+              ],
+              "detail": "block of 7 consecutive values appears in columns C (rows 130-136) and D (rows 134-140)"
+            },
+            {
+              "sheet": "T11 AUC",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "C",
+                "D"
+              ],
+              "positions": [
+                148,
+                64
+              ],
+              "block_length": 5,
+              "rows": 176,
+              "sample": [
+                0.67,
+                0.55,
+                0.64,
+                0.69,
+                0.7
+              ],
+              "detail": "block of 5 consecutive values appears in columns C (rows 148-152) and D (rows 64-68)"
+            },
+            {
+              "sheet": "T17 AUC for obesity at age 50",
+              "column": "H",
+              "kind": "terminal_digit_bias",
+              "rows": 132,
+              "detail": "last-digit counts [28, 12, 12, 12, 0, 8, 4, 24, 16, 16]; chi-square=48.6, p=1.97e-07 under a uniform 0-9 null (alpha=0.0001)",
+              "sample": [
+                28,
+                12,
+                12,
+                12,
+                0,
+                8,
+                4,
+                24,
+                16,
+                16
+              ],
+              "test": "chi_square_terminal_digit_uniformity",
+              "statistic": 48.606061,
+              "p_value": 1.967271368231588e-07,
+              "counts": [
+                28,
+                12,
+                12,
+                12,
+                0,
+                8,
+                4,
+                24,
+                16,
+                16
+              ]
+            },
+            {
+              "sheet": "T18 GWAS p-value truncation",
+              "column": "C",
+              "kind": "constant",
+              "rows": 12,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01
+              ]
+            }
+          ],
+          "signals": [
+            "supplement_formula_present",
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks",
+            "supplement_digit_bias"
+          ],
+          "notes": []
+        }
+      }
+    ],
+    "signals": [
+      "supplement_formula_present",
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks",
+      "supplement_digit_bias"
+    ],
+    "notes": [
+      "PDFs, movies and other non-tabular supplements are not inspected."
+    ]
+  },
+  "signals": [
+    "supplement_digit_bias",
+    "supplement_formula_present",
+    "supplement_numeric_anomalies",
+    "supplement_repeated_value_blocks"
+  ],
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

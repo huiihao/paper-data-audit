@@ -13,8 +13,8 @@ from paperaudit.forensics import (
     run_forensics,
 )
 from paperaudit.http import FetchError
-from paperaudit.numeric import analyze_series
-from paperaudit.supplements import extract_supplements, inspect_xlsx
+from paperaudit.numeric import analyze_series, find_cross_column_blocks
+from paperaudit.supplements import extract_supplements, inspect_csv, inspect_xlsx
 from paperaudit.util import read_json, write_json
 from paperaudit.validate import load_schema, validate
 
@@ -147,6 +147,114 @@ class NumericTests(unittest.TestCase):
         kinds = [f["kind"] for f in analyze_series(values)]
         self.assertIn("repeated_values", kinds)
 
+    def test_repeated_value_block(self):
+        values = [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0]
+        findings = [f for f in analyze_series(values) if f["kind"] == "repeated_value_block"]
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0]["block_length"], 6)
+        self.assertEqual(findings[0]["positions"], [1, 7])
+
+    def test_constant_run_is_not_a_repeated_pattern(self):
+        findings = analyze_series(["1.005"] * 40)
+        self.assertNotIn("repeated_value_block", [f["kind"] for f in findings])
+
+    def test_repeated_blocks_must_be_disjoint(self):
+        # 1..18 repeated immediately is one block, not extra overlapping
+        # 6-value blocks nested inside it.
+        values = [float(i) for i in range(1, 19)] * 2
+        findings = [f for f in analyze_series(values) if f["kind"] == "repeated_value_block"]
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0]["block_length"], 18)
+
+    def test_terminal_digit_bias_uses_original_precision(self):
+        values = ["1.5"] * 41 + [
+            "2.0",
+            "2.1",
+            "2.2",
+            "2.3",
+            "2.4",
+            "2.6",
+            "2.7",
+            "2.8",
+            "2.9",
+        ]
+        findings = analyze_series(values)
+        kinds = [f["kind"] for f in findings]
+        self.assertIn("terminal_digit_bias", kinds)
+        bias = next(f for f in findings if f["kind"] == "terminal_digit_bias")
+        self.assertLess(bias["p_value"], 1e-4)
+        self.assertEqual(bias["counts"][5], 41)
+
+    def test_cross_column_repeated_block(self):
+        findings = find_cross_column_blocks(
+            {
+                "A": ["1", "2", "3", "4", "5", "6"],
+                "B": ["9", "2", "3", "4", "5", "6", "7"],
+            }
+        )
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0]["scope"], "cross_column")
+        self.assertEqual(findings[0]["columns"], ["A", "B"])
+        self.assertEqual(findings[0]["positions"], [2, 2])
+        self.assertEqual(findings[0]["block_length"], 5)
+        self.assertEqual(
+            find_cross_column_blocks({"A": ["1"] * 6, "B": ["1"] * 6}), []
+        )
+
+    def test_terminal_digit_keeps_recorded_trailing_zero(self):
+        values = ["1.230"] * 41 + [f"2.00{digit}" for digit in range(1, 10)]
+        findings = analyze_series(values)
+        bias = next(f for f in findings if f["kind"] == "terminal_digit_bias")
+        self.assertEqual(bias["counts"][0], 41)
+
+    def test_terminal_digit_skips_variable_precision_and_floats(self):
+        # R drops trailing zeros, so digit 0 never appears; a uniform null
+        # would be a false positive.
+        variable = (
+            ["1.5"] * 41
+            + [f"2.{digit}" for digit in range(0, 10)]
+            + ["2.55"]
+        )
+        self.assertNotIn(
+            "terminal_digit_bias",
+            [finding["kind"] for finding in analyze_series(variable)],
+        )
+        floats = [1.5] * 41 + [float(f"2.{digit}") for digit in range(0, 10)]
+        self.assertNotIn(
+            "terminal_digit_bias",
+            [finding["kind"] for finding in analyze_series(floats)],
+        )
+
+    def test_sparse_dominant_column_does_not_make_repeated_blocks(self):
+        values = ["0.000"] * 10 + [
+            "1.000",
+            "2.000",
+            "3.000",
+            "4.000",
+            "5.000",
+            "1.000",
+            "2.000",
+            "3.000",
+            "4.000",
+            "5.000",
+        ]
+        kinds = [finding["kind"] for finding in analyze_series(values)]
+        self.assertNotIn("repeated_value_block", kinds)
+
+    def test_dense_integer_ids_are_not_benford_input(self):
+        values = [float(index) for index in range(1, 501)] * 2
+        kinds = [finding["kind"] for finding in analyze_series(values)]
+        self.assertNotIn("benford_leading_digit_bias", kinds)
+
+    def test_leading_digit_bias_against_benford(self):
+        values = [1.0 + index * 0.01 for index in range(85)]
+        values += [float(digit) for digit in range(2, 10)]
+        values += [1.5] * 6
+        values += [10.0]
+        kinds = [f["kind"] for f in analyze_series(values)]
+        self.assertIn("benford_leading_digit_bias", kinds)
+        self.assertNotIn("terminal_digit_bias", kinds)
+
 
 class ExtractionTests(unittest.TestCase):
     def test_extract_figures_filters_doi_and_handles_extended_data(self):
@@ -154,6 +262,9 @@ class ExtractionTests(unittest.TestCase):
             '<img src="//media.springernature.com/lw685/springer-static/image/'
             'art%3A10.1038%2Fs41467-022-29216-5/MediaObjects/41467_2022_29216_Fig1_HTML.png" '
             'alt="Fig. 1">'
+            '<img src="//media.springernature.com/lw685/springer-static/image/'
+            'art%3A10.1038%2Fs41467-022-29216-5/MediaObjects/41467_2022_29216_Figa_HTML.png" '
+            'alt="">'
             '<img src="//media.springernature.com/lw685/springer-static/image/'
             'art%3A10.1038%2Fs41467-99999-00000-0/MediaObjects/other_Fig1_HTML.png" alt="other">'
             '<a data-supp-info-image="//media.springernature.com/lw685/springer-static/esm/'
@@ -176,6 +287,38 @@ class ExtractionTests(unittest.TestCase):
         self.assertIn("supplement_formula_rng", inspection["signals"])
         self.assertEqual(inspection["rng_functions"]["RANDBETWEEN"], 1)
         self.assertEqual(inspection["hidden_sheets"], ["Hidden"])
+
+    def test_derived_formula_and_csv_digit_bias(self):
+        inspection = inspect_xlsx(_xlsx(formula="A1+0.3", hidden=False))
+        self.assertIn("supplement_formula_derived_values", inspection["signals"])
+        self.assertEqual(inspection["derived_formula_cells"], 1)
+        self.assertEqual(
+            inspection["derived_formula_samples"][0]["source_cell"], "A1"
+        )
+        self.assertEqual(
+            inspection["derived_formula_samples"][0]["kind"],
+            "single_reference_arithmetic",
+        )
+        not_derived = inspect_xlsx(_xlsx(formula="A1+B1", hidden=False))
+        self.assertNotIn(
+            "supplement_formula_derived_values", not_derived["signals"]
+        )
+
+        values = ["1.5"] * 41 + [
+            "2.0",
+            "2.1",
+            "2.2",
+            "2.3",
+            "2.4",
+            "2.6",
+            "2.7",
+            "2.8",
+            "2.9",
+        ]
+        table = "value\n" + "\n".join(values) + "\n"
+        csv_inspection = inspect_csv(table.encode("utf-8"))
+        self.assertIn("supplement_numeric_anomalies", csv_inspection["signals"])
+        self.assertIn("supplement_digit_bias", csv_inspection["signals"])
 
 
 class ForensicsTests(unittest.TestCase):

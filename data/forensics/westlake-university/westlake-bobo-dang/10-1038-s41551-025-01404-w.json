@@ -11,7 +11,7 @@
   "journal": "Nature Biomedical Engineering",
   "year": 2025,
   "article_url": "https://www.nature.com/articles/s41551-025-01404-w",
-  "checked_at": "2026-12-23T10:40:46Z",
+  "checked_at": "2026-12-24T03:36:56Z",
   "generator": "paper-data-audit forensics",
   "image_reuse": {
     "status": "checked",
@@ -276,10 +276,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 22,
-              "numeric_findings": 4,
+              "numeric_findings": 7,
               "protected": false
             },
             {
@@ -287,6 +288,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 13,
@@ -298,6 +300,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 17,
@@ -309,10 +312,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 9,
-              "numeric_findings": 0,
+              "numeric_findings": 1,
               "protected": false
             },
             {
@@ -320,6 +324,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 10,
@@ -331,6 +336,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 0,
@@ -341,10 +347,12 @@
           "sheet_count": 6,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -421,24 +429,127 @@
                 1.2,
                 1.4
               ]
+            },
+            {
+              "sheet": "Fig_2",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "F",
+                "M"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 21,
+              "rows": 21,
+              "sample": [
+                0,
+                0.2,
+                0.4,
+                0.6,
+                0.8,
+                1,
+                1.2,
+                1.4
+              ],
+              "detail": "block of 21 consecutive values appears in columns F (rows 1-21) and M (rows 1-21)"
+            },
+            {
+              "sheet": "Fig_2",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "H",
+                "O"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 16,
+              "rows": 16,
+              "sample": [
+                0,
+                0.2,
+                0.4,
+                0.6,
+                0.8,
+                1,
+                1.2,
+                1.4
+              ],
+              "detail": "block of 16 consecutive values appears in columns H (rows 1-16) and O (rows 1-16)"
+            },
+            {
+              "sheet": "Fig_2",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "J",
+                "Q"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 11,
+              "rows": 11,
+              "sample": [
+                0,
+                0.2,
+                0.4,
+                0.6,
+                0.8,
+                1,
+                1.2,
+                1.4
+              ],
+              "detail": "block of 11 consecutive values appears in columns J (rows 1-11) and Q (rows 1-11)"
+            },
+            {
+              "sheet": "Fig_5",
+              "column": "A",
+              "kind": "repeated_value_block",
+              "rows": 16,
+              "detail": "block of 8 consecutive values repeats at positions 1-8 and 9-16 (numeric series order)",
+              "sample": [
+                10,
+                20,
+                30,
+                45,
+                60,
+                90,
+                120,
+                240
+              ],
+              "block_length": 8,
+              "positions": [
+                1,
+                9
+              ]
             }
           ],
           "signals": [
-            "supplement_numeric_anomalies"
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
           ],
           "notes": []
         }
       }
     ],
     "signals": [
-      "supplement_numeric_anomalies"
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks"
     ],
     "notes": [
       "PDFs, movies and other non-tabular supplements are not inspected."
     ]
   },
   "signals": [
-    "supplement_numeric_anomalies"
+    "supplement_numeric_anomalies",
+    "supplement_repeated_value_blocks"
   ],
   "review_priority": "low",
   "human_review": {
@@ -447,6 +558,8 @@
   "limitations": [
     "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
     "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
     "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
   ]
 }

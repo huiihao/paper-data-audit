@@ -11,7 +11,7 @@
   "journal": "Nature Biotechnology",
   "year": 2025,
   "article_url": "https://www.nature.com/articles/s41587-025-02859-7",
-  "checked_at": "2026-12-23T10:39:10Z",
+  "checked_at": "2026-12-24T02:47:42Z",
   "generator": "paper-data-audit forensics",
   "image_reuse": {
     "status": "checked",
@@ -96,6 +96,8 @@
   "limitations": [
     "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
     "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
     "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
   ]
 }

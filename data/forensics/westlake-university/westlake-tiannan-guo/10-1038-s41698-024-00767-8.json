@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-tiannan-guo::https://openalex.org/W4405713246",
+  "researcher_id": "westlake-tiannan-guo",
+  "researcher_name_en": "Tiannan Guo",
+  "researcher_name_zh": "郭天南",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41698-024-00767-8",
+  "openalex_work_id": "https://openalex.org/W4405713246",
+  "title": "AI-driven eyelid tumor classification in ocular oncology using proteomic data",
+  "journal": "npj Precision Oncology",
+  "year": 2024,
+  "article_url": "https://www.nature.com/articles/s41698-024-00767-8",
+  "checked_at": "2026-12-24T03:14:59Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 4,
+    "figures_fetched": 4,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41698-024-00767-8/MediaObjects/41698_2024_767_Fig1_HTML.png",
+        "filename": "41698_2024_767_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "16de07806e287217a2ac343aa812ad2b31aef66df2dfad83216b92828f7d0854",
+        "bytes": 1430150,
+        "width": 1200,
+        "height": 1457,
+        "dhash": "d3952de318383485",
+        "phash": "eb96966c23e8b4a0",
+        "detail_stddev": 58.968,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41698-024-00767-8/MediaObjects/41698_2024_767_Fig2_HTML.png",
+        "filename": "41698_2024_767_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "2ad456f3c9e06ce1bc6ea32f03566cfeed56c478b15924d564c8c0ca466bf7ef",
+        "bytes": 1633789,
+        "width": 1200,
+        "height": 1872,
+        "dhash": "8ac28e2c8ccccccc",
+        "phash": "900e31f1b779948d",
+        "detail_stddev": 49.151,
+        "error": null
+      },
+      {
+        "label": "Fig. 3",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41698-024-00767-8/MediaObjects/41698_2024_767_Fig3_HTML.png",
+        "filename": "41698_2024_767_Fig3_HTML.png",
+        "status": "hashed",
+        "sha256": "6e30c18d42f4d28fc2acef802846a9a3eb90bda4e6c174cf57bfdd5fee792266",
+        "bytes": 726495,
+        "width": 1200,
+        "height": 1423,
+        "dhash": "66b29696888186b6",
+        "phash": "ec6c30939392e798",
+        "detail_stddev": 59.178,
+        "error": null
+      },
+      {
+        "label": "Fig. 4",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41698-024-00767-8/MediaObjects/41698_2024_767_Fig4_HTML.png",
+        "filename": "41698_2024_767_Fig4_HTML.png",
+        "status": "hashed",
+        "sha256": "bb5bfb20ee88bb5f3bc85bccf72cbe297931e419c4cadcb1ca719f708775cfe6",
+        "bytes": 225492,
+        "width": 1200,
+        "height": 490,
+        "dhash": "c5dc9c928dc3d59a",
+        "phash": "bf6860bee180c45d",
+        "detail_stddev": 47.581,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "checked",
+    "files_found": 3,
+    "files_inspected": 2,
+    "files_skipped": 1,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41698-024-00767-8/MediaObjects/41698_2024_767_MOESM1_ESM.docx",
+        "label": "Supplemental material (download DOCX )",
+        "filename": "41698_2024_767_MOESM1_ESM.docx",
+        "kind": "docx",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41698-024-00767-8/MediaObjects/41698_2024_767_MOESM2_ESM.csv",
+        "label": "Supplementary Data 1 (download CSV )",
+        "filename": "41698_2024_767_MOESM2_ESM.csv",
+        "kind": "csv",
+        "status": "inspected",
+        "sha256": "a0e942b69c42205462e413f783001e2642f0d0cc65373057d43a9f77478df745",
+        "bytes": 20162,
+        "error": null,
+        "inspection": {
+          "rows": 339,
+          "columns": 6,
+          "numeric_columns_checked": 1,
+          "numeric_findings": [],
+          "notes": [
+            "header row used"
+          ],
+          "signals": []
+        }
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41698-024-00767-8/MediaObjects/41698_2024_767_MOESM3_ESM.xlsx",
+        "label": "Supplementary Data 2 (download XLSX )",
+        "filename": "41698_2024_767_MOESM3_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "7a5fdc5d460f07d6a23d8c148a0f980b19c5022a60cd56955a1ff28868ecbf49",
+        "bytes": 19407994,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "RawProteinMatrix",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 337,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ImputedProteinMatrix",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 339,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Sheet1",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 2,
+              "numeric_findings": 0,
+              "protected": false
+            }
+          ],
+          "sheet_count": 3,
+          "formula_cells": 0,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 678,
+          "numeric_findings": [],
+          "signals": [],
+          "notes": []
+        }
+      }
+    ],
+    "signals": [],
+    "notes": [
+      "PDFs, movies and other non-tabular supplements are not inspected."
+    ]
+  },
+  "signals": [],
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

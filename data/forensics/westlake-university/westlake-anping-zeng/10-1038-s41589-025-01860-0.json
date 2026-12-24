@@ -11,12 +11,12 @@
   "journal": "Nature Chemical Biology",
   "year": 2025,
   "article_url": "https://www.nature.com/articles/s41589-025-01860-0",
-  "checked_at": "2026-12-23T10:39:52Z",
+  "checked_at": "2026-12-24T03:54:37Z",
   "generator": "paper-data-audit forensics",
   "image_reuse": {
     "status": "checked",
-    "figures_found": 8,
-    "figures_fetched": 8,
+    "figures_found": 7,
+    "figures_fetched": 7,
     "figures_failed": 0,
     "figures": [
       {
@@ -77,21 +77,6 @@
         "dhash": "9898181880928282",
         "phash": "d940b63f48c0b739",
         "detail_stddev": 113.703,
-        "error": null
-      },
-      {
-        "label": "Fig. A",
-        "kind": "main",
-        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41589-025-01860-0/MediaObjects/41589_2025_1860_Figa_HTML.png",
-        "filename": "41589_2025_1860_Figa_HTML.png",
-        "status": "hashed",
-        "sha256": "ec91a324bba5691b4fa9a29c7ae8d9fb1e9949bc9617f98feae40ef86eb8f64d",
-        "bytes": 111025,
-        "width": 1010,
-        "height": 586,
-        "dhash": "8c8296b4892a2ab9",
-        "phash": "f93c0e51c4e9c4cc",
-        "detail_stddev": 49.441,
         "error": null
       },
       {
@@ -190,10 +175,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 31,
-              "numeric_findings": 0,
+              "numeric_findings": 1,
               "protected": false
             },
             {
@@ -201,6 +187,7 @@
               "state": "visible",
               "formula_cells": 18,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 41,
@@ -212,10 +199,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 16,
-              "numeric_findings": 0,
+              "numeric_findings": 1,
               "protected": false
             },
             {
@@ -223,6 +211,7 @@
               "state": "visible",
               "formula_cells": 45,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 6,
@@ -234,6 +223,7 @@
               "state": "visible",
               "formula_cells": 66,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 6,
@@ -245,6 +235,7 @@
               "state": "visible",
               "formula_cells": 4,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 40,
@@ -256,6 +247,7 @@
               "state": "visible",
               "formula_cells": 87,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 6,
@@ -267,16 +259,18 @@
               "state": "visible",
               "formula_cells": 81,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 7,
-              "numeric_findings": 0,
+              "numeric_findings": 1,
               "protected": false
             }
           ],
           "sheet_count": 8,
           "formula_cells": 301,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {
             "IFS": 106,
@@ -466,6 +460,7 @@
               "cached_value": "0.97896970866293676"
             }
           ],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -474,9 +469,76 @@
           "defined_names": 0,
           "protected_sheets": [],
           "numeric_columns_checked": 153,
-          "numeric_findings": [],
+          "numeric_findings": [
+            {
+              "sheet": "Fig. S1",
+              "column": "A",
+              "kind": "repeated_value_block",
+              "rows": 44,
+              "detail": "block of 22 consecutive values repeats at positions 1-22 and 23-44 (numeric series order)",
+              "sample": [
+                -5,
+                0,
+                5,
+                10,
+                15,
+                20,
+                25,
+                30
+              ],
+              "block_length": 22,
+              "positions": [
+                1,
+                23
+              ]
+            },
+            {
+              "sheet": "Fig. S3",
+              "column": "A",
+              "kind": "repeated_value_block",
+              "rows": 52,
+              "detail": "block of 26 consecutive values repeats at positions 1-26 and 27-52 (numeric series order)",
+              "sample": [
+                -20,
+                -10,
+                0,
+                10,
+                20,
+                30,
+                40,
+                50
+              ],
+              "block_length": 26,
+              "positions": [
+                1,
+                27
+              ]
+            },
+            {
+              "sheet": "Fig.S8",
+              "column": "B",
+              "kind": "repeated_value_block",
+              "rows": 20,
+              "detail": "block of 6 consecutive values repeats at positions 1-6 and 7-12 (numeric series order)",
+              "sample": [
+                50,
+                100,
+                200,
+                50,
+                100,
+                200
+              ],
+              "block_length": 6,
+              "positions": [
+                1,
+                7
+              ]
+            }
+          ],
           "signals": [
-            "supplement_formula_present"
+            "supplement_formula_present",
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
           ],
           "notes": []
         }
@@ -497,6 +559,7 @@
               "state": "visible",
               "formula_cells": 34,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 6,
@@ -507,6 +570,7 @@
           "sheet_count": 1,
           "formula_cells": 34,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {
             "AVERAGE": 18,
@@ -672,6 +736,7 @@
               "cached_value": "2.7659936755047423"
             }
           ],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -703,6 +768,7 @@
               "state": "visible",
               "formula_cells": 30,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 6,
@@ -713,6 +779,7 @@
           "sheet_count": 1,
           "formula_cells": 30,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {
             "AVERAGE": 20,
@@ -878,6 +945,7 @@
               "cached_value": "***"
             }
           ],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -909,6 +977,7 @@
               "state": "visible",
               "formula_cells": 4,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 2,
@@ -919,6 +988,7 @@
           "sheet_count": 1,
           "formula_cells": 4,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {
             "IFS": 2,
@@ -951,6 +1021,7 @@
               "cached_value": "***"
             }
           ],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -982,6 +1053,7 @@
               "state": "visible",
               "formula_cells": 12,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 6,
@@ -992,6 +1064,7 @@
           "sheet_count": 1,
           "formula_cells": 12,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {
             "AVERAGE": 4,
@@ -1049,6 +1122,7 @@
               "cached_value": "2.7659936755047423"
             }
           ],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -1080,6 +1154,7 @@
               "state": "visible",
               "formula_cells": 20,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 8,
@@ -1090,6 +1165,7 @@
           "sheet_count": 1,
           "formula_cells": 20,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {
             "AVERAGE": 8,
@@ -1207,6 +1283,7 @@
               "cached_value": "ns"
             }
           ],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -1238,16 +1315,18 @@
               "state": "visible",
               "formula_cells": 84,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 9,
-              "numeric_findings": 0,
+              "numeric_findings": 1,
               "protected": false
             }
           ],
           "sheet_count": 1,
           "formula_cells": 84,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {
             "IFS": 28,
@@ -1437,6 +1516,7 @@
               "cached_value": "ns"
             }
           ],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -1445,31 +1525,62 @@
           "defined_names": 0,
           "protected_sheets": [],
           "numeric_columns_checked": 9,
-          "numeric_findings": [],
+          "numeric_findings": [
+            {
+              "sheet": "Extented Fig. 3",
+              "column": "A",
+              "kind": "repeated_value_block",
+              "rows": 40,
+              "detail": "block of 8 consecutive values repeats at positions 13-20 and 21-28 (numeric series order)",
+              "sample": [
+                1,
+                2,
+                4,
+                6,
+                8,
+                10,
+                14,
+                24
+              ],
+              "block_length": 8,
+              "positions": [
+                13,
+                21
+              ]
+            }
+          ],
           "signals": [
-            "supplement_formula_present"
+            "supplement_formula_present",
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
           ],
           "notes": []
         }
       }
     ],
     "signals": [
-      "supplement_formula_present"
+      "supplement_formula_present",
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks"
     ],
     "notes": [
       "PDFs, movies and other non-tabular supplements are not inspected."
     ]
   },
   "signals": [
-    "supplement_formula_present"
+    "supplement_formula_present",
+    "supplement_numeric_anomalies",
+    "supplement_repeated_value_blocks"
   ],
-  "review_priority": "info",
+  "review_priority": "low",
   "human_review": {
     "status": "not_reviewed"
   },
   "limitations": [
     "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
     "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
     "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
   ]
 }

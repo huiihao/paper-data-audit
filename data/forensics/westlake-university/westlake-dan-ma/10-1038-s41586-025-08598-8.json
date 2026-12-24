@@ -11,7 +11,7 @@
   "journal": "Nature",
   "year": 2025,
   "article_url": "https://www.nature.com/articles/s41586-025-08598-8",
-  "checked_at": "2026-12-23T10:43:30Z",
+  "checked_at": "2026-12-24T03:36:50Z",
   "generator": "paper-data-audit forensics",
   "image_reuse": {
     "status": "checked",
@@ -306,10 +306,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 6,
-              "numeric_findings": 0,
+              "numeric_findings": 4,
               "protected": false
             },
             {
@@ -317,20 +318,23 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 12,
-              "numeric_findings": 0,
+              "numeric_findings": 4,
               "protected": false
             }
           ],
           "sheet_count": 2,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -339,8 +343,193 @@
           "defined_names": 0,
           "protected_sheets": [],
           "numeric_columns_checked": 18,
-          "numeric_findings": [],
-          "signals": [],
+          "numeric_findings": [
+            {
+              "sheet": "source plotting data",
+              "column": "A",
+              "kind": "repeated_value_block",
+              "rows": 27,
+              "detail": "block of 10 consecutive values repeats at positions 8-17 and 18-27 (numeric series order)",
+              "sample": [
+                0.0031623,
+                0.001,
+                0.00031623,
+                10,
+                3.1623,
+                1,
+                0.31623,
+                0.1
+              ],
+              "block_length": 10,
+              "positions": [
+                8,
+                18
+              ]
+            },
+            {
+              "sheet": "source plotting data",
+              "column": "E",
+              "kind": "repeated_value_block",
+              "rows": 34,
+              "detail": "block of 10 consecutive values repeats at positions 15-24 and 25-34 (numeric series order)",
+              "sample": [
+                0.0031623,
+                0.001,
+                0.00031623,
+                10,
+                3.1623,
+                1,
+                0.31623,
+                0.1
+              ],
+              "block_length": 10,
+              "positions": [
+                15,
+                25
+              ]
+            },
+            {
+              "sheet": "source plotting data",
+              "column": "E",
+              "kind": "repeated_value_block",
+              "rows": 34,
+              "detail": "block of 7 consecutive values repeats at positions 1-7 and 8-14 (numeric series order)",
+              "sample": [
+                10,
+                3.1623,
+                1,
+                0.31623,
+                0.1,
+                0.031623,
+                0.01
+              ],
+              "block_length": 7,
+              "positions": [
+                1,
+                8
+              ]
+            },
+            {
+              "sheet": "source plotting data",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "E"
+              ],
+              "positions": [
+                1,
+                8
+              ],
+              "block_length": 27,
+              "rows": 27,
+              "sample": [
+                10,
+                3.1623,
+                1,
+                0.31623,
+                0.1,
+                0.031623,
+                0.01,
+                0.0031623
+              ],
+              "detail": "block of 27 consecutive values appears in columns A (rows 1-27) and E (rows 8-34)"
+            },
+            {
+              "sheet": "raw RFU",
+              "column": "A",
+              "kind": "repeated_value_block",
+              "rows": 17,
+              "detail": "block of 7 consecutive values repeats at positions 1-7 and 11-17 (numeric series order)",
+              "sample": [
+                10,
+                3.1623,
+                1,
+                0.31623,
+                0.1,
+                0.031623,
+                0.01
+              ],
+              "block_length": 7,
+              "positions": [
+                1,
+                11
+              ]
+            },
+            {
+              "sheet": "raw RFU",
+              "column": "H",
+              "kind": "repeated_value_block",
+              "rows": 34,
+              "detail": "block of 10 consecutive values repeats at positions 15-24 and 25-34 (numeric series order)",
+              "sample": [
+                0.0031623,
+                0.001,
+                0.00031623,
+                10,
+                3.1623,
+                1,
+                0.31623,
+                0.1
+              ],
+              "block_length": 10,
+              "positions": [
+                15,
+                25
+              ]
+            },
+            {
+              "sheet": "raw RFU",
+              "column": "H",
+              "kind": "repeated_value_block",
+              "rows": 34,
+              "detail": "block of 7 consecutive values repeats at positions 1-7 and 8-14 (numeric series order)",
+              "sample": [
+                10,
+                3.1623,
+                1,
+                0.31623,
+                0.1,
+                0.031623,
+                0.01
+              ],
+              "block_length": 7,
+              "positions": [
+                1,
+                8
+              ]
+            },
+            {
+              "sheet": "raw RFU",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "H"
+              ],
+              "positions": [
+                1,
+                8
+              ],
+              "block_length": 17,
+              "rows": 17,
+              "sample": [
+                10,
+                3.1623,
+                1,
+                0.31623,
+                0.1,
+                0.031623,
+                0.01,
+                0.0031623
+              ],
+              "detail": "block of 17 consecutive values appears in columns A (rows 1-17) and H (rows 8-24)"
+            }
+          ],
+          "signals": [
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
+          ],
           "notes": []
         }
       },
@@ -360,10 +549,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 6,
-              "numeric_findings": 0,
+              "numeric_findings": 5,
               "protected": false
             },
             {
@@ -371,20 +561,23 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 12,
-              "numeric_findings": 0,
+              "numeric_findings": 4,
               "protected": false
             }
           ],
           "sheet_count": 2,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -393,25 +586,244 @@
           "defined_names": 0,
           "protected_sheets": [],
           "numeric_columns_checked": 18,
-          "numeric_findings": [],
-          "signals": [],
+          "numeric_findings": [
+            {
+              "sheet": "plotting data",
+              "column": "A",
+              "kind": "repeated_value_block",
+              "rows": 21,
+              "detail": "block of 7 consecutive values repeats at positions 1-7 and 8-14 (numeric series order)",
+              "sample": [
+                10,
+                3.1623,
+                1,
+                0.31623,
+                0.1,
+                0.031623,
+                0.01
+              ],
+              "block_length": 7,
+              "positions": [
+                1,
+                8
+              ]
+            },
+            {
+              "sheet": "plotting data",
+              "column": "F",
+              "kind": "repeated_value_block",
+              "rows": 22,
+              "detail": "block of 7 consecutive values repeats at positions 1-7 and 16-22 (numeric series order)",
+              "sample": [
+                1,
+                0.31623,
+                0.1,
+                0.031623,
+                0.01,
+                0.0031623,
+                0.001
+              ],
+              "block_length": 7,
+              "positions": [
+                1,
+                16
+              ]
+            },
+            {
+              "sheet": "plotting data",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "F"
+              ],
+              "positions": [
+                15,
+                1
+              ],
+              "block_length": 7,
+              "rows": 21,
+              "sample": [
+                1,
+                0.31623,
+                0.1,
+                0.031623,
+                0.01,
+                0.0031623,
+                0.001
+              ],
+              "detail": "block of 7 consecutive values appears in columns A (rows 15-21) and F (rows 1-7)"
+            },
+            {
+              "sheet": "plotting data",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "F"
+              ],
+              "positions": [
+                1,
+                8
+              ],
+              "block_length": 7,
+              "rows": 21,
+              "sample": [
+                10,
+                3.1623,
+                1,
+                0.31623,
+                0.1,
+                0.031623,
+                0.01
+              ],
+              "detail": "block of 7 consecutive values appears in columns A (rows 1-7) and F (rows 8-14)"
+            },
+            {
+              "sheet": "plotting data",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "F"
+              ],
+              "positions": [
+                9,
+                15
+              ],
+              "block_length": 6,
+              "rows": 21,
+              "sample": [
+                3.1623,
+                1,
+                0.31623,
+                0.1,
+                0.031623,
+                0.01
+              ],
+              "detail": "block of 6 consecutive values appears in columns A (rows 9-14) and F (rows 15-20)"
+            },
+            {
+              "sheet": "raw RFU",
+              "column": "A",
+              "kind": "repeated_value_block",
+              "rows": 21,
+              "detail": "block of 7 consecutive values repeats at positions 8-14 and 15-21 (numeric series order)",
+              "sample": [
+                10,
+                3.1623,
+                1,
+                0.31623,
+                0.1,
+                0.031623,
+                0.01
+              ],
+              "block_length": 7,
+              "positions": [
+                8,
+                15
+              ]
+            },
+            {
+              "sheet": "raw RFU",
+              "column": "H",
+              "kind": "repeated_value_block",
+              "rows": 15,
+              "detail": "block of 7 consecutive values repeats at positions 1-7 and 9-15 (numeric series order)",
+              "sample": [
+                1,
+                0.31623,
+                0.1,
+                0.031623,
+                0.01,
+                0.0031623,
+                0.001
+              ],
+              "block_length": 7,
+              "positions": [
+                1,
+                9
+              ]
+            },
+            {
+              "sheet": "raw RFU",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "H"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 7,
+              "rows": 15,
+              "sample": [
+                1,
+                0.31623,
+                0.1,
+                0.031623,
+                0.01,
+                0.0031623,
+                0.001
+              ],
+              "detail": "block of 7 consecutive values appears in columns A (rows 1-7) and H (rows 1-7)"
+            },
+            {
+              "sheet": "raw RFU",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "H"
+              ],
+              "positions": [
+                9,
+                8
+              ],
+              "block_length": 6,
+              "rows": 15,
+              "sample": [
+                3.1623,
+                1,
+                0.31623,
+                0.1,
+                0.031623,
+                0.01
+              ],
+              "detail": "block of 6 consecutive values appears in columns A (rows 9-14) and H (rows 8-13)"
+            }
+          ],
+          "signals": [
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
+          ],
           "notes": []
         }
       }
     ],
-    "signals": [],
+    "signals": [
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks"
+    ],
     "notes": [
       "PDFs, movies and other non-tabular supplements are not inspected."
     ]
   },
-  "signals": [],
-  "review_priority": "info",
+  "signals": [
+    "supplement_numeric_anomalies",
+    "supplement_repeated_value_blocks"
+  ],
+  "review_priority": "low",
   "human_review": {
     "status": "not_reviewed"
   },
   "limitations": [
     "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
     "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
     "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
   ]
 }

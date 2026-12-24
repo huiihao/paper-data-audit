@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-lingjuan-he::https://openalex.org/W4385520636",
+  "researcher_id": "westlake-lingjuan-he",
+  "researcher_name_en": "Lingjuan He",
+  "researcher_name_zh": "何灵娟",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41536-023-00318-y",
+  "openalex_work_id": "https://openalex.org/W4385520636",
+  "title": "Functional ProTracer identifies patterns of cell proliferation in tissues and underlying regulatory mechanisms",
+  "journal": "npj Regenerative Medicine",
+  "year": 2023,
+  "article_url": "https://www.nature.com/articles/s41536-023-00318-y",
+  "checked_at": "2026-12-24T02:52:55Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 2,
+    "figures_fetched": 2,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41536-023-00318-y/MediaObjects/41536_2023_318_Fig1_HTML.png",
+        "filename": "41536_2023_318_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "caacc3f60cd9d703f38d6211492a0cc4ca8ae936f092b26b0c7c73ced80cad31",
+        "bytes": 1459934,
+        "width": 1200,
+        "height": 1718,
+        "dhash": "96b29292b0968660",
+        "phash": "bb33cbae14c49429",
+        "detail_stddev": 103.624,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41536-023-00318-y/MediaObjects/41536_2023_318_Fig2_HTML.png",
+        "filename": "41536_2023_318_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "e0e2721c158ca27d3cf91dc44457b6762397aa6d0b80081afb63d5862439d2f4",
+        "bytes": 1516505,
+        "width": 1200,
+        "height": 1685,
+        "dhash": "96aaaaacaacaca2a",
+        "phash": "b963e33b941cc0cc",
+        "detail_stddev": 111.339,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "no_inspectable_files",
+    "files_found": 2,
+    "files_inspected": 0,
+    "files_skipped": 2,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41536-023-00318-y/MediaObjects/41536_2023_318_MOESM1_ESM.pdf",
+        "label": "Supplementary information (download PDF )",
+        "filename": "41536_2023_318_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41536-023-00318-y/MediaObjects/41536_2023_318_MOESM2_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "41536_2023_318_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      }
+    ],
+    "signals": [],
+    "notes": []
+  },
+  "signals": [],
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

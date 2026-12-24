@@ -208,12 +208,24 @@
 - **图片方法**：SHA-256 精确重复；可选 Pillow 时加入 64-bit dHash 与 pHash，
   只比较不同论文的整图；裁剪、旋转、子图/条带复用不在当前检测范围。
 - **补充表格**：下载并解析 `.xlsx`/`.xlsm` 的 OOXML 内容，读取公式文本而非执行宏；
-  额外记录隐藏工作表/行列、外部链接、VBA、随机数公式（`RAND`、`RANDBETWEEN` 等）。
+  额外记录隐藏工作表/行列、外部链接、VBA、随机数公式（`RAND`、`RANDBETWEEN` 等）
+  以及单引用常量算术派生公式（如 `=A1+0.3`，`supplement_formula_derived_values`，
+  low；正常归一化也可能产生）。多引用、函数、区域公式只作为普通残留（info）。
   `.xls` 只记录未解析，PDF/视频等跳过。
-- **数值结构**：对 XLSX 数值列和 CSV/TSV 做常量、等差、重复值等保守检查；这些
-  模式可能来自正常实验设计或取整，不是“随机数造假”的证明。
+- **数值结构**：对 XLSX 数值列和 CSV/TSV 做常量、等差、重复值、重复数值块等保守
+检查；重复块（`repeated_value_block`，至少 5 个连续数值、块内不同值数量满足
+`max(3, min(5, 块长//2))`、最高频值占比≤70%、整列最高频值占比<50%，且不是等差
+序列，同一列原位重复或同一表不同列之间重复）为 low（共享坐标轴/索引列很常见，
+故不进入研究者级机器名单）。
+- **数字分布**：仅对固定小数位宽、纯十进制、零占比≤10% 的原始数值文本做末位数字
+  卡方检验（`terminal_digit_bias`，≥50 行、≥7 种末位、`alpha=1e-4`），避免 R 省略
+  尾随零导致的假阳性；Benford 首位数字检验（`benford_leading_digit_bias`，≥100 个
+  正数、`max/min≥10`、≥8 种首位数字，跳过稠密整数序列）只用于首位数字。两者均只
+  输出机器线索；末位均匀性不是普适定理，Benford 要求数据跨多个数量级。
+  详见 [forensics.md](forensics.md)。
 - **输出隔离**：逐篇取证结果在 `data/forensics/<institution-id>/`，跨论文图片比较在
   `image-similarity.json`，研究者级机器线索只在 `data/lists/forensics-flags.json`；
   不会自动写入 `watchlist`，也不改变数据可得性报告的 `paper_status`。
-- **信号强度**：`supplement_formula_rng` 为 high，图片精确/近重复为 medium，
-  其他（隐藏行、外链、数值结构等）为 low/info；仅用于决定人工复核顺序。
+- **信号强度**：`supplement_formula_rng` 为 high；图片精确/近重复（含跨论文）为
+  medium；重复数值块（含跨列）、派生公式、数字分布偏差、隐藏行、外链、常量/等差/
+  重复值等为 low；仅用于决定人工复核顺序。

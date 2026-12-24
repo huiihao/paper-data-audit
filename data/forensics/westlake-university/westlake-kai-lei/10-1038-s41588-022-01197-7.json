@@ -1,0 +1,1465 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-kai-lei::https://openalex.org/W4305014070",
+  "researcher_id": "westlake-kai-lei",
+  "researcher_name_en": "Kai Lei",
+  "researcher_name_zh": "雷凯",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41588-022-01197-7",
+  "openalex_work_id": "https://openalex.org/W4305014070",
+  "title": "Deep learning of cross-species single-cell landscapes identifies conserved regulatory programs underlying cell types",
+  "journal": "Nature Genetics",
+  "year": 2022,
+  "article_url": "https://www.nature.com/articles/s41588-022-01197-7",
+  "checked_at": "2026-12-24T03:51:41Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 15,
+    "figures_fetched": 15,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41588-022-01197-7/MediaObjects/41588_2022_1197_Fig1_HTML.png",
+        "filename": "41588_2022_1197_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "3f3e2414c6bd4ec2b419d6fbc3b7bd8c51fd11a98ce02901152130aae82bb020",
+        "bytes": 77004,
+        "width": 230,
+        "height": 312,
+        "dhash": "4acccc8ecce4d4da",
+        "phash": "f1bab29ac6aaac02",
+        "detail_stddev": 44.063,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41588-022-01197-7/MediaObjects/41588_2022_1197_Fig2_HTML.png",
+        "filename": "41588_2022_1197_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "00c9590474a1325c5c2a90c3eb1c72a8ec4502b1cc0cbf913a17a34fbe26b5a9",
+        "bytes": 32167,
+        "width": 312,
+        "height": 157,
+        "dhash": "4b31312131993823",
+        "phash": "af2bc53a3c9229c1",
+        "detail_stddev": 30.813,
+        "error": null
+      },
+      {
+        "label": "Fig. 3",
+        "kind": "main",
+        "url": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41588-022-01197-7/MediaObjects/41588_2022_1197_Fig3_HTML.png",
+        "filename": "41588_2022_1197_Fig3_HTML.png",
+        "status": "hashed",
+        "sha256": "b4e9577e1953b078f96f48f1740a9c7f14b48b9f34a9da056a956223b1bd2fab",
+        "bytes": 93251,
+        "width": 280,
+        "height": 312,
+        "dhash": "4a4a2a4a2a6ad8e2",
+        "phash": "871e2636a5378927",
+        "detail_stddev": 36.691,
+        "error": null
+      },
+      {
+        "label": "Fig. 4",
+        "kind": "main",
+        "url": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41588-022-01197-7/MediaObjects/41588_2022_1197_Fig4_HTML.png",
+        "filename": "41588_2022_1197_Fig4_HTML.png",
+        "status": "hashed",
+        "sha256": "6ee9fa2d0959f9b2a4985518924b9951861eb13983ada41d6cc400098d9684dd",
+        "bytes": 65712,
+        "width": 237,
+        "height": 312,
+        "dhash": "3c3456199c1a9a99",
+        "phash": "8e996a44999dd169",
+        "detail_stddev": 37.402,
+        "error": null
+      },
+      {
+        "label": "Fig. 5",
+        "kind": "main",
+        "url": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41588-022-01197-7/MediaObjects/41588_2022_1197_Fig5_HTML.png",
+        "filename": "41588_2022_1197_Fig5_HTML.png",
+        "status": "hashed",
+        "sha256": "378948f86e6823faf967d9efb930f2e37f1422f029ee2775ae8ad9ae48409325",
+        "bytes": 61908,
+        "width": 252,
+        "height": 312,
+        "dhash": "939caaca2aaaaac2",
+        "phash": "fa5a22a5a0f4f4a1",
+        "detail_stddev": 38.856,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 1",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41588-022-01197-7/MediaObjects/41588_2022_1197_Fig6_ESM.jpg",
+        "filename": "41588_2022_1197_Fig6_ESM.jpg",
+        "status": "hashed",
+        "sha256": "81326e99d3bf0168cad82254062ff6f9906cde8fb689e2601943362c039f7f87",
+        "bytes": 412064,
+        "width": 1200,
+        "height": 1532,
+        "dhash": "8c8c2125272c8083",
+        "phash": "a2723205b4a5b5ed",
+        "detail_stddev": 43.487,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 2",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41588-022-01197-7/MediaObjects/41588_2022_1197_Fig7_ESM.jpg",
+        "filename": "41588_2022_1197_Fig7_ESM.jpg",
+        "status": "hashed",
+        "sha256": "5bb042c7c84b0cbb9249d56af3df0df2e815e3e3c145b6bd4d66a0245228e7da",
+        "bytes": 407225,
+        "width": 1200,
+        "height": 1499,
+        "dhash": "8c9c2329252aacaf",
+        "phash": "d2343003f0fcb1bd",
+        "detail_stddev": 44.529,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 3",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41588-022-01197-7/MediaObjects/41588_2022_1197_Fig8_ESM.jpg",
+        "filename": "41588_2022_1197_Fig8_ESM.jpg",
+        "status": "hashed",
+        "sha256": "0c412139f56d594fa659c9f02a3fbc65fb2312a57bcb429adbcbbbb235c89085",
+        "bytes": 440249,
+        "width": 1200,
+        "height": 1504,
+        "dhash": "b286262636368ea9",
+        "phash": "e7356764d025d08d",
+        "detail_stddev": 49.856,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 4",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41588-022-01197-7/MediaObjects/41588_2022_1197_Fig9_ESM.jpg",
+        "filename": "41588_2022_1197_Fig9_ESM.jpg",
+        "status": "hashed",
+        "sha256": "a5004973885d8af1c36d75a974a507a95f025691275ec8bbf7fbd6e850e42461",
+        "bytes": 304664,
+        "width": 1200,
+        "height": 1474,
+        "dhash": "aaaaaaa6b68884ab",
+        "phash": "a60a62e1d1b699d9",
+        "detail_stddev": 50.598,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 5",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41588-022-01197-7/MediaObjects/41588_2022_1197_Fig10_ESM.jpg",
+        "filename": "41588_2022_1197_Fig10_ESM.jpg",
+        "status": "hashed",
+        "sha256": "5b3db47908bd9cc4c408075a8cb192ce0776766f43bd15b40ae43c80f1c5319d",
+        "bytes": 200726,
+        "width": 1200,
+        "height": 803,
+        "dhash": "b6b6b2b69650242a",
+        "phash": "b25a66cf5852c8a5",
+        "detail_stddev": 60.16,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 6",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41588-022-01197-7/MediaObjects/41588_2022_1197_Fig11_ESM.jpg",
+        "filename": "41588_2022_1197_Fig11_ESM.jpg",
+        "status": "hashed",
+        "sha256": "7a2ba1f3309fbfe257683938ffd90da8dbac768f0f25974035ba888192087c58",
+        "bytes": 295248,
+        "width": 1200,
+        "height": 1443,
+        "dhash": "ce8a2db4b4a4d1cc",
+        "phash": "879f9930fc24d883",
+        "detail_stddev": 54.894,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 7",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41588-022-01197-7/MediaObjects/41588_2022_1197_Fig12_ESM.jpg",
+        "filename": "41588_2022_1197_Fig12_ESM.jpg",
+        "status": "hashed",
+        "sha256": "9ca73a8874461e28098c7745a4f1470bd67465afc530a7abd32bb626cfadfb19",
+        "bytes": 193517,
+        "width": 1200,
+        "height": 1462,
+        "dhash": "1c292a2919490020",
+        "phash": "a9522b243adb2dac",
+        "detail_stddev": 40.547,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 8",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41588-022-01197-7/MediaObjects/41588_2022_1197_Fig13_ESM.jpg",
+        "filename": "41588_2022_1197_Fig13_ESM.jpg",
+        "status": "hashed",
+        "sha256": "30020aadcaff9c63912e42cb8cad39db7289f88af635d8d0c76e63df62faac16",
+        "bytes": 341051,
+        "width": 1200,
+        "height": 1365,
+        "dhash": "58e7a3c42a2a2a2a",
+        "phash": "c949ae49aa4db24d",
+        "detail_stddev": 82.139,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 9",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41588-022-01197-7/MediaObjects/41588_2022_1197_Fig14_ESM.jpg",
+        "filename": "41588_2022_1197_Fig14_ESM.jpg",
+        "status": "hashed",
+        "sha256": "14f15e03172982942dc01e73ad78dde643ba7d45ccd0b6a70f0799fff25bf15f",
+        "bytes": 315313,
+        "width": 1200,
+        "height": 1250,
+        "dhash": "208c8cb56763515e",
+        "phash": "fc1c5c81c3c7c7c0",
+        "detail_stddev": 47.998,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 10",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41588-022-01197-7/MediaObjects/41588_2022_1197_Fig15_ESM.jpg",
+        "filename": "41588_2022_1197_Fig15_ESM.jpg",
+        "status": "hashed",
+        "sha256": "72503b27e2cca172e8155101b8bcaf2805a0e35423c5eede3becd3fa86f3d63d",
+        "bytes": 215842,
+        "width": 1200,
+        "height": 1004,
+        "dhash": "4a6a18a28ccc8c8c",
+        "phash": "dd54b35cb2a24c0e",
+        "detail_stddev": 46.41,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "checked",
+    "files_found": 3,
+    "files_inspected": 1,
+    "files_skipped": 2,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41588-022-01197-7/MediaObjects/41588_2022_1197_MOESM1_ESM.pdf",
+        "label": "Supplementary Information (download PDF )",
+        "filename": "41588_2022_1197_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41588-022-01197-7/MediaObjects/41588_2022_1197_MOESM2_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "41588_2022_1197_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41588-022-01197-7/MediaObjects/41588_2022_1197_MOESM3_ESM.xlsx",
+        "label": "Supplementary Tables 1–36. (download XLSX )",
+        "filename": "41588_2022_1197_MOESM3_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "940c0c914d43917c6dd95b7c462487aab0773a10dedb6502c4ecb9602eb0390d",
+        "bytes": 13117970,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Contents",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST1_Beads synthesis",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST2_Library construction",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST3_Sequencing information",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 2,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST4_Zebrafish markers",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 315,
+              "numeric_findings": 40,
+              "protected": false
+            },
+            {
+              "name": "ST5_Annotation for 105groups",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 2,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST6_Drosophila markers",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 261,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST7_Annotation for 87groups",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 2,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST8_Earthworm markers",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 186,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST9_Annotation for 62groups",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 1,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST10_Zebrafish C1_subcluster",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST11_Drosophila C1_subcluster",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 61,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST12_Earthworm_C24_marker",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST13_MT_subcluster",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S14_Zebrafish_HIGH_marker",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S15_Drosophila_HIGH_marker",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S16_Earthworm_HIGH_marker",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S17_Mouse_HIGH_marker",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 7,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S18_Human_HIGH_marker",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S19_480Celltype",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S20_Homologous gene",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 3,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S21_Homologous cell types",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 2,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST22_Cell lineage-specific TFs",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 1,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST23_Vertebrate neuron TFs",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 2,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST24_Vertebrate immune TFs",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 2,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST25_Drosophila immune TFs",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 1,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST26_Human_explain_filter",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 8,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST27_Mouse_explain_filter",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 8,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST28_Zebrafish_explain_filter",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 8,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST29_Ciona_explain_filter",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 8,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST30_Dmel_explain_filter",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 8,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST31_EarthWorm_explain_filter",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 8,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST32_C.elegans_explain_filter",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 8,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST33_Planarian_explain_filter",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 8,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST34_influe_cluster",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 1,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST35_combination_influe_cluster",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 1,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "ST36_homologous filters",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 1,
+              "numeric_findings": 0,
+              "protected": false
+            }
+          ],
+          "sheet_count": 37,
+          "formula_cells": 0,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 2,
+          "protected_sheets": [],
+          "numeric_columns_checked": 957,
+          "numeric_findings": [
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "AB",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "AF",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "AJ",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "AN",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "AR",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "AV",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "AZ",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "BD",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "BH",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "BL",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "BP",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "BT",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "BX",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "CB",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "CF",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "CJ",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "CN",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "CR",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "CV",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "CZ",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "D",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "DD",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "DH",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "DL",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "DP",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "DT",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "DX",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "EB",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "EF",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "EJ",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "EN",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "ER",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "EV",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "EZ",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "FD",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "FH",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "FL",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "FP",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "FT",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "ST4_Zebrafish markers",
+              "column": "FX",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "signals": [
+            "supplement_numeric_anomalies"
+          ],
+          "notes": []
+        }
+      }
+    ],
+    "signals": [
+      "supplement_numeric_anomalies"
+    ],
+    "notes": [
+      "PDFs, movies and other non-tabular supplements are not inspected."
+    ]
+  },
+  "signals": [
+    "supplement_numeric_anomalies"
+  ],
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

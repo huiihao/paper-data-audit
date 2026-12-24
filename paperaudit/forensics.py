@@ -35,6 +35,11 @@ LIMITATIONS = [
     "rotation, contrast changes and sub-panel or band reuse may not be detected.",
     "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; "
     "PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof "
+    "of fabrication; rounding, fixed precision, units and multiple testing can "
+    "produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; "
+    "simple derived formulas may also be legitimate calculation templates.",
     "Machine signals are triage hints for human review and are not evidence "
     "of research misconduct or a finding by any institution.",
 ]
@@ -75,6 +80,7 @@ def _priority(signals: Iterable[str]) -> str:
         return "high"
     if {
         "image_exact_duplicate_within_paper",
+        "image_near_duplicate_within_paper",
         "image_exact_duplicate_cross_paper",
         "image_near_duplicate_cross_paper",
     } & values:
@@ -381,11 +387,27 @@ def compare_images(
     limits = {**DEFAULT_THRESHOLDS, **(thresholds or {})}
     documents = _load_forensics_documents(root)
     figures: list[dict[str, Any]] = []
+    researchers_by_doi: dict[str, set[str]] = defaultdict(set)
+    fids_by_doi: dict[str, list[str]] = defaultdict(list)
     for _, doc in documents:
+        doi = str(doc.get("doi") or "")
+        if doc.get("researcher_id"):
+            researchers_by_doi[doi].add(str(doc["researcher_id"]))
+        if doc.get("forensics_id"):
+            fids_by_doi[doi].append(str(doc["forensics_id"]))
         section = doc.get("image_reuse") or {}
         for figure in section.get("figures", []):
             if figure.get("status") in ("hashed", "exact_only") and figure.get("sha256"):
                 figures.append(_figure_item(doc, figure))
+
+    # One paper can be assigned to several faculty members in the same
+    # institution. Those are duplicate *assignments* of the same figure, not
+    # cross-paper image reuse, so compare each (DOI, URL) pair once.
+    unique_figures: dict[tuple[str, str], dict[str, Any]] = {}
+    for item in figures:
+        key = (str(item.get("doi") or ""), str(item.get("url") or ""))
+        unique_figures.setdefault(key, item)
+    figures = list(unique_figures.values())
 
     by_sha: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for item in figures:
@@ -394,8 +416,10 @@ def compare_images(
     for sha, items in sorted(by_sha.items()):
         if len(items) < 2:
             continue
-        papers = {item["forensics_id"] for item in items}
-        researchers = sorted({str(item["researcher_id"]) for item in items})
+        papers = {str(item["doi"]) for item in items}
+        researchers = sorted(
+            {name for doi in papers for name in researchers_by_doi.get(doi, set())}
+        )
         exact_groups.append(
             {
                 "sha256": sha,
@@ -416,7 +440,7 @@ def compare_images(
     ]
     near_pairs: list[dict[str, Any]] = []
     for a, b in combinations(candidates, 2):
-        if a["forensics_id"] == b["forensics_id"]:
+        if a["forensics_id"] == b["forensics_id"] or a["doi"] == b["doi"]:
             continue
         match = compare_features(a, b, limits)
         if match:
@@ -454,16 +478,17 @@ def compare_images(
     for group in exact_groups:
         if not group["cross_paper"]:
             continue
-        for item in group["items"]:
-            entry = signals_by_paper.get(str(item["forensics_id"]))
-            if entry is not None and "image_exact_duplicate_cross_paper" not in entry["cross_paper_signals"]:
-                entry["cross_paper_signals"].append("image_exact_duplicate_cross_paper")
+        for doi in {str(item["doi"]) for item in group["items"]}:
+            for fid in fids_by_doi.get(doi, []):
+                entry = signals_by_paper.get(fid)
+                if entry is not None and "image_exact_duplicate_cross_paper" not in entry["cross_paper_signals"]:
+                    entry["cross_paper_signals"].append("image_exact_duplicate_cross_paper")
     for pair in near_pairs:
         for side in ("a", "b"):
-            fid = str(pair[side]["forensics_id"])
-            entry = signals_by_paper.get(fid)
-            if entry is not None and "image_near_duplicate_cross_paper" not in entry["cross_paper_signals"]:
-                entry["cross_paper_signals"].append("image_near_duplicate_cross_paper")
+            for fid in fids_by_doi.get(str(pair[side]["doi"]), []):
+                entry = signals_by_paper.get(fid)
+                if entry is not None and "image_near_duplicate_cross_paper" not in entry["cross_paper_signals"]:
+                    entry["cross_paper_signals"].append("image_near_duplicate_cross_paper")
     for entry in signals_by_paper.values():
         merged = sorted(set(entry["signals"]) | set(entry["cross_paper_signals"]))
         entry["signals"] = merged
@@ -603,12 +628,16 @@ def build_forensics_flags(
             entry["researcher_id"],
         )
     )
-    scope = 0
+    scope_dois: set[str] = set()
     for report_path in iter_report_files(root):
         report = read_json(report_path)
-        if not report.get("is_review_article"):
-            scope += 1
-    scanned = len(documents)
+        if not report.get("is_review_article") and report.get("doi"):
+            scope_dois.add(str(report["doi"]))
+    scope = len(scope_dois)
+    scanned = len(
+        {str(doc.get("doi")) for _, doc in documents if doc.get("doi")}
+    )
+    assignments = len(documents)
     scanned_by_researcher = Counter(
         str(doc.get("researcher_id")) for _, doc in documents
     )
@@ -625,7 +654,8 @@ def build_forensics_flags(
         },
         "status_note": (
             f"Machine triage signals only; not a finding of misconduct. "
-            f"Based on {scanned} of {scope} non-review target papers scanned; "
+            f"Based on {scanned} of {scope} unique non-review target papers scanned "
+            f"({assignments} researcher-paper assignments); "
             "incomplete coverage is not evidence of clean or problematic data. "
             "Human review with an evidence bundle is required before any "
             "public watchlist entry."

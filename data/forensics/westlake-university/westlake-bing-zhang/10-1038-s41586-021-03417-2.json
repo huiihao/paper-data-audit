@@ -11,7 +11,7 @@
   "journal": "Nature",
   "year": 2021,
   "article_url": "https://www.nature.com/articles/s41586-021-03417-2",
-  "checked_at": "2026-12-23T10:40:15Z",
+  "checked_at": "2026-12-24T02:59:18Z",
   "generator": "paper-data-audit forensics",
   "image_reuse": {
     "status": "checked",
@@ -280,6 +280,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 20,
@@ -291,6 +292,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 16,
@@ -302,10 +304,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 38,
-              "numeric_findings": 10,
+              "numeric_findings": 11,
               "protected": false
             },
             {
@@ -313,6 +316,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 15,
@@ -324,20 +328,23 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 23,
-              "numeric_findings": 4,
+              "numeric_findings": 8,
               "protected": false
             }
           ],
           "sheet_count": 5,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -600,6 +607,51 @@
               ]
             },
             {
+              "sheet": "1c",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "B"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 5,
+              "rows": 5,
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "detail": "block of 5 consecutive values appears in columns A (rows 1-5) and B (rows 1-5)"
+            },
+            {
+              "sheet": "1e",
+              "column": "P",
+              "kind": "repeated_value_block",
+              "rows": 30,
+              "detail": "block of 15 consecutive values repeats at positions 1-15 and 16-30 (numeric series order)",
+              "sample": [
+                60,
+                98,
+                134,
+                164,
+                202,
+                229,
+                268,
+                296
+              ],
+              "block_length": 15,
+              "positions": [
+                1,
+                16
+              ]
+            },
+            {
               "sheet": "1e",
               "column": "T",
               "kind": "constant",
@@ -664,10 +716,89 @@
                 165,
                 165
               ]
+            },
+            {
+              "sheet": "1e",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "L",
+                "M"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 15,
+              "rows": 15,
+              "sample": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                5,
+                6
+              ],
+              "detail": "block of 15 consecutive values appears in columns L (rows 1-15) and M (rows 1-15)"
+            },
+            {
+              "sheet": "1e",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "P"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 15,
+              "rows": 15,
+              "sample": [
+                60,
+                98,
+                134,
+                164,
+                202,
+                229,
+                268,
+                296
+              ],
+              "detail": "block of 15 consecutive values appears in columns A (rows 1-15) and P (rows 1-15)"
+            },
+            {
+              "sheet": "1e",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "Q",
+                "S"
+              ],
+              "positions": [
+                14,
+                6
+              ],
+              "block_length": 15,
+              "rows": 20,
+              "sample": [
+                0,
+                -1,
+                -2,
+                -2,
+                -2.833333333,
+                -3.833333333,
+                -3.428571429,
+                -3.833333333
+              ],
+              "detail": "block of 15 consecutive values appears in columns Q (rows 14-28) and S (rows 6-20)"
             }
           ],
           "signals": [
-            "supplement_numeric_anomalies"
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
           ],
           "notes": []
         }
@@ -688,6 +819,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 12,
@@ -699,10 +831,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 25,
-              "numeric_findings": 3,
+              "numeric_findings": 4,
               "protected": false
             },
             {
@@ -710,10 +843,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 20,
-              "numeric_findings": 3,
+              "numeric_findings": 6,
               "protected": false
             },
             {
@@ -721,20 +855,23 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 30,
-              "numeric_findings": 3,
+              "numeric_findings": 6,
               "protected": false
             }
           ],
           "sheet_count": 4,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -796,6 +933,54 @@
               ]
             },
             {
+              "sheet": "2b",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "S",
+                "U"
+              ],
+              "positions": [
+                14,
+                6
+              ],
+              "block_length": 9,
+              "rows": 14,
+              "sample": [
+                -2.8927384,
+                -1.7845602,
+                1.1081782,
+                -56.2878848,
+                -2.5125694,
+                53.7753154,
+                -93.9908834,
+                -2.3110982
+              ],
+              "detail": "block of 9 consecutive values appears in columns S (rows 14-22) and U (rows 6-14)"
+            },
+            {
+              "sheet": "2c",
+              "column": "M",
+              "kind": "repeated_value_block",
+              "rows": 16,
+              "detail": "block of 8 consecutive values repeats at positions 1-8 and 9-16 (numeric series order)",
+              "sample": [
+                83,
+                94,
+                97,
+                100,
+                104,
+                107,
+                111,
+                118
+              ],
+              "block_length": 8,
+              "positions": [
+                1,
+                9
+              ]
+            },
+            {
               "sheet": "2c",
               "column": "Q",
               "kind": "constant",
@@ -847,6 +1032,58 @@
               ]
             },
             {
+              "sheet": "2c",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "M"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 8,
+              "rows": 8,
+              "sample": [
+                83,
+                94,
+                97,
+                100,
+                104,
+                107,
+                111,
+                118
+              ],
+              "detail": "block of 8 consecutive values appears in columns A (rows 1-8) and M (rows 1-8)"
+            },
+            {
+              "sheet": "2c",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "N",
+                "P"
+              ],
+              "positions": [
+                14,
+                6
+              ],
+              "block_length": 8,
+              "rows": 13,
+              "sample": [
+                0,
+                26.84482,
+                41.841228,
+                50.588226,
+                59.489568,
+                65.435072,
+                76.878748,
+                89.539754
+              ],
+              "detail": "block of 8 consecutive values appears in columns N (rows 14-21) and P (rows 6-13)"
+            },
+            {
               "sheet": "2d",
               "column": "AA",
               "kind": "constant",
@@ -896,10 +1133,85 @@
                 144,
                 144
               ]
+            },
+            {
+              "sheet": "2d",
+              "column": "W",
+              "kind": "repeated_value_block",
+              "rows": 16,
+              "detail": "block of 8 consecutive values repeats at positions 1-8 and 9-16 (numeric series order)",
+              "sample": [
+                76,
+                94,
+                97,
+                100,
+                104,
+                107,
+                111,
+                118
+              ],
+              "block_length": 8,
+              "positions": [
+                1,
+                9
+              ]
+            },
+            {
+              "sheet": "2d",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "W"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 8,
+              "rows": 8,
+              "sample": [
+                76,
+                94,
+                97,
+                100,
+                104,
+                107,
+                111,
+                118
+              ],
+              "detail": "block of 8 consecutive values appears in columns A (rows 1-8) and W (rows 1-8)"
+            },
+            {
+              "sheet": "2d",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "X",
+                "Z"
+              ],
+              "positions": [
+                14,
+                6
+              ],
+              "block_length": 8,
+              "rows": 13,
+              "sample": [
+                0,
+                22.71424143,
+                28.72258551,
+                35.2352284,
+                44.45969036,
+                54.04087204,
+                55.43694659,
+                57.50578617
+              ],
+              "detail": "block of 8 consecutive values appears in columns X (rows 14-21) and Z (rows 6-13)"
             }
           ],
           "signals": [
-            "supplement_numeric_anomalies"
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
           ],
           "notes": []
         }
@@ -920,6 +1232,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 7,
@@ -931,6 +1244,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 22,
@@ -942,6 +1256,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 3,
@@ -952,10 +1267,12 @@
           "sheet_count": 3,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -985,6 +1302,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 11,
@@ -996,6 +1314,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 5,
@@ -1006,10 +1325,12 @@
           "sheet_count": 2,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -1059,10 +1380,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 20,
-              "numeric_findings": 0,
+              "numeric_findings": 3,
               "protected": false
             },
             {
@@ -1070,6 +1392,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 6,
@@ -1081,10 +1404,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 12,
-              "numeric_findings": 2,
+              "numeric_findings": 3,
               "protected": false
             },
             {
@@ -1092,10 +1416,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 16,
-              "numeric_findings": 7,
+              "numeric_findings": 9,
               "protected": false
             },
             {
@@ -1103,10 +1428,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 12,
-              "numeric_findings": 2,
+              "numeric_findings": 4,
               "protected": false
             },
             {
@@ -1114,6 +1440,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 12,
@@ -1125,6 +1452,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 13,
@@ -1135,10 +1463,12 @@
           "sheet_count": 7,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -1148,6 +1478,71 @@
           "protected_sheets": [],
           "numeric_columns_checked": 91,
           "numeric_findings": [
+            {
+              "sheet": "1b",
+              "column": "M",
+              "kind": "repeated_value_block",
+              "rows": 10,
+              "detail": "block of 5 consecutive values repeats at positions 1-5 and 6-10 (numeric series order)",
+              "sample": [
+                46,
+                49,
+                55,
+                62,
+                70
+              ],
+              "block_length": 5,
+              "positions": [
+                1,
+                6
+              ]
+            },
+            {
+              "sheet": "1b",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "M"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 5,
+              "rows": 5,
+              "sample": [
+                46,
+                49,
+                55,
+                62,
+                70
+              ],
+              "detail": "block of 5 consecutive values appears in columns A (rows 1-5) and M (rows 1-5)"
+            },
+            {
+              "sheet": "1b",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "N",
+                "P"
+              ],
+              "positions": [
+                14,
+                6
+              ],
+              "block_length": 5,
+              "rows": 10,
+              "sample": [
+                0,
+                -5.239812,
+                -51.4233564,
+                -88.1886576,
+                -81.5134632
+              ],
+              "detail": "block of 5 consecutive values appears in columns N (rows 14-18) and P (rows 6-10)"
+            },
             {
               "sheet": "1d",
               "column": "C",
@@ -1198,6 +1593,32 @@
                 7,
                 8
               ]
+            },
+            {
+              "sheet": "1e",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "B",
+                "G"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 20,
+              "rows": 20,
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "detail": "block of 20 consecutive values appears in columns B (rows 1-20) and G (rows 1-20)"
             },
             {
               "sheet": "1h",
@@ -1311,6 +1732,52 @@
               ]
             },
             {
+              "sheet": "1h",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "B"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 5,
+              "rows": 5,
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "detail": "block of 5 consecutive values appears in columns A (rows 1-5) and B (rows 1-5)"
+            },
+            {
+              "sheet": "1h",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "G",
+                "H"
+              ],
+              "positions": [
+                22,
+                24
+              ],
+              "block_length": 5,
+              "rows": 30,
+              "sample": [
+                0,
+                2,
+                2,
+                0,
+                1
+              ],
+              "detail": "block of 5 consecutive values appears in columns G (rows 22-26) and H (rows 24-28)"
+            },
+            {
               "sheet": "1i",
               "column": "B",
               "kind": "arithmetic_sequence",
@@ -1343,6 +1810,55 @@
                 7,
                 8
               ]
+            },
+            {
+              "sheet": "1i",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "B",
+                "G"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 30,
+              "rows": 30,
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "detail": "block of 30 consecutive values appears in columns B (rows 1-30) and G (rows 1-30)"
+            },
+            {
+              "sheet": "1i",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "F"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 5,
+              "rows": 5,
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "detail": "block of 5 consecutive values appears in columns A (rows 1-5) and F (rows 1-5)"
             },
             {
               "sheet": "1l",
@@ -1393,7 +1909,8 @@
             }
           ],
           "signals": [
-            "supplement_numeric_anomalies"
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
           ],
           "notes": []
         }
@@ -1414,6 +1931,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 7,
@@ -1425,10 +1943,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 9,
-              "numeric_findings": 1,
+              "numeric_findings": 2,
               "protected": false
             },
             {
@@ -1436,6 +1955,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 5,
@@ -1447,6 +1967,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 7,
@@ -1458,10 +1979,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 20,
-              "numeric_findings": 0,
+              "numeric_findings": 3,
               "protected": false
             },
             {
@@ -1469,6 +1991,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 5,
@@ -1480,6 +2003,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 5,
@@ -1491,10 +2015,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 19,
-              "numeric_findings": 0,
+              "numeric_findings": 2,
               "protected": false
             },
             {
@@ -1502,10 +2027,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 20,
-              "numeric_findings": 4,
+              "numeric_findings": 7,
               "protected": false
             },
             {
@@ -1513,6 +2039,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 8,
@@ -1524,6 +2051,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 19,
@@ -1534,10 +2062,12 @@
           "sheet_count": 11,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -1562,6 +2092,160 @@
                 6,
                 7,
                 8
+              ]
+            },
+            {
+              "sheet": "2c",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "D",
+                "E"
+              ],
+              "positions": [
+                13,
+                3
+              ],
+              "block_length": 5,
+              "rows": 20,
+              "sample": [
+                22,
+                18,
+                17,
+                16,
+                19
+              ],
+              "detail": "block of 5 consecutive values appears in columns D (rows 13-17) and E (rows 3-7)"
+            },
+            {
+              "sheet": "2f",
+              "column": "M",
+              "kind": "repeated_value_block",
+              "rows": 10,
+              "detail": "block of 5 consecutive values repeats at positions 1-5 and 6-10 (numeric series order)",
+              "sample": [
+                98,
+                107,
+                120,
+                134,
+                148
+              ],
+              "block_length": 5,
+              "positions": [
+                1,
+                6
+              ]
+            },
+            {
+              "sheet": "2f",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "M"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 5,
+              "rows": 5,
+              "sample": [
+                98,
+                107,
+                120,
+                134,
+                148
+              ],
+              "detail": "block of 5 consecutive values appears in columns A (rows 1-5) and M (rows 1-5)"
+            },
+            {
+              "sheet": "2f",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "N",
+                "P"
+              ],
+              "positions": [
+                14,
+                6
+              ],
+              "block_length": 5,
+              "rows": 10,
+              "sample": [
+                0.9624,
+                1.777,
+                2.273,
+                3.012,
+                -1.45
+              ],
+              "detail": "block of 5 consecutive values appears in columns N (rows 14-18) and P (rows 6-10)"
+            },
+            {
+              "sheet": "2i",
+              "column": "M",
+              "kind": "repeated_value_block",
+              "rows": 12,
+              "detail": "block of 6 consecutive values repeats at positions 1-6 and 7-12 (numeric series order)",
+              "sample": [
+                83,
+                94,
+                104,
+                111,
+                118,
+                124
+              ],
+              "block_length": 6,
+              "positions": [
+                1,
+                7
+              ]
+            },
+            {
+              "sheet": "2i",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "N",
+                "P"
+              ],
+              "positions": [
+                14,
+                6
+              ],
+              "block_length": 6,
+              "rows": 11,
+              "sample": [
+                0,
+                10.813454,
+                33.95916,
+                53.6057,
+                61.15394,
+                73.64416
+              ],
+              "detail": "block of 6 consecutive values appears in columns N (rows 14-19) and P (rows 6-11)"
+            },
+            {
+              "sheet": "2j",
+              "column": "M",
+              "kind": "repeated_value_block",
+              "rows": 20,
+              "detail": "block of 10 consecutive values repeats at positions 1-10 and 11-20 (numeric series order)",
+              "sample": [
+                83,
+                87,
+                90,
+                94,
+                97,
+                100,
+                104,
+                111
+              ],
+              "block_length": 10,
+              "positions": [
+                1,
+                11
               ]
             },
             {
@@ -1633,6 +2317,58 @@
               ]
             },
             {
+              "sheet": "2j",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "M"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 10,
+              "rows": 10,
+              "sample": [
+                83,
+                87,
+                90,
+                94,
+                97,
+                100,
+                104,
+                111
+              ],
+              "detail": "block of 10 consecutive values appears in columns A (rows 1-10) and M (rows 1-10)"
+            },
+            {
+              "sheet": "2j",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "N",
+                "P"
+              ],
+              "positions": [
+                14,
+                6
+              ],
+              "block_length": 10,
+              "rows": 15,
+              "sample": [
+                1.42,
+                1.36,
+                1.32,
+                1.24,
+                0.88,
+                0.44,
+                -0.98,
+                -2.04
+              ],
+              "detail": "block of 10 consecutive values appears in columns N (rows 14-23) and P (rows 6-15)"
+            },
+            {
               "sheet": "2k",
               "column": "B",
               "kind": "arithmetic_sequence",
@@ -1651,7 +2387,8 @@
             }
           ],
           "signals": [
-            "supplement_numeric_anomalies"
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
           ],
           "notes": []
         }
@@ -1672,6 +2409,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 5,
@@ -1683,10 +2421,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 20,
-              "numeric_findings": 0,
+              "numeric_findings": 3,
               "protected": false
             },
             {
@@ -1694,10 +2433,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 13,
-              "numeric_findings": 3,
+              "numeric_findings": 4,
               "protected": false
             },
             {
@@ -1705,6 +2445,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 21,
@@ -1715,10 +2456,12 @@
           "sheet_count": 4,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -1728,6 +2471,71 @@
           "protected_sheets": [],
           "numeric_columns_checked": 59,
           "numeric_findings": [
+            {
+              "sheet": "3d",
+              "column": "M",
+              "kind": "repeated_value_block",
+              "rows": 10,
+              "detail": "block of 5 consecutive values repeats at positions 1-5 and 6-10 (numeric series order)",
+              "sample": [
+                55,
+                60,
+                66,
+                74,
+                81
+              ],
+              "block_length": 5,
+              "positions": [
+                1,
+                6
+              ]
+            },
+            {
+              "sheet": "3d",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "M"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 5,
+              "rows": 5,
+              "sample": [
+                55,
+                60,
+                66,
+                74,
+                81
+              ],
+              "detail": "block of 5 consecutive values appears in columns A (rows 1-5) and M (rows 1-5)"
+            },
+            {
+              "sheet": "3d",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "N",
+                "P"
+              ],
+              "positions": [
+                14,
+                6
+              ],
+              "block_length": 5,
+              "rows": 10,
+              "sample": [
+                0,
+                0.309167,
+                -47.8058448,
+                -88.6760922,
+                -94.3079786
+              ],
+              "detail": "block of 5 consecutive values appears in columns N (rows 14-18) and P (rows 6-10)"
+            },
             {
               "sheet": "3e",
               "column": "L",
@@ -1778,10 +2586,37 @@
                 15,
                 15
               ]
+            },
+            {
+              "sheet": "3e",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "I",
+                "K"
+              ],
+              "positions": [
+                9,
+                3
+              ],
+              "block_length": 10,
+              "rows": 12,
+              "sample": [
+                12.22,
+                -14.21,
+                -91.93,
+                -96.21,
+                -26.43,
+                -104.1,
+                -108.4,
+                -77.72
+              ],
+              "detail": "block of 10 consecutive values appears in columns I (rows 9-18) and K (rows 3-12)"
             }
           ],
           "signals": [
-            "supplement_numeric_anomalies"
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
           ],
           "notes": []
         }
@@ -1802,6 +2637,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 5,
@@ -1813,10 +2649,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 20,
-              "numeric_findings": 0,
+              "numeric_findings": 3,
               "protected": false
             },
             {
@@ -1824,6 +2661,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 14,
@@ -1835,10 +2673,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 14,
-              "numeric_findings": 4,
+              "numeric_findings": 5,
               "protected": false
             },
             {
@@ -1846,6 +2685,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 19,
@@ -1857,10 +2697,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 16,
-              "numeric_findings": 7,
+              "numeric_findings": 13,
               "protected": false
             },
             {
@@ -1868,20 +2709,23 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 12,
-              "numeric_findings": 2,
+              "numeric_findings": 4,
               "protected": false
             }
           ],
           "sheet_count": 7,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -1891,6 +2735,77 @@
           "protected_sheets": [],
           "numeric_columns_checked": 100,
           "numeric_findings": [
+            {
+              "sheet": "4b",
+              "column": "M",
+              "kind": "repeated_value_block",
+              "rows": 14,
+              "detail": "block of 7 consecutive values repeats at positions 1-7 and 8-14 (numeric series order)",
+              "sample": [
+                55,
+                97,
+                107,
+                124,
+                130,
+                137,
+                148
+              ],
+              "block_length": 7,
+              "positions": [
+                1,
+                8
+              ]
+            },
+            {
+              "sheet": "4b",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "M"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 7,
+              "rows": 7,
+              "sample": [
+                55,
+                97,
+                107,
+                124,
+                130,
+                137,
+                148
+              ],
+              "detail": "block of 7 consecutive values appears in columns A (rows 1-7) and M (rows 1-7)"
+            },
+            {
+              "sheet": "4b",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "N",
+                "P"
+              ],
+              "positions": [
+                14,
+                6
+              ],
+              "block_length": 7,
+              "rows": 12,
+              "sample": [
+                0,
+                1.345,
+                1.13,
+                -2.883,
+                -2.877,
+                -8.806,
+                2.552
+              ],
+              "detail": "block of 7 consecutive values appears in columns N (rows 14-20) and P (rows 6-12)"
+            },
             {
               "sheet": "4d",
               "column": "B",
@@ -2026,6 +2941,29 @@
               ]
             },
             {
+              "sheet": "4e",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "B"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 5,
+              "rows": 5,
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "detail": "block of 5 consecutive values appears in columns A (rows 1-5) and B (rows 1-5)"
+            },
+            {
               "sheet": "4g",
               "column": "B",
               "kind": "arithmetic_sequence",
@@ -2075,6 +3013,25 @@
             },
             {
               "sheet": "4g",
+              "column": "D",
+              "kind": "repeated_value_block",
+              "rows": 30,
+              "detail": "block of 5 consecutive values repeats at positions 4-8 and 26-30 (numeric series order)",
+              "sample": [
+                3,
+                2,
+                3,
+                1,
+                2
+              ],
+              "block_length": 5,
+              "positions": [
+                4,
+                26
+              ]
+            },
+            {
+              "sheet": "4g",
               "column": "E",
               "kind": "repeated_values",
               "rows": 30,
@@ -2108,6 +3065,25 @@
             },
             {
               "sheet": "4g",
+              "column": "F",
+              "kind": "repeated_value_block",
+              "rows": 30,
+              "detail": "block of 5 consecutive values repeats at positions 17-21 and 24-28 (numeric series order)",
+              "sample": [
+                3,
+                2,
+                1,
+                2,
+                1
+              ],
+              "block_length": 5,
+              "positions": [
+                17,
+                24
+              ]
+            },
+            {
+              "sheet": "4g",
               "column": "G",
               "kind": "repeated_values",
               "rows": 30,
@@ -2120,6 +3096,25 @@
                 2,
                 1,
                 0
+              ]
+            },
+            {
+              "sheet": "4g",
+              "column": "G",
+              "kind": "repeated_value_block",
+              "rows": 30,
+              "detail": "block of 5 consecutive values repeats at positions 1-5 and 16-20 (numeric series order)",
+              "sample": [
+                2,
+                1,
+                0,
+                2,
+                1
+              ],
+              "block_length": 5,
+              "positions": [
+                1,
+                16
               ]
             },
             {
@@ -2137,6 +3132,77 @@
                 2,
                 0
               ]
+            },
+            {
+              "sheet": "4g",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "C",
+                "D"
+              ],
+              "positions": [
+                5,
+                5
+              ],
+              "block_length": 6,
+              "rows": 30,
+              "sample": [
+                2,
+                3,
+                1,
+                2,
+                2,
+                3
+              ],
+              "detail": "block of 6 consecutive values appears in columns C (rows 5-10) and D (rows 5-10)"
+            },
+            {
+              "sheet": "4g",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "E",
+                "F"
+              ],
+              "positions": [
+                18,
+                6
+              ],
+              "block_length": 6,
+              "rows": 30,
+              "sample": [
+                2,
+                1,
+                2,
+                2,
+                3,
+                1
+              ],
+              "detail": "block of 6 consecutive values appears in columns E (rows 18-23) and F (rows 6-11)"
+            },
+            {
+              "sheet": "4g",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "B"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 5,
+              "rows": 5,
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "detail": "block of 5 consecutive values appears in columns A (rows 1-5) and B (rows 1-5)"
             },
             {
               "sheet": "4h",
@@ -2171,10 +3237,60 @@
                 7,
                 8
               ]
+            },
+            {
+              "sheet": "4h",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "B",
+                "G"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 30,
+              "rows": 30,
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "detail": "block of 30 consecutive values appears in columns B (rows 1-30) and G (rows 1-30)"
+            },
+            {
+              "sheet": "4h",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "F"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 5,
+              "rows": 5,
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "detail": "block of 5 consecutive values appears in columns A (rows 1-5) and F (rows 1-5)"
             }
           ],
           "signals": [
-            "supplement_numeric_anomalies"
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
           ],
           "notes": []
         }
@@ -2195,6 +3311,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 3,
@@ -2206,6 +3323,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 6,
@@ -2217,10 +3335,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 18,
-              "numeric_findings": 3,
+              "numeric_findings": 4,
               "protected": false
             },
             {
@@ -2228,6 +3347,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 6,
@@ -2239,10 +3359,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 16,
-              "numeric_findings": 9,
+              "numeric_findings": 10,
               "protected": false
             },
             {
@@ -2250,6 +3371,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 6,
@@ -2260,10 +3382,12 @@
           "sheet_count": 6,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -2323,6 +3447,32 @@
                 3,
                 3
               ]
+            },
+            {
+              "sheet": "5d",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "M",
+                "O"
+              ],
+              "positions": [
+                14,
+                6
+              ],
+              "block_length": 12,
+              "rows": 17,
+              "sample": [
+                0,
+                0,
+                0,
+                -1,
+                0,
+                1,
+                -1,
+                0
+              ],
+              "detail": "block of 12 consecutive values appears in columns M (rows 14-25) and O (rows 6-17)"
             },
             {
               "sheet": "5e",
@@ -2489,6 +3639,32 @@
               ]
             },
             {
+              "sheet": "5f",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "B",
+                "I"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 20,
+              "rows": 20,
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "detail": "block of 20 consecutive values appears in columns B (rows 1-20) and I (rows 1-20)"
+            },
+            {
               "sheet": "5g",
               "column": "C",
               "kind": "arithmetic_sequence",
@@ -2507,7 +3683,8 @@
             }
           ],
           "signals": [
-            "supplement_numeric_anomalies"
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
           ],
           "notes": []
         }
@@ -2528,6 +3705,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 28,
@@ -2539,6 +3717,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 21,
@@ -2549,10 +3728,12 @@
           "sheet_count": 2,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -2582,6 +3763,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 21,
@@ -2593,6 +3775,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 21,
@@ -2604,6 +3787,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 28,
@@ -2615,6 +3799,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 28,
@@ -2626,6 +3811,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 18,
@@ -2636,10 +3822,12 @@
           "sheet_count": 5,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -2669,6 +3857,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 6,
@@ -2680,6 +3869,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 6,
@@ -2691,6 +3881,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 14,
@@ -2702,6 +3893,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 20,
@@ -2713,6 +3905,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 4,
@@ -2724,6 +3917,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 12,
@@ -2734,10 +3928,12 @@
           "sheet_count": 6,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -2787,6 +3983,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 2,
@@ -2798,6 +3995,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 14,
@@ -2809,10 +4007,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 14,
-              "numeric_findings": 4,
+              "numeric_findings": 5,
               "protected": false
             },
             {
@@ -2820,6 +4019,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 6,
@@ -2831,10 +4031,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 16,
-              "numeric_findings": 9,
+              "numeric_findings": 13,
               "protected": false
             },
             {
@@ -2842,10 +4043,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 12,
-              "numeric_findings": 2,
+              "numeric_findings": 4,
               "protected": false
             },
             {
@@ -2853,6 +4055,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 21,
@@ -2864,10 +4067,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 25,
-              "numeric_findings": 3,
+              "numeric_findings": 4,
               "protected": false
             },
             {
@@ -2875,6 +4079,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 28,
@@ -2885,10 +4090,12 @@
           "sheet_count": 9,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -3034,6 +4241,29 @@
               ]
             },
             {
+              "sheet": "9d",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "B"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 5,
+              "rows": 5,
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "detail": "block of 5 consecutive values appears in columns A (rows 1-5) and B (rows 1-5)"
+            },
+            {
               "sheet": "9e",
               "column": "D",
               "kind": "arithmetic_sequence",
@@ -3161,6 +4391,25 @@
             },
             {
               "sheet": "9f",
+              "column": "H",
+              "kind": "repeated_value_block",
+              "rows": 30,
+              "detail": "block of 5 consecutive values repeats at positions 6-10 and 24-28 (numeric series order)",
+              "sample": [
+                0,
+                0,
+                2,
+                1,
+                2
+              ],
+              "block_length": 5,
+              "positions": [
+                6,
+                24
+              ]
+            },
+            {
+              "sheet": "9f",
               "column": "K",
               "kind": "repeated_values",
               "rows": 30,
@@ -3192,6 +4441,76 @@
                 22,
                 27
               ]
+            },
+            {
+              "sheet": "9f",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "E",
+                "F"
+              ],
+              "positions": [
+                20,
+                6
+              ],
+              "block_length": 6,
+              "rows": 30,
+              "sample": [
+                3,
+                1,
+                1,
+                2,
+                3,
+                1
+              ],
+              "detail": "block of 6 consecutive values appears in columns E (rows 20-25) and F (rows 6-11)"
+            },
+            {
+              "sheet": "9f",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "B"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 5,
+              "rows": 5,
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "detail": "block of 5 consecutive values appears in columns A (rows 1-5) and B (rows 1-5)"
+            },
+            {
+              "sheet": "9f",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "E",
+                "H"
+              ],
+              "positions": [
+                4,
+                15
+              ],
+              "block_length": 5,
+              "rows": 30,
+              "sample": [
+                1,
+                2,
+                2,
+                3,
+                1
+              ],
+              "detail": "block of 5 consecutive values appears in columns E (rows 4-8) and H (rows 15-19)"
             },
             {
               "sheet": "9g",
@@ -3226,6 +4545,55 @@
                 7,
                 8
               ]
+            },
+            {
+              "sheet": "9g",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "C",
+                "H"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 30,
+              "rows": 30,
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "detail": "block of 30 consecutive values appears in columns C (rows 1-30) and H (rows 1-30)"
+            },
+            {
+              "sheet": "9g",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "B",
+                "G"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 5,
+              "rows": 5,
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "detail": "block of 5 consecutive values appears in columns B (rows 1-5) and G (rows 1-5)"
             },
             {
               "sheet": "9i",
@@ -3277,10 +4645,37 @@
                 36,
                 36
               ]
+            },
+            {
+              "sheet": "9i",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "S",
+                "U"
+              ],
+              "positions": [
+                14,
+                6
+              ],
+              "block_length": 9,
+              "rows": 14,
+              "sample": [
+                -38.55162408,
+                -5.54299497,
+                33.00862911,
+                -67.91519364,
+                -5.8170505,
+                62.09814314,
+                -92.642576746,
+                -25.826217532
+              ],
+              "detail": "block of 9 consecutive values appears in columns S (rows 14-22) and U (rows 6-14)"
             }
           ],
           "signals": [
-            "supplement_numeric_anomalies"
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
           ],
           "notes": []
         }
@@ -3301,10 +4696,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 15,
-              "numeric_findings": 5,
+              "numeric_findings": 6,
               "protected": false
             },
             {
@@ -3312,6 +4708,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 7,
@@ -3323,10 +4720,11 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 30,
-              "numeric_findings": 3,
+              "numeric_findings": 4,
               "protected": false
             },
             {
@@ -3334,6 +4732,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 5,
@@ -3345,6 +4744,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 6,
@@ -3356,6 +4756,7 @@
               "state": "visible",
               "formula_cells": 0,
               "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
               "hidden_rows": 0,
               "hidden_columns": 0,
               "numeric_columns_checked": 5,
@@ -3366,10 +4767,12 @@
           "sheet_count": 6,
           "formula_cells": 0,
           "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
           "rng_functions": {},
           "formula_functions": {},
           "rng_samples": [],
           "formula_samples": [],
+          "derived_formula_samples": [],
           "hidden_sheets": [],
           "hidden_rows": 0,
           "hidden_columns": 0,
@@ -3465,6 +4868,32 @@
               ]
             },
             {
+              "sheet": "10a",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "J",
+                "L"
+              ],
+              "positions": [
+                9,
+                3
+              ],
+              "block_length": 10,
+              "rows": 12,
+              "sample": [
+                -28.5815,
+                -34.04265,
+                -28.68405,
+                -70.97935,
+                -5.46115,
+                -0.10255,
+                -42.39785,
+                5.3586
+              ],
+              "detail": "block of 10 consecutive values appears in columns J (rows 9-18) and L (rows 3-12)"
+            },
+            {
               "sheet": "10c",
               "column": "AA",
               "kind": "constant",
@@ -3516,6 +4945,32 @@
               ]
             },
             {
+              "sheet": "10c",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "X",
+                "Z"
+              ],
+              "positions": [
+                16,
+                8
+              ],
+              "block_length": 16,
+              "rows": 23,
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                -2.5037776,
+                0,
+                -6.410747,
+                2.5037776
+              ],
+              "detail": "block of 16 consecutive values appears in columns X (rows 16-31) and Z (rows 8-23)"
+            },
+            {
               "sheet": "10f",
               "column": "C",
               "kind": "arithmetic_sequence",
@@ -3534,21 +4989,24 @@
             }
           ],
           "signals": [
-            "supplement_numeric_anomalies"
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
           ],
           "notes": []
         }
       }
     ],
     "signals": [
-      "supplement_numeric_anomalies"
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks"
     ],
     "notes": [
       "PDFs, movies and other non-tabular supplements are not inspected."
     ]
   },
   "signals": [
-    "supplement_numeric_anomalies"
+    "supplement_numeric_anomalies",
+    "supplement_repeated_value_blocks"
   ],
   "review_priority": "low",
   "human_review": {
@@ -3557,6 +5015,8 @@
   "limitations": [
     "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
     "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
     "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
   ]
 }

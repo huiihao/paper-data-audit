@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-tiannan-guo::https://openalex.org/W4405858483",
+  "researcher_id": "westlake-tiannan-guo",
+  "researcher_name_en": "Tiannan Guo",
+  "researcher_name_zh": "郭天南",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41597-024-04322-9",
+  "openalex_work_id": "https://openalex.org/W4405858483",
+  "title": "Comprehensive Mass Spectral Libraries of Human Thyroid Tissues and Cells",
+  "journal": "Scientific Data",
+  "year": 2024,
+  "article_url": "https://www.nature.com/articles/s41597-024-04322-9",
+  "checked_at": "2026-12-24T02:58:21Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 4,
+    "figures_fetched": 4,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41597-024-04322-9/MediaObjects/41597_2024_4322_Fig1_HTML.png",
+        "filename": "41597_2024_4322_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "3691957a883831d52b9ca14107f6be437c86d4ebec078eb1d5ddf14927dab6f9",
+        "bytes": 312653,
+        "width": 1200,
+        "height": 1036,
+        "dhash": "d2d2d2e060e0c486",
+        "phash": "9f3fc1c1a0e0e01f",
+        "detail_stddev": 46.866,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41597-024-04322-9/MediaObjects/41597_2024_4322_Fig2_HTML.png",
+        "filename": "41597_2024_4322_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "07daf12fdf308d523386d332574260441a419e5e76f7d0e155443bd7370fd7d4",
+        "bytes": 672877,
+        "width": 1200,
+        "height": 1596,
+        "dhash": "959334b4b79226b6",
+        "phash": "c625c2f92c7899c9",
+        "detail_stddev": 57.979,
+        "error": null
+      },
+      {
+        "label": "Fig. 3",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41597-024-04322-9/MediaObjects/41597_2024_4322_Fig3_HTML.png",
+        "filename": "41597_2024_4322_Fig3_HTML.png",
+        "status": "hashed",
+        "sha256": "ceec40eb5ebad61b71201010de9b8f61f8f1b3d90935ace5be07afbd85acd0ae",
+        "bytes": 217583,
+        "width": 1200,
+        "height": 641,
+        "dhash": "cc8ccc1636456825",
+        "phash": "f3732766c360c838",
+        "detail_stddev": 38.086,
+        "error": null
+      },
+      {
+        "label": "Fig. 4",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41597-024-04322-9/MediaObjects/41597_2024_4322_Fig4_HTML.png",
+        "filename": "41597_2024_4322_Fig4_HTML.png",
+        "status": "hashed",
+        "sha256": "ab0737ac3efb88e58b68c4551a2868b764dd3348a85bf8a4b2a621c647e891d2",
+        "bytes": 200428,
+        "width": 1200,
+        "height": 576,
+        "dhash": "38b8f8b8bcacfcdc",
+        "phash": "ffd9c02e96c0a892",
+        "detail_stddev": 55.299,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "no_inspectable_files",
+    "files_found": 1,
+    "files_inspected": 0,
+    "files_skipped": 1,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41597-024-04322-9/MediaObjects/41597_2024_4322_MOESM1_ESM.docx",
+        "label": "Supplementary Information (download DOCX )",
+        "filename": "41597_2024_4322_MOESM1_ESM.docx",
+        "kind": "docx",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      }
+    ],
+    "signals": [],
+    "notes": []
+  },
+  "signals": [],
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

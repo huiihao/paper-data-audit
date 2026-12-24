@@ -1,0 +1,960 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-tiannan-guo::https://openalex.org/W4406668343",
+  "researcher_id": "westlake-tiannan-guo",
+  "researcher_name_en": "Tiannan Guo",
+  "researcher_name_zh": "郭天南",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-024-54871-1",
+  "openalex_work_id": "https://openalex.org/W4406668343",
+  "title": "iDIA-QC: AI-empowered data-independent acquisition mass spectrometry-based quality control",
+  "journal": "Nature Communications",
+  "year": 2025,
+  "article_url": "https://www.nature.com/articles/s41467-024-54871-1",
+  "checked_at": "2026-12-24T02:47:32Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 6,
+    "figures_fetched": 6,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-54871-1/MediaObjects/41467_2024_54871_Fig1_HTML.png",
+        "filename": "41467_2024_54871_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "53cabd813c1429919716e438751b80055047fd5f4dff5ad96429a00db6e05177",
+        "bytes": 682077,
+        "width": 1200,
+        "height": 1336,
+        "dhash": "ccc8c9c9baaa4612",
+        "phash": "ca59e926e4cab922",
+        "detail_stddev": 56.366,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-54871-1/MediaObjects/41467_2024_54871_Fig2_HTML.png",
+        "filename": "41467_2024_54871_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "457a6b4d3696d2f6e6937b0172ad391ce9a7df6af90a6ec3b785185f9b6add6b",
+        "bytes": 1090910,
+        "width": 1200,
+        "height": 1707,
+        "dhash": "d8d8988ef8332328",
+        "phash": "9fe1f11e41f11e08",
+        "detail_stddev": 45.968,
+        "error": null
+      },
+      {
+        "label": "Fig. 3",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-54871-1/MediaObjects/41467_2024_54871_Fig3_HTML.png",
+        "filename": "41467_2024_54871_Fig3_HTML.png",
+        "status": "hashed",
+        "sha256": "fbf5cef094039f1b140e434c00a85b0fc541c2cc1072b77199ed6555cf4a42bd",
+        "bytes": 369154,
+        "width": 1200,
+        "height": 751,
+        "dhash": "2a34aa74ab20aa91",
+        "phash": "b455a82b472baa99",
+        "detail_stddev": 43.15,
+        "error": null
+      },
+      {
+        "label": "Fig. 4",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-54871-1/MediaObjects/41467_2024_54871_Fig4_HTML.png",
+        "filename": "41467_2024_54871_Fig4_HTML.png",
+        "status": "hashed",
+        "sha256": "ee29e8081f0329da31835be9632abf20ec92936c3ccfec7914a6b619d38e6a90",
+        "bytes": 226943,
+        "width": 1200,
+        "height": 411,
+        "dhash": "6a2a8eaea9acacec",
+        "phash": "9f8ebd4b84114695",
+        "detail_stddev": 54.767,
+        "error": null
+      },
+      {
+        "label": "Fig. 5",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-54871-1/MediaObjects/41467_2024_54871_Fig5_HTML.png",
+        "filename": "41467_2024_54871_Fig5_HTML.png",
+        "status": "hashed",
+        "sha256": "8aa6c32bbe0f79fbdad1da1d7e7c87992961f9c8a0ab5028a2fda34c734904c1",
+        "bytes": 801696,
+        "width": 1200,
+        "height": 1666,
+        "dhash": "7ccc781c94c46666",
+        "phash": "ccad9325915a9a9a",
+        "detail_stddev": 64.483,
+        "error": null
+      },
+      {
+        "label": "Fig. 6",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-54871-1/MediaObjects/41467_2024_54871_Fig6_HTML.png",
+        "filename": "41467_2024_54871_Fig6_HTML.png",
+        "status": "hashed",
+        "sha256": "1e6b56f2c01c2f96776552e99849f23b7b4df7af3e81bacd5065f40865aede76",
+        "bytes": 844594,
+        "width": 1200,
+        "height": 1692,
+        "dhash": "ad0952926092b6b4",
+        "phash": "9c1c9b35b462873c",
+        "detail_stddev": 50.275,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "partial",
+    "files_found": 8,
+    "files_inspected": 2,
+    "files_skipped": 4,
+    "files_failed": 2,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-54871-1/MediaObjects/41467_2024_54871_MOESM1_ESM.docx",
+        "label": "Supplementary information (download DOCX )",
+        "filename": "41467_2024_54871_MOESM1_ESM.docx",
+        "kind": "docx",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-54871-1/MediaObjects/41467_2024_54871_MOESM2_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "41467_2024_54871_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-54871-1/MediaObjects/41467_2024_54871_MOESM3_ESM.pdf",
+        "label": "Description of additional supplementary files (download PDF )",
+        "filename": "41467_2024_54871_MOESM3_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-54871-1/MediaObjects/41467_2024_54871_MOESM4_ESM.xlsx",
+        "label": "Supplementart Data 1 (download XLSX )",
+        "filename": "41467_2024_54871_MOESM4_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "709cd540f36ba9c403f2d7dabf68b547e61ce522f1192162fda23837a17656c0",
+        "bytes": 42974,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Legend",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "A. 21 Instrument_types",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 1,
+              "numeric_findings": 1,
+              "protected": false
+            },
+            {
+              "name": "B. LC_setting",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 21,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "C. Orbitrap_DDA_settings",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 13,
+              "numeric_findings": 3,
+              "protected": false
+            },
+            {
+              "name": "D. Orbitrap_DIA_settings",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 13,
+              "numeric_findings": 11,
+              "protected": false
+            },
+            {
+              "name": "E. TripleTOF_IDA_settings",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 2,
+              "protected": false
+            },
+            {
+              "name": "F. TripleTOF_SWATH_settings",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 1,
+              "protected": false
+            },
+            {
+              "name": "G. timsTOF_DDAPASEF",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 2,
+              "protected": false
+            },
+            {
+              "name": "H. timsTOF_diaPASEF",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 2,
+              "protected": false
+            }
+          ],
+          "sheet_count": 9,
+          "formula_cells": 0,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 1,
+          "protected_sheets": [],
+          "numeric_columns_checked": 64,
+          "numeric_findings": [
+            {
+              "sheet": "A. 21 Instrument_types",
+              "column": "B",
+              "kind": "arithmetic_sequence",
+              "rows": 21,
+              "detail": "consecutive difference is approximately 1.0",
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "sheet": "C. Orbitrap_DDA_settings",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "G",
+                "H"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 22,
+              "rows": 22,
+              "sample": [
+                45,
+                0,
+                2,
+                1,
+                70000,
+                3000000,
+                20,
+                1
+              ],
+              "detail": "block of 22 consecutive values appears in columns G (rows 1-22) and H (rows 1-22)"
+            },
+            {
+              "sheet": "C. Orbitrap_DDA_settings",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "C",
+                "D"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 21,
+              "rows": 22,
+              "sample": [
+                45,
+                0,
+                2,
+                1,
+                60000,
+                3000000,
+                80,
+                1
+              ],
+              "detail": "block of 21 consecutive values appears in columns C (rows 1-21) and D (rows 1-21)"
+            },
+            {
+              "sheet": "C. Orbitrap_DDA_settings",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "B",
+                "E"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 21,
+              "rows": 22,
+              "sample": [
+                45,
+                0,
+                2,
+                1,
+                60000,
+                3000000,
+                80,
+                1
+              ],
+              "detail": "block of 21 consecutive values appears in columns B (rows 1-21) and E (rows 1-21)"
+            },
+            {
+              "sheet": "D. Orbitrap_DIA_settings",
+              "column": "B",
+              "kind": "repeated_value_block",
+              "rows": 34,
+              "detail": "block of 8 consecutive values repeats at positions 14-21 and 23-30 (numeric series order)",
+              "sample": [
+                0,
+                400,
+                28,
+                45,
+                30000,
+                1000000,
+                2,
+                1
+              ],
+              "block_length": 8,
+              "positions": [
+                14,
+                23
+              ]
+            },
+            {
+              "sheet": "D. Orbitrap_DIA_settings",
+              "column": "C",
+              "kind": "repeated_value_block",
+              "rows": 34,
+              "detail": "block of 8 consecutive values repeats at positions 14-21 and 23-30 (numeric series order)",
+              "sample": [
+                0,
+                400,
+                27,
+                45,
+                30000,
+                1000000,
+                2,
+                1
+              ],
+              "block_length": 8,
+              "positions": [
+                14,
+                23
+              ]
+            },
+            {
+              "sheet": "D. Orbitrap_DIA_settings",
+              "column": "D",
+              "kind": "repeated_value_block",
+              "rows": 34,
+              "detail": "block of 8 consecutive values repeats at positions 14-21 and 23-30 (numeric series order)",
+              "sample": [
+                0,
+                400,
+                27,
+                45,
+                30000,
+                1000000,
+                2,
+                1
+              ],
+              "block_length": 8,
+              "positions": [
+                14,
+                23
+              ]
+            },
+            {
+              "sheet": "D. Orbitrap_DIA_settings",
+              "column": "E",
+              "kind": "repeated_value_block",
+              "rows": 34,
+              "detail": "block of 8 consecutive values repeats at positions 14-21 and 23-30 (numeric series order)",
+              "sample": [
+                0,
+                400,
+                27,
+                45,
+                30000,
+                1000000,
+                2,
+                1
+              ],
+              "block_length": 8,
+              "positions": [
+                14,
+                23
+              ]
+            },
+            {
+              "sheet": "D. Orbitrap_DIA_settings",
+              "column": "F",
+              "kind": "repeated_value_block",
+              "rows": 34,
+              "detail": "block of 8 consecutive values repeats at positions 14-21 and 23-30 (numeric series order)",
+              "sample": [
+                0,
+                400,
+                28,
+                45,
+                30000,
+                1000000,
+                2,
+                1
+              ],
+              "block_length": 8,
+              "positions": [
+                14,
+                23
+              ]
+            },
+            {
+              "sheet": "D. Orbitrap_DIA_settings",
+              "column": "H",
+              "kind": "repeated_value_block",
+              "rows": 34,
+              "detail": "block of 8 consecutive values repeats at positions 14-21 and 23-30 (numeric series order)",
+              "sample": [
+                0,
+                400,
+                28,
+                45,
+                17500,
+                1000000,
+                2,
+                1
+              ],
+              "block_length": 8,
+              "positions": [
+                14,
+                23
+              ]
+            },
+            {
+              "sheet": "D. Orbitrap_DIA_settings",
+              "column": "J",
+              "kind": "repeated_value_block",
+              "rows": 34,
+              "detail": "block of 6 consecutive values repeats at positions 14-19 and 23-28 (numeric series order)",
+              "sample": [
+                0,
+                150,
+                30,
+                45,
+                15000,
+                3000000
+              ],
+              "block_length": 6,
+              "positions": [
+                14,
+                23
+              ]
+            },
+            {
+              "sheet": "D. Orbitrap_DIA_settings",
+              "column": "N",
+              "kind": "repeated_value_block",
+              "rows": 32,
+              "detail": "block of 5 consecutive values repeats at positions 14-18 and 22-26 (numeric series order)",
+              "sample": [
+                0,
+                200,
+                30,
+                45,
+                30000
+              ],
+              "block_length": 5,
+              "positions": [
+                14,
+                22
+              ]
+            },
+            {
+              "sheet": "D. Orbitrap_DIA_settings",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "C",
+                "D"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 34,
+              "rows": 34,
+              "sample": [
+                45,
+                0,
+                1,
+                60000,
+                3000000,
+                80,
+                1,
+                45
+              ],
+              "detail": "block of 34 consecutive values appears in columns C (rows 1-34) and D (rows 1-34)"
+            },
+            {
+              "sheet": "D. Orbitrap_DIA_settings",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "B",
+                "F"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 34,
+              "rows": 34,
+              "sample": [
+                45,
+                0,
+                1,
+                60000,
+                3000000,
+                80,
+                1,
+                45
+              ],
+              "detail": "block of 34 consecutive values appears in columns B (rows 1-34) and F (rows 1-34)"
+            },
+            {
+              "sheet": "D. Orbitrap_DIA_settings",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "K",
+                "L"
+              ],
+              "positions": [
+                3,
+                3
+              ],
+              "block_length": 26,
+              "rows": 28,
+              "sample": [
+                4.6,
+                45,
+                0,
+                1,
+                60000,
+                3,
+                50,
+                1
+              ],
+              "detail": "block of 26 consecutive values appears in columns K (rows 3-28) and L (rows 3-28)"
+            },
+            {
+              "sheet": "E. TripleTOF_IDA_settings",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "C",
+                "D"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 18,
+              "rows": 18,
+              "sample": [
+                30,
+                30,
+                10,
+                5500,
+                350,
+                4300,
+                250,
+                100
+              ],
+              "detail": "block of 18 consecutive values appears in columns C (rows 1-18) and D (rows 1-18)"
+            },
+            {
+              "sheet": "E. TripleTOF_IDA_settings",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "B",
+                "E"
+              ],
+              "positions": [
+                14,
+                13
+              ],
+              "block_length": 6,
+              "rows": 18,
+              "sample": [
+                40,
+                50,
+                6,
+                2,
+                1250,
+                1
+              ],
+              "detail": "block of 6 consecutive values appears in columns B (rows 14-19) and E (rows 13-18)"
+            },
+            {
+              "sheet": "F. TripleTOF_SWATH_settings",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "C",
+                "E"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 5,
+              "rows": 9,
+              "sample": [
+                25,
+                20,
+                15,
+                5500,
+                350
+              ],
+              "detail": "block of 5 consecutive values appears in columns C (rows 1-5) and E (rows 1-5)"
+            },
+            {
+              "sheet": "G. timsTOF_DDAPASEF",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "B",
+                "C"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 19,
+              "rows": 19,
+              "sample": [
+                10,
+                5000,
+                0.7,
+                1.3,
+                100,
+                9.43,
+                2,
+                5
+              ],
+              "detail": "block of 19 consecutive values appears in columns B (rows 1-19) and C (rows 1-19)"
+            },
+            {
+              "sheet": "G. timsTOF_DDAPASEF",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "D",
+                "E"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 19,
+              "rows": 19,
+              "sample": [
+                10,
+                5000,
+                0.7,
+                1.3,
+                100,
+                9.43,
+                2,
+                5
+              ],
+              "detail": "block of 19 consecutive values appears in columns D (rows 1-19) and E (rows 1-19)"
+            },
+            {
+              "sheet": "H. timsTOF_diaPASEF",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "B",
+                "C"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 8,
+              "rows": 8,
+              "sample": [
+                10,
+                10,
+                5000,
+                0.7,
+                1.3,
+                100,
+                9.43,
+                2
+              ],
+              "detail": "block of 8 consecutive values appears in columns B (rows 1-8) and C (rows 1-8)"
+            },
+            {
+              "sheet": "H. timsTOF_diaPASEF",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "D",
+                "E"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 8,
+              "rows": 8,
+              "sample": [
+                10,
+                10,
+                5000,
+                0.7,
+                1.3,
+                100,
+                9.43,
+                2
+              ],
+              "detail": "block of 8 consecutive values appears in columns D (rows 1-8) and E (rows 1-8)"
+            }
+          ],
+          "signals": [
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
+          ],
+          "notes": []
+        }
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-54871-1/MediaObjects/41467_2024_54871_MOESM5_ESM.xlsx",
+        "label": "Supplementart Data 2 (download XLSX )",
+        "filename": "41467_2024_54871_MOESM5_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "2cc3c55dca35e08a066cf66077e9affb4c175717e97cb558857794bf63e90c76",
+        "bytes": 136941,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Legend",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "2754DIA_files",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 1,
+              "numeric_findings": 1,
+              "protected": false
+            }
+          ],
+          "sheet_count": 2,
+          "formula_cells": 0,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 1,
+          "protected_sheets": [],
+          "numeric_columns_checked": 1,
+          "numeric_findings": [
+            {
+              "sheet": "2754DIA_files",
+              "column": "B",
+              "kind": "constant",
+              "rows": 3266,
+              "detail": "all numeric values are equal",
+              "sample": [
+                20200515,
+                20200623,
+                20200623,
+                20200623,
+                20200625,
+                20200702,
+                20200706,
+                20200708
+              ]
+            }
+          ],
+          "signals": [
+            "supplement_numeric_anomalies"
+          ],
+          "notes": []
+        }
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-54871-1/MediaObjects/41467_2024_54871_MOESM6_ESM.xlsx",
+        "label": "Supplementart Data 3 (download XLSX )",
+        "filename": "41467_2024_54871_MOESM6_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "parse_error",
+        "sha256": "80f1b96c52e6c0b0bc5680bc8cdce936e8f2036f88b94235ea72331a04c857d6",
+        "bytes": 6036642,
+        "error": "ValueError: worksheet 'B.Metrics in this study' XML is too large",
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-54871-1/MediaObjects/41467_2024_54871_MOESM7_ESM.pdf",
+        "label": "Transparent Peer Review file (download PDF )",
+        "filename": "41467_2024_54871_MOESM7_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-54871-1/MediaObjects/41467_2024_54871_MOESM8_ESM.xlsx",
+        "label": "Source data (download XLSX )",
+        "filename": "41467_2024_54871_MOESM8_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "too_large",
+        "sha256": null,
+        "bytes": null,
+        "error": "response for https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-54871-1/MediaObjects/41467_2024_54871_MOESM8_ESM.xlsx (228373248 bytes) exceeds 62914560",
+        "inspection": null
+      }
+    ],
+    "signals": [
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks"
+    ],
+    "notes": [
+      "PDFs, movies and other non-tabular supplements are not inspected."
+    ]
+  },
+  "signals": [
+    "supplement_numeric_anomalies",
+    "supplement_repeated_value_blocks"
+  ],
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

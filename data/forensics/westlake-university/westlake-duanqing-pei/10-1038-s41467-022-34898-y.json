@@ -1,0 +1,1003 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-duanqing-pei::https://openalex.org/W4310060711",
+  "researcher_id": "westlake-duanqing-pei",
+  "researcher_name_en": "Duanqing Pei",
+  "researcher_name_zh": "裴端卿",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-022-34898-y",
+  "openalex_work_id": "https://openalex.org/W4310060711",
+  "title": "Low-dose AAV-CRISPR-mediated liver-specific knock-in restored hemostasis in neonatal hemophilia B mice with subtle antibody response",
+  "journal": "Nature Communications",
+  "year": 2022,
+  "article_url": "https://www.nature.com/articles/s41467-022-34898-y",
+  "checked_at": "2026-12-24T02:47:23Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 7,
+    "figures_fetched": 7,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-022-34898-y/MediaObjects/41467_2022_34898_Fig1_HTML.png",
+        "filename": "41467_2022_34898_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "5f03f059b04a05b7c3417d47f6ab41899e58560dfdbd541b63aacd36f7395af9",
+        "bytes": 794256,
+        "width": 1200,
+        "height": 1421,
+        "dhash": "b4969460ce92b295",
+        "phash": "9ee3e11c1922e31e",
+        "detail_stddev": 86.54,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-022-34898-y/MediaObjects/41467_2022_34898_Fig2_HTML.png",
+        "filename": "41467_2022_34898_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "3d6543507c197072d83d8643df09a097885bc8a04d27fdb9a735415abe6650fe",
+        "bytes": 442038,
+        "width": 1200,
+        "height": 1752,
+        "dhash": "cc6ce58bacec5d79",
+        "phash": "adf06393d01f0a93",
+        "detail_stddev": 55.177,
+        "error": null
+      },
+      {
+        "label": "Fig. 3",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-022-34898-y/MediaObjects/41467_2022_34898_Fig3_HTML.png",
+        "filename": "41467_2022_34898_Fig3_HTML.png",
+        "status": "hashed",
+        "sha256": "ee9430135ef6a6537222806b61b755a90e2fe2b5369e3c366e72c0fc2846674d",
+        "bytes": 619422,
+        "width": 1200,
+        "height": 1401,
+        "dhash": "bc9e80949c7cb8a0",
+        "phash": "f330312bcccccccc",
+        "detail_stddev": 55.966,
+        "error": null
+      },
+      {
+        "label": "Fig. 4",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-022-34898-y/MediaObjects/41467_2022_34898_Fig4_HTML.png",
+        "filename": "41467_2022_34898_Fig4_HTML.png",
+        "status": "hashed",
+        "sha256": "d6dd6355bfa4eb37306983588b9b801b62728c11eaa82792f0ebd95857e6fa44",
+        "bytes": 476705,
+        "width": 1200,
+        "height": 1556,
+        "dhash": "dada5acc94b4cecc",
+        "phash": "9fe0e03f8c48e01f",
+        "detail_stddev": 61.301,
+        "error": null
+      },
+      {
+        "label": "Fig. 5",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-022-34898-y/MediaObjects/41467_2022_34898_Fig5_HTML.png",
+        "filename": "41467_2022_34898_Fig5_HTML.png",
+        "status": "hashed",
+        "sha256": "6cd898425d8ed52b16061e4081d9a92e26f0d529d213c75f7ab4226fee358ee4",
+        "bytes": 402192,
+        "width": 1200,
+        "height": 1713,
+        "dhash": "a4a6ccca2cecccc0",
+        "phash": "a950f2a8860f69fa",
+        "detail_stddev": 44.007,
+        "error": null
+      },
+      {
+        "label": "Fig. 6",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-022-34898-y/MediaObjects/41467_2022_34898_Fig6_HTML.png",
+        "filename": "41467_2022_34898_Fig6_HTML.png",
+        "status": "hashed",
+        "sha256": "35ff66f68fe5fbd1b21cd07bc0ef9ac90b4697a809b915a56b1289fcee39be68",
+        "bytes": 299418,
+        "width": 1200,
+        "height": 1427,
+        "dhash": "8cc6ccce8c8ceeac",
+        "phash": "ed3d2d9292929a92",
+        "detail_stddev": 52.049,
+        "error": null
+      },
+      {
+        "label": "Fig. 7",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-022-34898-y/MediaObjects/41467_2022_34898_Fig7_HTML.png",
+        "filename": "41467_2022_34898_Fig7_HTML.png",
+        "status": "hashed",
+        "sha256": "3ddb5d14daafb28bc98f175ccd1238208c510ceb47922a78365c1bcd0dd738e8",
+        "bytes": 436665,
+        "width": 1200,
+        "height": 1650,
+        "dhash": "94e6c68cace4e4b4",
+        "phash": "f53bb2c0cc0caab8",
+        "detail_stddev": 44.773,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "checked",
+    "files_found": 3,
+    "files_inspected": 1,
+    "files_skipped": 2,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-34898-y/MediaObjects/41467_2022_34898_MOESM1_ESM.pdf",
+        "label": "Supplementary Information (download PDF )",
+        "filename": "41467_2022_34898_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-34898-y/MediaObjects/41467_2022_34898_MOESM2_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "41467_2022_34898_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-34898-y/MediaObjects/41467_2022_34898_MOESM3_ESM.xlsx",
+        "label": "Source Data (download XLSX )",
+        "filename": "41467_2022_34898_MOESM3_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "fcc92de3d9b7f9250ec450e11ca94b4378430f19d81587f3726ab5c853a84006",
+        "bytes": 5660013,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Fig 1b_hFIX protein levels",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 15,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 1d_aPTT",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 16,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 1g_plasma hFIX",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 1g_aPTT",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 2a",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 1,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 2c_hF9-mAlb ratio (FPKM)",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 1,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 2d, Lower_precise ligaiton",
+              "state": "visible",
+              "formula_cells": 24,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 2,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 2e_Targeted insertions",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 3,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 2f_type & rates of editings",
+              "state": "visible",
+              "formula_cells": 18,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 3,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 2g_Mismatch distribution",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 91,
+              "numeric_findings": 2,
+              "protected": false
+            },
+            {
+              "name": "Fig 3b_plasma hFIX",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 14,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 3d_aPTT",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 15,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 4c_Luminescence counts",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 4d_Luc mRNA level",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 2,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 4e_plasma hFIX",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 2,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 4f_ hF9 mRNA levels",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 2,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "FIg 5a, left_plasma hFIX",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 5,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 5a, right_aPTT",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 8,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 5b, left_plasma hF9 padua ",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 8,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 5b, right_aPTT",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 10,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 5c, left_plasma hF9 padua",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 31,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 5c, right_aPTT",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 30,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig5d_relative FIX activity (%)",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 7,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 6b hF9 FPKM",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 6c_editing outcomes",
+              "state": "visible",
+              "formula_cells": 15,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 8,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 7a_Anti-Cas9_ICR",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 8,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 7b_Anti-Cas9_KI mice",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 3,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 7c_Anti-Cas9_adults",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 7d_Anti-Cas9_pups",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 10,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 7e_Anti-Cas9 & plasma hFIX ",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 10,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 7f_Anti-Cas9 & plasma hFIX ",
+              "state": "visible",
+              "formula_cells": 4,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 12,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S-Fig 2a_hF9 mRNA",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 5,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S-Fig 2c_ALT&AST&ALB",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 9,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S-Fig 8b_off-target",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 11,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S-Fig 9b_plasma hFIX OE  ",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S-Fig 9c_aPTT OE",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 5,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S-Fig 9e_hFIX+ cell number",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 3,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S-Fig 10c_aPTT",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S-Fig 11a_plasma hF9 padua",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 28,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S-Fig11b_relative hFIX activity",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 28,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S-Fig 13a_ Anti-cas9",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S-Fig 13b_Anti-cas9",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 2,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S-Fig 13c Cas9 mRNA",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S-Fig14 anti-AAV28",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 26,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S-Fig 15a Anti-Cas9",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 19,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S-Fig 15b anti-AAV28",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 12,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S- Fig 16a Anti-Cas9",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 14,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S-Fig 16b Anti-Cas9",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 1,
+              "protected": false
+            },
+            {
+              "name": "Fig 3e_Gels",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 4g_Gels",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S-Fig 1b_Gel",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S-Fig 10b_Gel",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            }
+          ],
+          "sheet_count": 52,
+          "formula_cells": 61,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {
+            "AVERAGE": 2,
+            "STDEV.P": 2,
+            "SUM": 1
+          },
+          "rng_samples": [],
+          "formula_samples": [
+            {
+              "sheet": "Fig 2d, Lower_precise ligaiton",
+              "cell": "D2",
+              "formula": "E2-C2",
+              "cached_value": "124"
+            },
+            {
+              "sheet": "Fig 2d, Lower_precise ligaiton",
+              "cell": "F2",
+              "formula": "100%-G2",
+              "cached_value": "0.32972972972972969"
+            },
+            {
+              "sheet": "Fig 2d, Lower_precise ligaiton",
+              "cell": "G2",
+              "formula": "D2/E2",
+              "cached_value": "0.67027027027027031"
+            },
+            {
+              "sheet": "Fig 2d, Lower_precise ligaiton",
+              "cell": "D3",
+              "formula": "E3-C3",
+              "cached_value": "108"
+            },
+            {
+              "sheet": "Fig 2d, Lower_precise ligaiton",
+              "cell": "G3",
+              "formula": "D3/E3",
+              "cached_value": "0.75"
+            },
+            {
+              "sheet": "Fig 2d, Lower_precise ligaiton",
+              "cell": "G4",
+              "formula": "D4/E4",
+              "cached_value": "0.69736842105263153"
+            },
+            {
+              "sheet": "Fig 2f_type & rates of editings",
+              "cell": "F2",
+              "formula": "100%-SUM(C2:E2)",
+              "cached_value": "0.99753712164477437"
+            },
+            {
+              "sheet": "Fig 6c_editing outcomes",
+              "cell": "B5",
+              "formula": "1-B6-B7-B8-B9",
+              "cached_value": "0.44977117981917664"
+            },
+            {
+              "sheet": "Fig 6c_editing outcomes",
+              "cell": "C5",
+              "formula": "1-C6-C7-C8-C9",
+              "cached_value": "0.51386894225309776"
+            },
+            {
+              "sheet": "Fig 6c_editing outcomes",
+              "cell": "B14",
+              "formula": "1-B15-B16-B17-B18",
+              "cached_value": "0.88298533057056328"
+            },
+            {
+              "sheet": "Fig 6c_editing outcomes",
+              "cell": "C14",
+              "formula": "1-C15-C16-C17-C18",
+              "cached_value": "0.92392329456145861"
+            },
+            {
+              "sheet": "Fig 7f_Anti-Cas9 & plasma hFIX ",
+              "cell": "N20",
+              "formula": "AVERAGE(I20:K20)",
+              "cached_value": "615.1121333333333"
+            },
+            {
+              "sheet": "Fig 7f_Anti-Cas9 & plasma hFIX ",
+              "cell": "Q20",
+              "formula": "_xlfn.STDEV.P(I20:K20)",
+              "cached_value": "80.973099604347311"
+            },
+            {
+              "sheet": "Fig 7f_Anti-Cas9 & plasma hFIX ",
+              "cell": "N21",
+              "formula": "AVERAGE(I21:K21)",
+              "cached_value": "977.26673333333326"
+            },
+            {
+              "sheet": "Fig 7f_Anti-Cas9 & plasma hFIX ",
+              "cell": "Q21",
+              "formula": "_xlfn.STDEV.P(I21:K21)",
+              "cached_value": "17.583802768330731"
+            }
+          ],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 529,
+          "numeric_findings": [
+            {
+              "sheet": "Fig 2g_Mismatch distribution",
+              "column": "CO",
+              "kind": "repeated_values",
+              "rows": 20,
+              "detail": "4 unique values among 20 rows; most common value occurs 16 times",
+              "sample": [
+                0,
+                8.6311e-05,
+                24,
+                1934,
+                1934,
+                24,
+                8.6311e-05
+              ]
+            },
+            {
+              "sheet": "Fig 2g_Mismatch distribution",
+              "column": "CP",
+              "kind": "repeated_values",
+              "rows": 20,
+              "detail": "3 unique values among 20 rows; most common value occurs 18 times",
+              "sample": [
+                0,
+                25,
+                1935,
+                1935,
+                25,
+                0
+              ]
+            },
+            {
+              "sheet": "S-Fig 16b Anti-Cas9",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "D",
+                "H"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 16,
+              "rows": 16,
+              "sample": [
+                682.2775,
+                854.968,
+                800.5511,
+                892.1714,
+                949.3648,
+                733.3628,
+                768.3451,
+                824.4279
+              ],
+              "detail": "block of 16 consecutive values appears in columns D (rows 1-16) and H (rows 1-16)"
+            }
+          ],
+          "signals": [
+            "supplement_formula_present",
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
+          ],
+          "notes": []
+        }
+      }
+    ],
+    "signals": [
+      "supplement_formula_present",
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks"
+    ],
+    "notes": [
+      "PDFs, movies and other non-tabular supplements are not inspected."
+    ]
+  },
+  "signals": [
+    "supplement_formula_present",
+    "supplement_numeric_anomalies",
+    "supplement_repeated_value_blocks"
+  ],
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

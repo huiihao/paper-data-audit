@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-tiannan-guo::https://openalex.org/W4409410549",
+  "researcher_id": "westlake-tiannan-guo",
+  "researcher_name_en": "Tiannan Guo",
+  "researcher_name_zh": "郭天南",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-025-58866-4",
+  "openalex_work_id": "https://openalex.org/W4409410549",
+  "title": "DIA-BERT: pre-trained end-to-end transformer models for enhanced DIA proteomics data analysis",
+  "journal": "Nature Communications",
+  "year": 2025,
+  "article_url": "https://www.nature.com/articles/s41467-025-58866-4",
+  "checked_at": "2026-12-24T02:47:28Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 2,
+    "figures_fetched": 2,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-025-58866-4/MediaObjects/41467_2025_58866_Fig1_HTML.png",
+        "filename": "41467_2025_58866_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "0ed3298a080fffdebd6d38560fc61c3d1731931c124a141b35147853fcc6d8a1",
+        "bytes": 522814,
+        "width": 1200,
+        "height": 1422,
+        "dhash": "96969691c4c6c6c6",
+        "phash": "9a1926a3b30ce75c",
+        "detail_stddev": 46.226,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-025-58866-4/MediaObjects/41467_2025_58866_Fig2_HTML.png",
+        "filename": "41467_2025_58866_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "84e6ef71c4bdff2e1d1d47c6a045a8767970aac5d4f8da0011e567cefbe1c1a2",
+        "bytes": 476564,
+        "width": 1200,
+        "height": 1479,
+        "dhash": "4a6b4b2b6b42ad4d",
+        "phash": "d7f32cdc2c25070c",
+        "detail_stddev": 36.291,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "no_inspectable_files",
+    "files_found": 3,
+    "files_inspected": 0,
+    "files_skipped": 3,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-58866-4/MediaObjects/41467_2025_58866_MOESM1_ESM.pdf",
+        "label": "Supplementary Information (download PDF )",
+        "filename": "41467_2025_58866_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-58866-4/MediaObjects/41467_2025_58866_MOESM2_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "41467_2025_58866_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-58866-4/MediaObjects/41467_2025_58866_MOESM3_ESM.pdf",
+        "label": "Transparent Peer Review file (download PDF )",
+        "filename": "41467_2025_58866_MOESM3_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      }
+    ],
+    "signals": [],
+    "notes": []
+  },
+  "signals": [],
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

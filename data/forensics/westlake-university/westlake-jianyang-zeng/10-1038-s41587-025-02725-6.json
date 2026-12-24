@@ -1,0 +1,1031 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-jianyang-zeng::https://openalex.org/W4412707941",
+  "researcher_id": "westlake-jianyang-zeng",
+  "researcher_name_en": "Jianyang Zeng",
+  "researcher_name_zh": "曾坚阳",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41587-025-02725-6",
+  "openalex_work_id": "https://openalex.org/W4412707941",
+  "title": "Single-cell polygenic risk scores dissect cellular and molecular heterogeneity of complex human diseases",
+  "journal": "Nature Biotechnology",
+  "year": 2025,
+  "article_url": "https://www.nature.com/articles/s41587-025-02725-6",
+  "checked_at": "2026-12-24T03:04:04Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 7,
+    "figures_fetched": 7,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41587-025-02725-6/MediaObjects/41587_2025_2725_Fig1_HTML.png",
+        "filename": "41587_2025_2725_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "3d0fe092c324515bece521a0dba98a3c6073e1b541e3cd6919755131f703ab16",
+        "bytes": 248528,
+        "width": 1200,
+        "height": 700,
+        "dhash": "64ace8e0b84e5a4a",
+        "phash": "b83ccfc6921938ca",
+        "detail_stddev": 42.943,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41587-025-02725-6/MediaObjects/41587_2025_2725_Fig2_HTML.png",
+        "filename": "41587_2025_2725_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "f1b4c629993c0af0532aaaff5afe1183969c0dc5162062ae1908efd0f207b4aa",
+        "bytes": 319831,
+        "width": 1200,
+        "height": 759,
+        "dhash": "9ab692929bb25b9b",
+        "phash": "bc3c872f38c7e240",
+        "detail_stddev": 42.249,
+        "error": null
+      },
+      {
+        "label": "Fig. 3",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41587-025-02725-6/MediaObjects/41587_2025_2725_Fig3_HTML.png",
+        "filename": "41587_2025_2725_Fig3_HTML.png",
+        "status": "hashed",
+        "sha256": "b55f1859185f3e4a1dad999deca122a0c59d94a63ebdec18bf9b66d77ac8db38",
+        "bytes": 516124,
+        "width": 1200,
+        "height": 1076,
+        "dhash": "8a1a0a1298223290",
+        "phash": "9b5e093ee8299c25",
+        "detail_stddev": 38.426,
+        "error": null
+      },
+      {
+        "label": "Fig. 4",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41587-025-02725-6/MediaObjects/41587_2025_2725_Fig4_HTML.png",
+        "filename": "41587_2025_2725_Fig4_HTML.png",
+        "status": "hashed",
+        "sha256": "a2addeed2e752e28415a07b6cbc1cd4a73334811b7f58511d5c9875410c966db",
+        "bytes": 632046,
+        "width": 1200,
+        "height": 1629,
+        "dhash": "834908c812d495c8",
+        "phash": "b81c4c3c8cbc3d17",
+        "detail_stddev": 38.2,
+        "error": null
+      },
+      {
+        "label": "Fig. 5",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41587-025-02725-6/MediaObjects/41587_2025_2725_Fig5_HTML.png",
+        "filename": "41587_2025_2725_Fig5_HTML.png",
+        "status": "hashed",
+        "sha256": "5be17bcff097517f8593d37bc0a9dc7a806416babe87b0f73d0a6ee38abd389a",
+        "bytes": 748684,
+        "width": 1200,
+        "height": 1648,
+        "dhash": "c5d69686848ce4d0",
+        "phash": "8a5fada4c0e3c315",
+        "detail_stddev": 38.445,
+        "error": null
+      },
+      {
+        "label": "Fig. 6",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41587-025-02725-6/MediaObjects/41587_2025_2725_Fig6_HTML.png",
+        "filename": "41587_2025_2725_Fig6_HTML.png",
+        "status": "hashed",
+        "sha256": "38c380c5bc2dace1063d2b283e7b47246c862e81156b6a05fbb5f8f2b00b9e21",
+        "bytes": 739122,
+        "width": 1200,
+        "height": 1684,
+        "dhash": "09244c4a4cc14cac",
+        "phash": "d2ad5652ad5a07a1",
+        "detail_stddev": 64.787,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 1",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41587-025-02725-6/MediaObjects/41587_2025_2725_Fig7_ESM.jpg",
+        "filename": "41587_2025_2725_Fig7_ESM.jpg",
+        "status": "hashed",
+        "sha256": "a5fa3fd81dcb8f31286963fe3ba9d288fa9d60874582921ad8853de32527c55f",
+        "bytes": 221034,
+        "width": 1200,
+        "height": 1468,
+        "dhash": "926614a86e992a9b",
+        "phash": "8fe048d8c03ff20f",
+        "detail_stddev": 42.722,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "partial",
+    "files_found": 8,
+    "files_inspected": 5,
+    "files_skipped": 2,
+    "files_failed": 1,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41587-025-02725-6/MediaObjects/41587_2025_2725_MOESM1_ESM.pdf",
+        "label": "Supplementary Information (download PDF )",
+        "filename": "41587_2025_2725_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41587-025-02725-6/MediaObjects/41587_2025_2725_MOESM2_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "41587_2025_2725_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41587-025-02725-6/MediaObjects/41587_2025_2725_MOESM3_ESM.xlsx",
+        "label": "Supplementary Table 1 (download XLSX )",
+        "filename": "41587_2025_2725_MOESM3_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "5149797f194c252d4e0cc52f12e23bde8912b09ddb3c7629e5da90ab5c4bacb8",
+        "bytes": 28673,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Sheet1",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "GCGhigh_alpha",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 17,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "INShigh_beta",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 17,
+              "numeric_findings": 0,
+              "protected": false
+            }
+          ],
+          "sheet_count": 3,
+          "formula_cells": 0,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 34,
+          "numeric_findings": [],
+          "signals": [],
+          "notes": []
+        }
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41587-025-02725-6/MediaObjects/41587_2025_2725_MOESM4_ESM.xlsx",
+        "label": "Supplementary Table 2 (download XLSX )",
+        "filename": "41587_2025_2725_MOESM4_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "157b6bfd29d809293de5f48028e12ae40c7b7ec030eaabbc23942e51ebef0c60",
+        "bytes": 154207,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Sheet1",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Cardiomyocytes",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 11,
+              "numeric_findings": 1,
+              "protected": false
+            },
+            {
+              "name": "Pericytes",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 11,
+              "numeric_findings": 4,
+              "protected": false
+            }
+          ],
+          "sheet_count": 3,
+          "formula_cells": 0,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 22,
+          "numeric_findings": [
+            {
+              "sheet": "Cardiomyocytes",
+              "column": "N",
+              "kind": "benford_leading_digit_bias",
+              "rows": 194,
+              "detail": "leading-digit counts [7, 14, 14, 15, 17, 17, 29, 33, 48]; chi-square=318, p=6.88e-64 under Benford's law (alpha=0.0001)",
+              "sample": [
+                7,
+                14,
+                14,
+                15,
+                17,
+                17,
+                29,
+                33,
+                48
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 317.735863,
+              "p_value": 6.882054495781833e-64,
+              "counts": [
+                7,
+                14,
+                14,
+                15,
+                17,
+                17,
+                29,
+                33,
+                48
+              ]
+            },
+            {
+              "sheet": "Pericytes",
+              "column": "I",
+              "kind": "benford_leading_digit_bias",
+              "rows": 455,
+              "detail": "leading-digit counts [169, 139, 75, 23, 16, 8, 8, 8, 9]; chi-square=124, p=5.21e-23 under Benford's law (alpha=0.0001)",
+              "sample": [
+                169,
+                139,
+                75,
+                23,
+                16,
+                8,
+                8,
+                8,
+                9
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 123.887645,
+              "p_value": 5.2141082212792613e-23,
+              "counts": [
+                169,
+                139,
+                75,
+                23,
+                16,
+                8,
+                8,
+                8,
+                9
+              ]
+            },
+            {
+              "sheet": "Pericytes",
+              "column": "K",
+              "kind": "benford_leading_digit_bias",
+              "rows": 455,
+              "detail": "leading-digit counts [67, 63, 64, 43, 43, 38, 51, 47, 39]; chi-square=107, p=1.93e-19 under Benford's law (alpha=0.0001)",
+              "sample": [
+                67,
+                63,
+                64,
+                43,
+                43,
+                38,
+                51,
+                47,
+                39
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 106.565178,
+              "p_value": 1.9317160505423537e-19,
+              "counts": [
+                67,
+                63,
+                64,
+                43,
+                43,
+                38,
+                51,
+                47,
+                39
+              ]
+            },
+            {
+              "sheet": "Pericytes",
+              "column": "N",
+              "kind": "benford_leading_digit_bias",
+              "rows": 454,
+              "detail": "leading-digit counts [31, 29, 35, 24, 23, 31, 50, 71, 160]; chi-square=1.19e+03, p=2.39e-251 under Benford's law (alpha=0.0001)",
+              "sample": [
+                31,
+                29,
+                35,
+                24,
+                23,
+                31,
+                50,
+                71,
+                160
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 1188.91061,
+              "p_value": 2.3863888382277404e-251,
+              "counts": [
+                31,
+                29,
+                35,
+                24,
+                23,
+                31,
+                50,
+                71,
+                160
+              ]
+            },
+            {
+              "sheet": "Pericytes",
+              "column": "R",
+              "kind": "benford_leading_digit_bias",
+              "rows": 454,
+              "detail": "leading-digit counts [128, 90, 87, 80, 12, 15, 16, 13, 13]; chi-square=82.6, p=1.43e-14 under Benford's law (alpha=0.0001)",
+              "sample": [
+                128,
+                90,
+                87,
+                80,
+                12,
+                15,
+                16,
+                13,
+                13
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 82.649363,
+              "p_value": 1.4298381118506097e-14,
+              "counts": [
+                128,
+                90,
+                87,
+                80,
+                12,
+                15,
+                16,
+                13,
+                13
+              ]
+            }
+          ],
+          "signals": [
+            "supplement_numeric_anomalies",
+            "supplement_digit_bias"
+          ],
+          "notes": []
+        }
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41587-025-02725-6/MediaObjects/41587_2025_2725_MOESM5_ESM.xlsx",
+        "label": "Supplementary Table 3 (download XLSX )",
+        "filename": "41587_2025_2725_MOESM5_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "parse_error",
+        "sha256": "28bbb4ebec1bc2244c9134a78f95a2b3cefba196d46b6a2cc3adf3bb351c7245",
+        "bytes": 1463409,
+        "error": "ValueError: not a ZIP/OOXML workbook",
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41587-025-02725-6/MediaObjects/41587_2025_2725_MOESM6_ESM.xlsx",
+        "label": "Supplementary Table 4 (download XLSX )",
+        "filename": "41587_2025_2725_MOESM6_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "2188e6dc4b3e647f7e9462efc5c8ad416c7822b570c0d2aa2fc2dcf18f27d147",
+        "bytes": 68167,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Sheet1",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Astrocytes",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 17,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Microglia",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 17,
+              "numeric_findings": 4,
+              "protected": false
+            },
+            {
+              "name": "OPCs",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 17,
+              "numeric_findings": 0,
+              "protected": false
+            }
+          ],
+          "sheet_count": 4,
+          "formula_cells": 0,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 51,
+          "numeric_findings": [
+            {
+              "sheet": "Microglia",
+              "column": "K",
+              "kind": "benford_leading_digit_bias",
+              "rows": 113,
+              "detail": "leading-digit counts [16, 11, 13, 10, 13, 13, 16, 9, 12]; chi-square=43.9, p=6.03e-07 under Benford's law (alpha=0.0001)",
+              "sample": [
+                16,
+                11,
+                13,
+                10,
+                13,
+                13,
+                16,
+                9,
+                12
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 43.865251,
+              "p_value": 6.033006029604729e-07,
+              "counts": [
+                16,
+                11,
+                13,
+                10,
+                13,
+                13,
+                16,
+                9,
+                12
+              ]
+            },
+            {
+              "sheet": "Microglia",
+              "column": "N",
+              "kind": "benford_leading_digit_bias",
+              "rows": 113,
+              "detail": "leading-digit counts [12, 12, 3, 8, 9, 10, 17, 19, 23]; chi-square=136, p=1.54e-25 under Benford's law (alpha=0.0001)",
+              "sample": [
+                12,
+                12,
+                3,
+                8,
+                9,
+                10,
+                17,
+                19,
+                23
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 136.088275,
+              "p_value": 1.5428072183832763e-25,
+              "counts": [
+                12,
+                12,
+                3,
+                8,
+                9,
+                10,
+                17,
+                19,
+                23
+              ]
+            },
+            {
+              "sheet": "Microglia",
+              "column": "Q",
+              "kind": "benford_leading_digit_bias",
+              "rows": 113,
+              "detail": "leading-digit counts [23, 9, 7, 6, 4, 11, 14, 13, 26]; chi-square=121, p=2.01e-22 under Benford's law (alpha=0.0001)",
+              "sample": [
+                23,
+                9,
+                7,
+                6,
+                4,
+                11,
+                14,
+                13,
+                26
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 121.049514,
+              "p_value": 2.0126959448325096e-22,
+              "counts": [
+                23,
+                9,
+                7,
+                6,
+                4,
+                11,
+                14,
+                13,
+                26
+              ]
+            },
+            {
+              "sheet": "Microglia",
+              "column": "T",
+              "kind": "benford_leading_digit_bias",
+              "rows": 113,
+              "detail": "leading-digit counts [12, 6, 11, 13, 11, 17, 11, 13, 19]; chi-square=86.3, p=2.63e-15 under Benford's law (alpha=0.0001)",
+              "sample": [
+                12,
+                6,
+                11,
+                13,
+                11,
+                17,
+                11,
+                13,
+                19
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 86.291315,
+              "p_value": 2.625849621753086e-15,
+              "counts": [
+                12,
+                6,
+                11,
+                13,
+                11,
+                17,
+                11,
+                13,
+                19
+              ]
+            }
+          ],
+          "signals": [
+            "supplement_numeric_anomalies",
+            "supplement_digit_bias"
+          ],
+          "notes": []
+        }
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41587-025-02725-6/MediaObjects/41587_2025_2725_MOESM7_ESM.xlsx",
+        "label": "Supplementary Table 5 (download XLSX )",
+        "filename": "41587_2025_2725_MOESM7_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "60a6712c7e72e2b54f0a93465281ea295cc3b5c420aba76dc2fb4d54eaacb2b7",
+        "bytes": 184262,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Astrocytes",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 3,
+              "protected": false
+            },
+            {
+              "name": "Microglia",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 5,
+              "protected": false
+            },
+            {
+              "name": "OPCs",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            }
+          ],
+          "sheet_count": 3,
+          "formula_cells": 0,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 12,
+          "numeric_findings": [
+            {
+              "sheet": "Astrocytes",
+              "column": "D",
+              "kind": "benford_leading_digit_bias",
+              "rows": 834,
+              "detail": "leading-digit counts [407, 254, 90, 33, 10, 11, 9, 10, 10]; chi-square=367, p=2.54e-74 under Benford's law (alpha=0.0001)",
+              "sample": [
+                407,
+                254,
+                90,
+                33,
+                10,
+                11,
+                9,
+                10,
+                10
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 366.633966,
+              "p_value": 2.541143207172885e-74,
+              "counts": [
+                407,
+                254,
+                90,
+                33,
+                10,
+                11,
+                9,
+                10,
+                10
+              ]
+            },
+            {
+              "sheet": "Astrocytes",
+              "column": "E",
+              "kind": "constant",
+              "rows": 833,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Astrocytes",
+              "column": "F",
+              "kind": "constant",
+              "rows": 833,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Microglia",
+              "column": "C",
+              "kind": "benford_leading_digit_bias",
+              "rows": 834,
+              "detail": "leading-digit counts [265, 193, 120, 56, 46, 42, 46, 29, 37]; chi-square=39.3, p=4.28e-06 under Benford's law (alpha=0.0001)",
+              "sample": [
+                265,
+                193,
+                120,
+                56,
+                46,
+                42,
+                46,
+                29,
+                37
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 39.323025,
+              "p_value": 4.281420215695813e-06,
+              "counts": [
+                265,
+                193,
+                120,
+                56,
+                46,
+                42,
+                46,
+                29,
+                37
+              ]
+            },
+            {
+              "sheet": "Microglia",
+              "column": "D",
+              "kind": "benford_leading_digit_bias",
+              "rows": 834,
+              "detail": "leading-digit counts [159, 360, 207, 69, 14, 9, 2, 4, 10]; chi-square=627, p=4.05e-130 under Benford's law (alpha=0.0001)",
+              "sample": [
+                159,
+                360,
+                207,
+                69,
+                14,
+                9,
+                2,
+                4,
+                10
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 626.796484,
+              "p_value": 4.047389937718442e-130,
+              "counts": [
+                159,
+                360,
+                207,
+                69,
+                14,
+                9,
+                2,
+                4,
+                10
+              ]
+            },
+            {
+              "sheet": "Microglia",
+              "column": "E",
+              "kind": "constant",
+              "rows": 833,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Microglia",
+              "column": "F",
+              "kind": "constant",
+              "rows": 833,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "Microglia",
+              "column": "G",
+              "kind": "benford_leading_digit_bias",
+              "rows": 833,
+              "detail": "leading-digit counts [180, 171, 137, 99, 55, 60, 47, 52, 32]; chi-square=43.8, p=6.26e-07 under Benford's law (alpha=0.0001)",
+              "sample": [
+                180,
+                171,
+                137,
+                99,
+                55,
+                60,
+                47,
+                52,
+                32
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 43.778516,
+              "p_value": 6.264864076501993e-07,
+              "counts": [
+                180,
+                171,
+                137,
+                99,
+                55,
+                60,
+                47,
+                52,
+                32
+              ]
+            }
+          ],
+          "signals": [
+            "supplement_numeric_anomalies",
+            "supplement_digit_bias"
+          ],
+          "notes": []
+        }
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41587-025-02725-6/MediaObjects/41587_2025_2725_MOESM8_ESM.xlsx",
+        "label": "Supplementary Table 6 (download XLSX )",
+        "filename": "41587_2025_2725_MOESM8_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "bbdf2d09c246e30330537d219a2a8471eb2fcc0ce715d1eb7e4811fdb4b20811",
+        "bytes": 9316,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Sheet1",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 3,
+              "numeric_findings": 0,
+              "protected": false
+            }
+          ],
+          "sheet_count": 1,
+          "formula_cells": 0,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 3,
+          "numeric_findings": [],
+          "signals": [],
+          "notes": []
+        }
+      }
+    ],
+    "signals": [
+      "supplement_numeric_anomalies",
+      "supplement_digit_bias"
+    ],
+    "notes": [
+      "PDFs, movies and other non-tabular supplements are not inspected."
+    ]
+  },
+  "signals": [
+    "supplement_digit_bias",
+    "supplement_numeric_anomalies"
+  ],
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

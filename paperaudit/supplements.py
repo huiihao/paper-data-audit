@@ -24,7 +24,7 @@ import zipfile
 from typing import Any
 
 from .http import BROWSER_UA, FetchError, HttpClient, PayloadTooLarge
-from .numeric import analyze_series
+from .numeric import MAX_REPEATED_BLOCKS, analyze_series, find_cross_column_blocks
 
 MAIN_NS = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
 REL_NS = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
@@ -196,6 +196,46 @@ def _cell_column(reference: str) -> str | None:
     return match.group(1) if match else None
 
 
+_SHEET_PREFIX_RE = re.compile(r"(?:'[^']+'|[A-Za-z_][A-Za-z0-9_.]*)!")
+_CELL_REFERENCE_RE = re.compile(
+    r"(?<![A-Za-z0-9_])(\$?[A-Z]{1,3}\$?[0-9]+)(?![A-Za-z0-9_])"
+)
+_FORMULA_TOKEN_RE = re.compile(
+    r"__REF__|[0-9]+(?:\.[0-9]+)?(?:[eE][+-]?[0-9]+)?|[+\-*/^()\s]"
+)
+
+
+def _simple_derived_formula(
+    formula: str, function_names: list[str]
+) -> dict[str, str] | None:
+    """Recognise a formula that simply derives one cell from one other cell.
+
+    Examples: ``A1``, ``B3=A1+0.3`` (stored as ``A1+0.3``), ``A1*2``,
+    ``(A1-1)/4``. Functions, ranges, strings and multiple references are
+    deliberately excluded: those are common in legitimate calculation sheets
+    and are already listed as ordinary formula residue.
+    """
+    text = (formula or "").strip()
+    if not text or function_names or '"' in text or ":" in text:
+        return None
+    cleaned = _SHEET_PREFIX_RE.sub("", text)
+    references = _CELL_REFERENCE_RE.findall(cleaned)
+    if len(references) != 1:
+        return None
+    masked = _CELL_REFERENCE_RE.sub("__REF__", cleaned).strip()
+    if "__REF__" not in masked:
+        return None
+    if "".join(_FORMULA_TOKEN_RE.findall(masked)) != masked:
+        return None
+    if masked == "__REF__":
+        kind = "direct_reference"
+    elif any(operator in masked for operator in "+-*/^"):
+        kind = "single_reference_arithmetic"
+    else:
+        return None
+    return {"source_cell": references[0].replace("$", ""), "kind": kind}
+
+
 def _hidden(value: str | None) -> bool:
     return (value or "").strip().lower() in ("1", "true", "on", "yes")
 
@@ -267,10 +307,12 @@ def inspect_xlsx(data: bytes) -> dict[str, Any]:
 
         formula_cells = 0
         rng_formula_cells = 0
+        derived_formula_cells = 0
         rng_functions: dict[str, int] = {}
         formula_functions: dict[str, int] = {}
         rng_samples: list[dict[str, Any]] = []
         formula_samples: list[dict[str, Any]] = []
+        derived_formula_samples: list[dict[str, Any]] = []
         hidden_rows_total = 0
         hidden_columns_total = 0
         hidden_sheets: list[str] = []
@@ -311,7 +353,8 @@ def inspect_xlsx(data: bytes) -> dict[str, Any]:
 
             sheet_formula_cells = 0
             sheet_rng_cells = 0
-            sheet_numeric_columns: dict[str, list[float]] = {}
+            sheet_derived_cells = 0
+            sheet_numeric_columns: dict[str, list[Any]] = {}
             numeric_cells_seen = 0
             for row in root.iter():
                 if _local(row.tag) != "row":
@@ -337,6 +380,11 @@ def inspect_xlsx(data: bytes) -> dict[str, Any]:
                                 {fn for fn in names_in_formula if fn in RNG_FUNCTIONS}
                             )
                             cached = (value_el.text or "").strip() if value_el is not None else ""
+                            derived = None
+                            if not rng_hits:
+                                derived = _simple_derived_formula(
+                                    formula_text, names_in_formula
+                                )
                             if rng_hits:
                                 sheet_rng_cells += 1
                                 for function in rng_hits:
@@ -352,15 +400,29 @@ def inspect_xlsx(data: bytes) -> dict[str, Any]:
                                             "cached_value": cached[:120],
                                         }
                                     )
-                            elif len(formula_samples) < 30:
-                                formula_samples.append(
-                                    {
-                                        "sheet": name,
-                                        "cell": reference,
-                                        "formula": formula_text[:300],
-                                        "cached_value": cached[:120],
-                                    }
-                                )
+                            else:
+                                if derived is not None:
+                                    sheet_derived_cells += 1
+                                    if len(derived_formula_samples) < 50:
+                                        derived_formula_samples.append(
+                                            {
+                                                "sheet": name,
+                                                "cell": reference,
+                                                "formula": formula_text[:300],
+                                                "cached_value": cached[:120],
+                                                "source_cell": derived["source_cell"],
+                                                "kind": derived["kind"],
+                                            }
+                                        )
+                                if len(formula_samples) < 30:
+                                    formula_samples.append(
+                                        {
+                                            "sheet": name,
+                                            "cell": reference,
+                                            "formula": formula_text[:300],
+                                            "cached_value": cached[:120],
+                                        }
+                                    )
                         continue
                     if cell.get("t") not in (None, "", "n") or value_el is None:
                         continue
@@ -375,11 +437,12 @@ def inspect_xlsx(data: bytes) -> dict[str, Any]:
                         continue
                     column = _cell_column(reference)
                     if column and numeric_cells_seen < MAX_NUMERIC_CELLS_PER_SHEET:
-                        sheet_numeric_columns.setdefault(column, []).append(number)
+                        sheet_numeric_columns.setdefault(column, []).append(value_text)
                         numeric_cells_seen += 1
 
             formula_cells += sheet_formula_cells
             rng_formula_cells += sheet_rng_cells
+            derived_formula_cells += sheet_derived_cells
             hidden_rows_total += hidden_rows
             hidden_columns_total += len(hidden_cols)
             sheet_findings = 0
@@ -397,12 +460,22 @@ def inspect_xlsx(data: bytes) -> dict[str, Any]:
                         }
                     )
                     sheet_findings += 1
+            remaining = max(0, MAX_NUMERIC_FINDINGS - len(numeric_findings))
+            if remaining and len(sheet_numeric_columns) >= 2:
+                cross_findings = find_cross_column_blocks(
+                    sheet_numeric_columns,
+                    max_findings=min(MAX_REPEATED_BLOCKS, remaining),
+                )
+                for finding in cross_findings:
+                    numeric_findings.append({"sheet": name, **finding})
+                    sheet_findings += 1
             sheet_summaries.append(
                 {
                     "name": name,
                     "state": state,
                     "formula_cells": sheet_formula_cells,
                     "rng_formula_cells": sheet_rng_cells,
+                    "derived_formula_cells": sheet_derived_cells,
                     "hidden_rows": hidden_rows,
                     "hidden_columns": len(hidden_cols),
                     "numeric_columns_checked": len(sheet_numeric_columns),
@@ -412,8 +485,11 @@ def inspect_xlsx(data: bytes) -> dict[str, Any]:
             )
 
         signals: list[str] = []
+        numeric_kinds = {str(item.get("kind")) for item in numeric_findings}
         if rng_formula_cells:
             signals.append("supplement_formula_rng")
+        if derived_formula_cells:
+            signals.append("supplement_formula_derived_values")
         if formula_cells:
             signals.append("supplement_formula_present")
         if hidden_sheets:
@@ -426,6 +502,10 @@ def inspect_xlsx(data: bytes) -> dict[str, Any]:
             signals.append("supplement_macro_enabled")
         if numeric_findings:
             signals.append("supplement_numeric_anomalies")
+        if "repeated_value_block" in numeric_kinds:
+            signals.append("supplement_repeated_value_blocks")
+        if numeric_kinds & {"terminal_digit_bias", "benford_leading_digit_bias"}:
+            signals.append("supplement_digit_bias")
 
         top_functions = sorted(
             formula_functions.items(), key=lambda item: (-item[1], item[0])
@@ -435,10 +515,12 @@ def inspect_xlsx(data: bytes) -> dict[str, Any]:
             "sheet_count": len(sheet_summaries),
             "formula_cells": formula_cells,
             "rng_formula_cells": rng_formula_cells,
+            "derived_formula_cells": derived_formula_cells,
             "rng_functions": dict(sorted(rng_functions.items())),
             "formula_functions": dict(top_functions),
             "rng_samples": rng_samples,
             "formula_samples": formula_samples,
+            "derived_formula_samples": derived_formula_samples,
             "hidden_sheets": hidden_sheets,
             "hidden_rows": hidden_rows_total,
             "hidden_columns": hidden_columns_total,
@@ -508,7 +590,7 @@ def inspect_csv(data: bytes, delimiter: str | None = None) -> dict[str, Any]:
     checked = 0
     for column_index in range(width):
         label = header[column_index] if column_index < len(header) else f"col_{column_index + 1}"
-        values: list[float] = []
+        values: list[Any] = []
         nonempty = 0
         for row in data_rows:
             if column_index >= len(row):
@@ -519,20 +601,26 @@ def inspect_csv(data: bytes, delimiter: str | None = None) -> dict[str, Any]:
             nonempty += 1
             number = _to_number(value)
             if number is not None:
-                values.append(number)
+                values.append(value.strip())
         if nonempty < 8 or len(values) < 8 or len(values) < nonempty * 0.8:
             continue
         checked += 1
         for finding in analyze_series(values):
             if len(findings) < MAX_NUMERIC_FINDINGS:
                 findings.append({"column": label, **finding})
+    numeric_kinds = {str(item.get("kind")) for item in findings}
+    signals = ["supplement_numeric_anomalies"] if findings else []
+    if "repeated_value_block" in numeric_kinds:
+        signals.append("supplement_repeated_value_blocks")
+    if numeric_kinds & {"terminal_digit_bias", "benford_leading_digit_bias"}:
+        signals.append("supplement_digit_bias")
     return {
         "rows": len(data_rows),
         "columns": width,
         "numeric_columns_checked": checked,
         "numeric_findings": findings,
         "notes": ["header row used"] if has_header else ["no header row detected"],
-        "signals": ["supplement_numeric_anomalies"] if findings else [],
+        "signals": signals,
     }
 
 

@@ -1,0 +1,1836 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-peilong-lu::https://openalex.org/W4394728465",
+  "researcher_id": "westlake-peilong-lu",
+  "researcher_name_en": "Peilong Lu",
+  "researcher_name_zh": "卢培龙",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-024-47163-1",
+  "openalex_work_id": "https://openalex.org/W4394728465",
+  "title": "Hydrophobic mismatch drives self-organization of designer proteins into synthetic membranes",
+  "journal": "Nature Communications",
+  "year": 2024,
+  "article_url": "https://www.nature.com/articles/s41467-024-47163-1",
+  "checked_at": "2026-12-24T02:47:26Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 3,
+    "figures_fetched": 3,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-47163-1/MediaObjects/41467_2024_47163_Fig1_HTML.png",
+        "filename": "41467_2024_47163_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "d4d8747c7ae1b3e5132b85091334e2cb9ee6f5d2eac28f9d4b8069f0e59c28cb",
+        "bytes": 765174,
+        "width": 1200,
+        "height": 1281,
+        "dhash": "c8c0ec9cdcc581a6",
+        "phash": "da5ae1a1c9b48ca3",
+        "detail_stddev": 58.668,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-47163-1/MediaObjects/41467_2024_47163_Fig2_HTML.png",
+        "filename": "41467_2024_47163_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "082d61c6ecc657f5426319150e9e1de0d23ccdbf45f25dd4ec5a4a7079bbb2fc",
+        "bytes": 542337,
+        "width": 1200,
+        "height": 704,
+        "dhash": "8a82268b0d1c98a3",
+        "phash": "b83c3169f4bce085",
+        "detail_stddev": 56.992,
+        "error": null
+      },
+      {
+        "label": "Fig. 3",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-47163-1/MediaObjects/41467_2024_47163_Fig3_HTML.png",
+        "filename": "41467_2024_47163_Fig3_HTML.png",
+        "status": "hashed",
+        "sha256": "97ad29615a48abc2339e4c5eac556bcb87e76d2473ada5beed3f1faabd13068b",
+        "bytes": 340611,
+        "width": 1200,
+        "height": 652,
+        "dhash": "844464eba88998ab",
+        "phash": "da0b8b4a94943db6",
+        "detail_stddev": 60.043,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "checked",
+    "files_found": 6,
+    "files_inspected": 1,
+    "files_skipped": 5,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-47163-1/MediaObjects/41467_2024_47163_MOESM1_ESM.pdf",
+        "label": "Supplementary Information (download PDF )",
+        "filename": "41467_2024_47163_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-47163-1/MediaObjects/41467_2024_47163_MOESM2_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "41467_2024_47163_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-47163-1/MediaObjects/41467_2024_47163_MOESM3_ESM.pdf",
+        "label": "Description of Additional Supplementary Files (download PDF )",
+        "filename": "41467_2024_47163_MOESM3_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-47163-1/MediaObjects/41467_2024_47163_MOESM4_ESM.mov",
+        "label": "Supplementary Movie 1 (download MOV )",
+        "filename": "41467_2024_47163_MOESM4_ESM.mov",
+        "kind": "mov",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-47163-1/MediaObjects/41467_2024_47163_MOESM5_ESM.pdf",
+        "label": "Peer Review File (download PDF )",
+        "filename": "41467_2024_47163_MOESM5_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-47163-1/MediaObjects/41467_2024_47163_MOESM6_ESM.xlsx",
+        "label": "Source Data (download XLSX )",
+        "filename": "41467_2024_47163_MOESM6_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "a106d57687a3595f08a22f7d7668b53651be3d4b1e27ec7890db4bb9d0e3e377",
+        "bytes": 4742402,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Figure 1",
+              "state": "visible",
+              "formula_cells": 9,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 30,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Supplementary Figure 1",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 12,
+              "numeric_findings": 1,
+              "protected": false
+            },
+            {
+              "name": "Supplementary Figure 2",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 84,
+              "numeric_findings": 17,
+              "protected": false
+            },
+            {
+              "name": "Supplementary Figure 4",
+              "state": "visible",
+              "formula_cells": 147,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 21,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Supplementary Figure 5",
+              "state": "visible",
+              "formula_cells": 112,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 29,
+              "numeric_findings": 1,
+              "protected": false
+            },
+            {
+              "name": "Supplementary Figure 6",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 9,
+              "numeric_findings": 1,
+              "protected": false
+            },
+            {
+              "name": "Supplementary Figure 7",
+              "state": "visible",
+              "formula_cells": 18,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 7,
+              "numeric_findings": 1,
+              "protected": false
+            },
+            {
+              "name": "Figure 2",
+              "state": "visible",
+              "formula_cells": 126,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 30,
+              "numeric_findings": 2,
+              "protected": false
+            },
+            {
+              "name": "Supplementary Figure 8",
+              "state": "visible",
+              "formula_cells": 39,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 8,
+              "numeric_findings": 3,
+              "protected": false
+            },
+            {
+              "name": "Supplementary Figure 10",
+              "state": "visible",
+              "formula_cells": 56,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 20,
+              "numeric_findings": 4,
+              "protected": false
+            },
+            {
+              "name": "Figure 3",
+              "state": "visible",
+              "formula_cells": 252,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 24,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 55,
+              "numeric_findings": 7,
+              "protected": false
+            },
+            {
+              "name": "Supplementary Figure 13",
+              "state": "visible",
+              "formula_cells": 291,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 20,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 19,
+              "numeric_findings": 3,
+              "protected": false
+            },
+            {
+              "name": "Supplementary Figure 14",
+              "state": "visible",
+              "formula_cells": 240,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 24,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 34,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Supplementary Figure 15",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 10,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Supplementary Figure 16",
+              "state": "visible",
+              "formula_cells": 6,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Supplementary Figure 17",
+              "state": "visible",
+              "formula_cells": 945,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 24,
+              "numeric_findings": 0,
+              "protected": false
+            }
+          ],
+          "sheet_count": 16,
+          "formula_cells": 2241,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 68,
+          "rng_functions": {},
+          "formula_functions": {
+            "AVERAGE": 56,
+            "SLOPE": 32,
+            "LN": 26,
+            "SQRT": 26,
+            "MAX": 3
+          },
+          "rng_samples": [],
+          "formula_samples": [
+            {
+              "sheet": "Figure 1",
+              "cell": "H7",
+              "formula": "H6-H5",
+              "cached_value": "1.1551885599999996"
+            },
+            {
+              "sheet": "Figure 1",
+              "cell": "I7",
+              "formula": "I6-I5",
+              "cached_value": "0.35804247999999994"
+            },
+            {
+              "sheet": "Figure 1",
+              "cell": "H13",
+              "formula": "H12-H11",
+              "cached_value": "0.98641346999999957"
+            },
+            {
+              "sheet": "Figure 1",
+              "cell": "I13",
+              "formula": "I12-I11",
+              "cached_value": "0.15322661999999987"
+            },
+            {
+              "sheet": "Figure 1",
+              "cell": "H19",
+              "formula": "H18-H17",
+              "cached_value": "-2.7051919999999896E-2"
+            },
+            {
+              "sheet": "Figure 1",
+              "cell": "I19",
+              "formula": "I18-I17",
+              "cached_value": "0.1846480399999999"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "C8",
+              "formula": "AVERAGE(C3:E3)",
+              "cached_value": "8126"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "F8",
+              "formula": "AVERAGE(F3:H3)",
+              "cached_value": "22747.333333333332"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "I8",
+              "formula": "AVERAGE(I3:K3)",
+              "cached_value": "17251"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "L8",
+              "formula": "AVERAGE(L3:N3)",
+              "cached_value": "23523"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "O8",
+              "formula": "AVERAGE(O3:Q3)",
+              "cached_value": "46778.666666666664"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "R8",
+              "formula": "AVERAGE(R3:T3)",
+              "cached_value": "31222.333333333332"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "U8",
+              "formula": "AVERAGE(U3:W3)",
+              "cached_value": "37682"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "C9",
+              "formula": "AVERAGE(C4:E4)",
+              "cached_value": "30757.333333333332"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "F9",
+              "formula": "AVERAGE(F4:H4)",
+              "cached_value": "47026.333333333336"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "I9",
+              "formula": "AVERAGE(I4:K4)",
+              "cached_value": "96250.666666666672"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "L9",
+              "formula": "AVERAGE(L4:N4)",
+              "cached_value": "91449"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "O9",
+              "formula": "AVERAGE(O4:Q4)",
+              "cached_value": "236996"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "R9",
+              "formula": "AVERAGE(R4:T4)",
+              "cached_value": "144725.33333333334"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "U9",
+              "formula": "AVERAGE(U4:W4)",
+              "cached_value": "69213.333333333328"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "C11",
+              "formula": "AVERAGE(C6:E6)",
+              "cached_value": "34434.333333333336"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "C12",
+              "formula": "MAX(C8:C11)",
+              "cached_value": "34434.333333333336"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "F12",
+              "formula": "MAX(F8:F11)",
+              "cached_value": "47026.333333333336"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "I12",
+              "formula": "MAX(I8:I11)",
+              "cached_value": "96250.666666666672"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "C16",
+              "formula": "C3/C$12",
+              "cached_value": "0.30327289623728254"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "D16",
+              "formula": "D3/D$12",
+              "cached_value": "0.13695633234271995"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "F16",
+              "formula": "F3/F$12",
+              "cached_value": "0.55118054423408158"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "G16",
+              "formula": "G3/G$12",
+              "cached_value": "0.44506978359642468"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "H16",
+              "formula": "H3/H$12",
+              "cached_value": "0.45489406644504143"
+            },
+            {
+              "sheet": "Supplementary Figure 4",
+              "cell": "I16",
+              "formula": "I3/I$12",
+              "cached_value": "0.23719316229844295"
+            }
+          ],
+          "derived_formula_samples": [
+            {
+              "sheet": "Figure 3",
+              "cell": "I24",
+              "formula": "I14",
+              "cached_value": "50 Å D",
+              "source_cell": "I14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "J24",
+              "formula": "J14",
+              "cached_value": "50 Å ND",
+              "source_cell": "J14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "K24",
+              "formula": "K14",
+              "cached_value": "20 Å D",
+              "source_cell": "K14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "L24",
+              "formula": "L14",
+              "cached_value": "20 Å ND",
+              "source_cell": "L14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "T24",
+              "formula": "T14",
+              "cached_value": "50 Å D",
+              "source_cell": "T14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "U24",
+              "formula": "U14",
+              "cached_value": "50 Å ND",
+              "source_cell": "U14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "V24",
+              "formula": "V14",
+              "cached_value": "20 Å D",
+              "source_cell": "V14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "W24",
+              "formula": "W14",
+              "cached_value": "20 Å ND",
+              "source_cell": "W14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "AD24",
+              "formula": "AD14",
+              "cached_value": "50 Å D",
+              "source_cell": "AD14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "AE24",
+              "formula": "AE14",
+              "cached_value": "50 Å ND",
+              "source_cell": "AE14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "AF24",
+              "formula": "AF14",
+              "cached_value": "20 Å D",
+              "source_cell": "AF14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "AG24",
+              "formula": "AG14",
+              "cached_value": "20 Å ND",
+              "source_cell": "AG14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "I34",
+              "formula": "I24",
+              "cached_value": "50 Å D",
+              "source_cell": "I24",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "J34",
+              "formula": "J24",
+              "cached_value": "50 Å ND",
+              "source_cell": "J24",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "T34",
+              "formula": "T24",
+              "cached_value": "50 Å D",
+              "source_cell": "T24",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "U34",
+              "formula": "U24",
+              "cached_value": "50 Å ND",
+              "source_cell": "U24",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "AD34",
+              "formula": "AD24",
+              "cached_value": "50 Å D",
+              "source_cell": "AD24",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "AE34",
+              "formula": "AE24",
+              "cached_value": "50 Å ND",
+              "source_cell": "AE24",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "I43",
+              "formula": "I34",
+              "cached_value": "50 Å D",
+              "source_cell": "I34",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "J43",
+              "formula": "K34",
+              "cached_value": "20 Å D",
+              "source_cell": "K34",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "T44",
+              "formula": "T34",
+              "cached_value": "50 Å D",
+              "source_cell": "T34",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "U44",
+              "formula": "V34",
+              "cached_value": "20 Å D",
+              "source_cell": "V34",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "AD44",
+              "formula": "AD34",
+              "cached_value": "50 Å D",
+              "source_cell": "AD34",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Figure 3",
+              "cell": "AE44",
+              "formula": "AF34",
+              "cached_value": "20 Å D",
+              "source_cell": "AF34",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "N24",
+              "formula": "N14",
+              "cached_value": "18:1 DOM",
+              "source_cell": "N14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "O24",
+              "formula": "O14",
+              "cached_value": "18:1 DOPC",
+              "source_cell": "O14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "P24",
+              "formula": "P14",
+              "cached_value": "16:0 DOM",
+              "source_cell": "P14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "Q24",
+              "formula": "Q14",
+              "cached_value": "16:0 DOPC",
+              "source_cell": "Q14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "Y24",
+              "formula": "Y14",
+              "cached_value": "18:1 DOM",
+              "source_cell": "Y14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "Z24",
+              "formula": "Z14",
+              "cached_value": "18:1 DOPC",
+              "source_cell": "Z14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "AA24",
+              "formula": "AA14",
+              "cached_value": "16:0 DOM",
+              "source_cell": "AA14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "AB24",
+              "formula": "AB14",
+              "cached_value": "16:0 DOPC",
+              "source_cell": "AB14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "C34",
+              "formula": "C24",
+              "cached_value": "18:1 DOM",
+              "source_cell": "C24",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "D34",
+              "formula": "D24",
+              "cached_value": "18:1 DOM",
+              "source_cell": "D24",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "N34",
+              "formula": "N24",
+              "cached_value": "18:1 DOM",
+              "source_cell": "N24",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "O34",
+              "formula": "O24",
+              "cached_value": "18:1 DOPC",
+              "source_cell": "O24",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "Y34",
+              "formula": "Y24",
+              "cached_value": "18:1 DOM",
+              "source_cell": "Y24",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "Z34",
+              "formula": "Z24",
+              "cached_value": "18:1 DOPC",
+              "source_cell": "Z24",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "C44",
+              "formula": "C14",
+              "cached_value": "18:1 DOM",
+              "source_cell": "C14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "D44",
+              "formula": "E14",
+              "cached_value": "16:0 DOM",
+              "source_cell": "E14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "N44",
+              "formula": "N14",
+              "cached_value": "18:1 DOM",
+              "source_cell": "N14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "O44",
+              "formula": "P14",
+              "cached_value": "16:0 DOM",
+              "source_cell": "P14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "Y44",
+              "formula": "Y14",
+              "cached_value": "18:1 DOM",
+              "source_cell": "Y14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "cell": "Z44",
+              "formula": "AA14",
+              "cached_value": "16:0 DOM",
+              "source_cell": "AA14",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 14",
+              "cell": "K26",
+              "formula": "K15",
+              "cached_value": "40 Å D",
+              "source_cell": "K15",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 14",
+              "cell": "L26",
+              "formula": "L15",
+              "cached_value": "40 Å ND",
+              "source_cell": "L15",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 14",
+              "cell": "M26",
+              "formula": "M15",
+              "cached_value": "24 Å D",
+              "source_cell": "M15",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 14",
+              "cell": "N26",
+              "formula": "N15",
+              "cached_value": "24 Å ND",
+              "source_cell": "N15",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 14",
+              "cell": "V26",
+              "formula": "V15",
+              "cached_value": "40 Å D",
+              "source_cell": "V15",
+              "kind": "direct_reference"
+            },
+            {
+              "sheet": "Supplementary Figure 14",
+              "cell": "W26",
+              "formula": "W15",
+              "cached_value": "40 Å ND",
+              "source_cell": "W15",
+              "kind": "direct_reference"
+            }
+          ],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 396,
+          "numeric_findings": [
+            {
+              "sheet": "Supplementary Figure 1",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "C",
+                "I"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 7,
+              "rows": 7,
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "detail": "block of 7 consecutive values appears in columns C (rows 1-7) and I (rows 1-7)"
+            },
+            {
+              "sheet": "Supplementary Figure 2",
+              "column": "AG",
+              "kind": "arithmetic_sequence",
+              "rows": 36,
+              "detail": "consecutive difference is approximately 1.0",
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 2",
+              "column": "AV",
+              "kind": "arithmetic_sequence",
+              "rows": 36,
+              "detail": "consecutive difference is approximately 1.0",
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 2",
+              "column": "BK",
+              "kind": "arithmetic_sequence",
+              "rows": 36,
+              "detail": "consecutive difference is approximately 1.0",
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 2",
+              "column": "BM",
+              "kind": "repeated_value_block",
+              "rows": 36,
+              "detail": "block of 12 consecutive values repeats at positions 13-24 and 25-36 (numeric series order)",
+              "sample": [
+                19408,
+                25000,
+                6783,
+                21106,
+                28470,
+                35653,
+                57116,
+                42969
+              ],
+              "block_length": 12,
+              "positions": [
+                13,
+                25
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 2",
+              "column": "BP",
+              "kind": "repeated_value_block",
+              "rows": 36,
+              "detail": "block of 12 consecutive values repeats at positions 13-24 and 25-36 (numeric series order)",
+              "sample": [
+                284543,
+                135986,
+                114514,
+                92641,
+                84537,
+                42969,
+                71838,
+                35786
+              ],
+              "block_length": 12,
+              "positions": [
+                13,
+                25
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 2",
+              "column": "BS",
+              "kind": "repeated_value_block",
+              "rows": 36,
+              "detail": "block of 12 consecutive values repeats at positions 13-24 and 25-36 (numeric series order)",
+              "sample": [
+                183586,
+                128115,
+                135986,
+                50069,
+                64414,
+                38299,
+                21418,
+                64255
+              ],
+              "block_length": 12,
+              "positions": [
+                13,
+                25
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 2",
+              "column": "BV",
+              "kind": "repeated_value_block",
+              "rows": 36,
+              "detail": "block of 12 consecutive values repeats at positions 13-24 and 25-36 (numeric series order)",
+              "sample": [
+                327608,
+                221986,
+                121521,
+                85621,
+                61156,
+                35808,
+                100138,
+                21392
+              ],
+              "block_length": 12,
+              "positions": [
+                13,
+                25
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 2",
+              "column": "BZ",
+              "kind": "arithmetic_sequence",
+              "rows": 36,
+              "detail": "consecutive difference is approximately 1.0",
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 2",
+              "column": "C",
+              "kind": "arithmetic_sequence",
+              "rows": 19,
+              "detail": "consecutive difference is approximately 10.0",
+              "sample": [
+                0,
+                10,
+                20,
+                30,
+                40,
+                50,
+                60,
+                70
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 2",
+              "column": "CB",
+              "kind": "repeated_value_block",
+              "rows": 36,
+              "detail": "block of 12 consecutive values repeats at positions 13-24 and 25-36 (numeric series order)",
+              "sample": [
+                10913,
+                10735,
+                10115,
+                13642,
+                12152,
+                11176,
+                14084,
+                11706
+              ],
+              "block_length": 12,
+              "positions": [
+                13,
+                25
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 2",
+              "column": "CE",
+              "kind": "repeated_value_block",
+              "rows": 36,
+              "detail": "block of 12 consecutive values repeats at positions 13-24 and 25-36 (numeric series order)",
+              "sample": [
+                17551,
+                12876,
+                11419,
+                14055,
+                15408,
+                12669,
+                15477,
+                14519
+              ],
+              "block_length": 12,
+              "positions": [
+                13,
+                25
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 2",
+              "column": "CH",
+              "kind": "repeated_value_block",
+              "rows": 36,
+              "detail": "block of 12 consecutive values repeats at positions 13-24 and 25-36 (numeric series order)",
+              "sample": [
+                14264,
+                12175,
+                11678,
+                10925,
+                15102,
+                12656,
+                16524,
+                15032
+              ],
+              "block_length": 12,
+              "positions": [
+                13,
+                25
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 2",
+              "column": "CK",
+              "kind": "repeated_value_block",
+              "rows": 36,
+              "detail": "block of 12 consecutive values repeats at positions 13-24 and 25-36 (numeric series order)",
+              "sample": [
+                14697,
+                13566,
+                13121,
+                10995,
+                11850,
+                15553,
+                16322,
+                11132
+              ],
+              "block_length": 12,
+              "positions": [
+                13,
+                25
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 2",
+              "column": "R",
+              "kind": "arithmetic_sequence",
+              "rows": 19,
+              "detail": "consecutive difference is approximately 10.0",
+              "sample": [
+                0,
+                10,
+                20,
+                30,
+                40,
+                50,
+                60,
+                70
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 2",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "AG",
+                "AV"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 36,
+              "rows": 36,
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "detail": "block of 36 consecutive values appears in columns AG (rows 1-36) and AV (rows 1-36)"
+            },
+            {
+              "sheet": "Supplementary Figure 2",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "BK",
+                "BZ"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 36,
+              "rows": 36,
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "detail": "block of 36 consecutive values appears in columns BK (rows 1-36) and BZ (rows 1-36)"
+            },
+            {
+              "sheet": "Supplementary Figure 2",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "C",
+                "R"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 19,
+              "rows": 19,
+              "sample": [
+                0,
+                10,
+                20,
+                30,
+                40,
+                50,
+                60,
+                70
+              ],
+              "detail": "block of 19 consecutive values appears in columns C (rows 1-19) and R (rows 1-19)"
+            },
+            {
+              "sheet": "Supplementary Figure 5",
+              "column": "B",
+              "kind": "arithmetic_sequence",
+              "rows": 15,
+              "detail": "consecutive difference is approximately 1.0",
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 6",
+              "column": "B",
+              "kind": "arithmetic_sequence",
+              "rows": 19,
+              "detail": "consecutive difference is approximately 10.0",
+              "sample": [
+                0,
+                10,
+                20,
+                30,
+                40,
+                50,
+                60,
+                70
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 7",
+              "column": "B",
+              "kind": "arithmetic_sequence",
+              "rows": 12,
+              "detail": "consecutive difference is approximately 1.0",
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "sheet": "Figure 2",
+              "column": "M",
+              "kind": "arithmetic_sequence",
+              "rows": 13,
+              "detail": "consecutive difference is approximately 1.0",
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "sheet": "Figure 2",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "C",
+                "M"
+              ],
+              "positions": [
+                6,
+                1
+              ],
+              "block_length": 13,
+              "rows": 13,
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "detail": "block of 13 consecutive values appears in columns C (rows 6-18) and M (rows 1-13)"
+            },
+            {
+              "sheet": "Supplementary Figure 8",
+              "column": "C",
+              "kind": "arithmetic_sequence",
+              "rows": 13,
+              "detail": "consecutive difference is approximately 10.0",
+              "sample": [
+                0,
+                10,
+                20,
+                30,
+                40,
+                50,
+                60,
+                70
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 8",
+              "column": "J",
+              "kind": "repeated_value_block",
+              "rows": 26,
+              "detail": "block of 13 consecutive values repeats at positions 1-13 and 14-26 (numeric series order)",
+              "sample": [
+                0,
+                10,
+                20,
+                30,
+                40,
+                50,
+                60,
+                70
+              ],
+              "block_length": 13,
+              "positions": [
+                1,
+                14
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 8",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "C",
+                "J"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 13,
+              "rows": 13,
+              "sample": [
+                0,
+                10,
+                20,
+                30,
+                40,
+                50,
+                60,
+                70
+              ],
+              "detail": "block of 13 consecutive values appears in columns C (rows 1-13) and J (rows 1-13)"
+            },
+            {
+              "sheet": "Supplementary Figure 10",
+              "column": "B",
+              "kind": "repeated_value_block",
+              "rows": 32,
+              "detail": "block of 15 consecutive values repeats at positions 1-15 and 16-30 (numeric series order)",
+              "sample": [
+                17.8,
+                18.4,
+                18,
+                21.7,
+                21.6,
+                21.2,
+                21.2,
+                21.2
+              ],
+              "block_length": 15,
+              "positions": [
+                1,
+                16
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 10",
+              "column": "C",
+              "kind": "repeated_value_block",
+              "rows": 32,
+              "detail": "block of 15 consecutive values repeats at positions 1-15 and 16-30 (numeric series order)",
+              "sample": [
+                22.4,
+                23,
+                23,
+                27.3,
+                26.6,
+                26.1,
+                26.1,
+                26.3
+              ],
+              "block_length": 15,
+              "positions": [
+                1,
+                16
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 10",
+              "column": "F",
+              "kind": "repeated_value_block",
+              "rows": 32,
+              "detail": "block of 15 consecutive values repeats at positions 1-15 and 16-30 (numeric series order)",
+              "sample": [
+                93.3,
+                91.6,
+                88.3,
+                128,
+                116,
+                121,
+                122,
+                126
+              ],
+              "block_length": 15,
+              "positions": [
+                1,
+                16
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 10",
+              "column": "G",
+              "kind": "repeated_value_block",
+              "rows": 32,
+              "detail": "block of 15 consecutive values repeats at positions 1-15 and 16-30 (numeric series order)",
+              "sample": [
+                197,
+                197,
+                208,
+                287,
+                267,
+                259,
+                254,
+                258
+              ],
+              "block_length": 15,
+              "positions": [
+                1,
+                16
+              ]
+            },
+            {
+              "sheet": "Figure 3",
+              "column": "AC",
+              "kind": "repeated_value_block",
+              "rows": 28,
+              "detail": "block of 14 consecutive values repeats at positions 1-14 and 15-28 (numeric series order)",
+              "sample": [
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                25
+              ],
+              "block_length": 14,
+              "positions": [
+                1,
+                15
+              ]
+            },
+            {
+              "sheet": "Figure 3",
+              "column": "BC",
+              "kind": "arithmetic_sequence",
+              "rows": 10,
+              "detail": "consecutive difference is approximately 3.0",
+              "sample": [
+                0,
+                3,
+                6,
+                9,
+                12,
+                15,
+                18,
+                21
+              ]
+            },
+            {
+              "sheet": "Figure 3",
+              "column": "H",
+              "kind": "repeated_value_block",
+              "rows": 35,
+              "detail": "block of 14 consecutive values repeats at positions 8-21 and 22-35 (numeric series order)",
+              "sample": [
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                25
+              ],
+              "block_length": 14,
+              "positions": [
+                8,
+                22
+              ]
+            },
+            {
+              "sheet": "Figure 3",
+              "column": "S",
+              "kind": "repeated_value_block",
+              "rows": 28,
+              "detail": "block of 14 consecutive values repeats at positions 1-14 and 15-28 (numeric series order)",
+              "sample": [
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                25
+              ],
+              "block_length": 14,
+              "positions": [
+                1,
+                15
+              ]
+            },
+            {
+              "sheet": "Figure 3",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "AC",
+                "H"
+              ],
+              "positions": [
+                1,
+                8
+              ],
+              "block_length": 28,
+              "rows": 28,
+              "sample": [
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                25
+              ],
+              "detail": "block of 28 consecutive values appears in columns AC (rows 1-28) and H (rows 8-35)"
+            },
+            {
+              "sheet": "Figure 3",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "AO",
+                "H"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 7,
+              "rows": 7,
+              "sample": [
+                20,
+                28,
+                31.5,
+                36,
+                39,
+                42.5,
+                47
+              ],
+              "detail": "block of 7 consecutive values appears in columns AO (rows 1-7) and H (rows 1-7)"
+            },
+            {
+              "sheet": "Figure 3",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "AP",
+                "I"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 7,
+              "rows": 7,
+              "sample": [
+                1.618304981,
+                1.384148069,
+                1.317781113,
+                1.283847208,
+                1.282075893,
+                1.277553161,
+                1.283485967
+              ],
+              "detail": "block of 7 consecutive values appears in columns AP (rows 1-7) and I (rows 1-7)"
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "column": "B",
+              "kind": "repeated_value_block",
+              "rows": 35,
+              "detail": "block of 14 consecutive values repeats at positions 1-14 and 22-35 (numeric series order)",
+              "sample": [
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                25
+              ],
+              "block_length": 14,
+              "positions": [
+                1,
+                22
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "column": "M",
+              "kind": "repeated_value_block",
+              "rows": 28,
+              "detail": "block of 14 consecutive values repeats at positions 1-14 and 15-28 (numeric series order)",
+              "sample": [
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                25
+              ],
+              "block_length": 14,
+              "positions": [
+                1,
+                15
+              ]
+            },
+            {
+              "sheet": "Supplementary Figure 13",
+              "column": "X",
+              "kind": "repeated_value_block",
+              "rows": 28,
+              "detail": "block of 14 consecutive values repeats at positions 1-14 and 15-28 (numeric series order)",
+              "sample": [
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                25
+              ],
+              "block_length": 14,
+              "positions": [
+                1,
+                15
+              ]
+            }
+          ],
+          "signals": [
+            "supplement_formula_derived_values",
+            "supplement_formula_present",
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
+          ],
+          "notes": []
+        }
+      }
+    ],
+    "signals": [
+      "supplement_formula_derived_values",
+      "supplement_formula_present",
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks"
+    ],
+    "notes": [
+      "PDFs, movies and other non-tabular supplements are not inspected."
+    ]
+  },
+  "signals": [
+    "supplement_formula_derived_values",
+    "supplement_formula_present",
+    "supplement_numeric_anomalies",
+    "supplement_repeated_value_blocks"
+  ],
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

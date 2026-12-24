@@ -1,27 +1,105 @@
 {
   "schema_version": "1.0",
   "institution_id": "westlake-university",
-  "generated_at": "2026-12-23T10:48:51Z",
+  "generated_at": "2026-12-24T03:55:46Z",
   "generator": "paper-data-audit forensics",
   "coverage": {
-    "papers_scanned": 20,
-    "papers_in_scope": 312,
-    "complete": false,
+    "papers_scanned": 268,
+    "papers_in_scope": 268,
+    "complete": true,
     "scanned_by_researcher": {
-      "westlake-anping-zeng": 6,
+      "westlake-anping-zeng": 7,
       "westlake-bing-zhang": 1,
       "westlake-bo-li": 2,
       "westlake-bobo-dang": 4,
-      "westlake-dan-ma": 2,
-      "westlake-danyang-he": 1,
-      "westlake-duanqing-pei": 3,
-      "westlake-enzhi-shen": 1
+      "westlake-changliang-liu": 2,
+      "westlake-dan-ma": 5,
+      "westlake-dan-yang": 1,
+      "westlake-danyang-he": 2,
+      "westlake-duanqing-pei": 21,
+      "westlake-enzhi-shen": 5,
+      "westlake-fangzhou-xiao": 1,
+      "westlake-feng-ju": 7,
+      "westlake-heping-xu": 4,
+      "westlake-hongtao-yu": 4,
+      "westlake-hongyun-tang": 2,
+      "westlake-huaimin-wang": 6,
+      "westlake-jian-yang": 30,
+      "westlake-jianjun-cheng": 3,
+      "westlake-jianyang-zeng": 6,
+      "westlake-jiemin-jia": 6,
+      "westlake-jijie-chai": 8,
+      "westlake-jing-huang": 11,
+      "westlake-jingwei-xu": 2,
+      "westlake-jusheng-zheng": 10,
+      "westlake-kai-lei": 1,
+      "westlake-kai-zhang": 2,
+      "westlake-kunliang-guan": 4,
+      "westlake-lianfeng-wu": 4,
+      "westlake-liang-tao": 12,
+      "westlake-lingjuan-he": 5,
+      "westlake-longxing-cao": 5,
+      "westlake-mingqi-xie": 7,
+      "westlake-peiguo-yang": 6,
+      "westlake-peilong-lu": 11,
+      "westlake-poyi-ho": 2,
+      "westlake-qi-hu": 7,
+      "westlake-qi-xie": 4,
+      "westlake-qiang-zhou": 11,
+      "westlake-shang-cai": 4,
+      "westlake-shouwen-wang": 3,
+      "westlake-tian-xu": 5,
+      "westlake-tiannan-guo": 31,
+      "westlake-xiangdong-fu": 1,
+      "westlake-xiangjun-chen": 1,
+      "westlake-xianjue-ma": 2,
+      "westlake-xiaobo-li": 4,
+      "westlake-xiaofei-gao": 6,
+      "westlake-xiaomin-jiang": 1,
+      "westlake-xiaoyun-dai": 1,
+      "westlake-xin-jin": 2,
+      "westlake-xin-zhang": 8,
+      "westlake-xing-chang": 7,
+      "westlake-xudong-wu": 5
     }
   },
-  "status_note": "Machine triage signals only; not a finding of misconduct. Based on 20 of 312 non-review target papers scanned; incomplete coverage is not evidence of clean or problematic data. Human review with an evidence bundle is required before any public watchlist entry.",
+  "status_note": "Machine triage signals only; not a finding of misconduct. Based on 268 of 268 unique non-review target papers scanned (312 researcher-paper assignments); incomplete coverage is not evidence of clean or problematic data. Human review with an evidence bundle is required before any public watchlist entry.",
   "method": {
     "image_hash": "SHA-256 exact; pHash/dHash near-duplicate triage",
     "supplement_checks": "XLSX/XLSM formulas, hidden sheets/rows/columns, external links, macros and numeric structure"
   },
-  "entries": []
+  "entries": [
+    {
+      "researcher_id": "westlake-jian-yang",
+      "name_en": "Jian Yang",
+      "name_zh": "杨剑",
+      "status": "machine_signal_review",
+      "review_priority": "medium",
+      "papers_checked": 30,
+      "papers_flagged": 1,
+      "signals": {
+        "image_near_duplicate_within_paper": 1,
+        "supplement_digit_bias": 1,
+        "supplement_numeric_anomalies": 1,
+        "supplement_repeated_value_blocks": 1
+      },
+      "papers": [
+        {
+          "forensics_id": "westlake-jian-yang::https://openalex.org/W3210382439",
+          "doi": "10.1038/s41588-021-00954-4",
+          "title": "A generalized linear mixed model association tool for biobank-scale data",
+          "journal": "Nature Genetics",
+          "year": 2021,
+          "review_priority": "medium",
+          "signals": [
+            "image_near_duplicate_within_paper",
+            "supplement_digit_bias",
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
+          ],
+          "forensics_file": "data/forensics/westlake-university/westlake-jian-yang/10-1038-s41588-021-00954-4.json"
+        }
+      ]
+    }
+  ]
 }

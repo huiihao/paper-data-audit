@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-jian-yang::https://openalex.org/W3187545772",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41586-021-03765-z",
+  "openalex_work_id": "https://openalex.org/W3187545772",
+  "title": "Phantom epistasis between unlinked loci",
+  "journal": "Nature",
+  "year": 2021,
+  "article_url": "https://www.nature.com/articles/s41586-021-03765-z",
+  "checked_at": "2026-12-24T02:47:19Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "no_figures",
+    "figures_found": 0,
+    "figures_fetched": 0,
+    "figures_failed": 0,
+    "figures": [],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "no_inspectable_files",
+    "files_found": 2,
+    "files_inspected": 0,
+    "files_skipped": 2,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-021-03765-z/MediaObjects/41586_2021_3765_MOESM1_ESM.docx",
+        "label": "Supplementary Information (download DOCX )",
+        "filename": "41586_2021_3765_MOESM1_ESM.docx",
+        "kind": "docx",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-021-03765-z/MediaObjects/41586_2021_3765_MOESM2_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "41586_2021_3765_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      }
+    ],
+    "signals": [],
+    "notes": []
+  },
+  "signals": [],
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

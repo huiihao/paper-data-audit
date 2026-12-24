@@ -1,0 +1,502 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-jijie-chai::https://openalex.org/W4385828767",
+  "researcher_id": "westlake-jijie-chai",
+  "researcher_name_en": "Ji-Jie Chai",
+  "researcher_name_zh": "柴继杰",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-023-40447-y",
+  "openalex_work_id": "https://openalex.org/W4385828767",
+  "title": "Structural basis for negative regulation of the Escherichia coli maltose system",
+  "journal": "Nature Communications",
+  "year": 2023,
+  "article_url": "https://www.nature.com/articles/s41467-023-40447-y",
+  "checked_at": "2026-12-24T03:08:17Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 6,
+    "figures_fetched": 6,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-023-40447-y/MediaObjects/41467_2023_40447_Fig1_HTML.png",
+        "filename": "41467_2023_40447_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "fdabce0c8faecf24322d0ddf8c2248f047c226a42194eabb4e503ca4e36ac4b0",
+        "bytes": 711634,
+        "width": 1200,
+        "height": 1340,
+        "dhash": "9e4acedadadadac5",
+        "phash": "a6d4990be8999966",
+        "detail_stddev": 54.327,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-023-40447-y/MediaObjects/41467_2023_40447_Fig2_HTML.png",
+        "filename": "41467_2023_40447_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "97b7cb8ca561a098472adb8229ac2f6cf5499a296e53350797b592f19c67a917",
+        "bytes": 675964,
+        "width": 1200,
+        "height": 1180,
+        "dhash": "8b9898888a88888e",
+        "phash": "de62c01fa1e11f1c",
+        "detail_stddev": 60.747,
+        "error": null
+      },
+      {
+        "label": "Fig. 3",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-023-40447-y/MediaObjects/41467_2023_40447_Fig3_HTML.png",
+        "filename": "41467_2023_40447_Fig3_HTML.png",
+        "status": "hashed",
+        "sha256": "99c1ab8769a83e251f8987ad416f85a8691eb9160359e48f45be80c6e3f0a054",
+        "bytes": 898051,
+        "width": 1200,
+        "height": 1492,
+        "dhash": "939294843c6e4cac",
+        "phash": "cbb3494bb64ce08c",
+        "detail_stddev": 52.23,
+        "error": null
+      },
+      {
+        "label": "Fig. 4",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-023-40447-y/MediaObjects/41467_2023_40447_Fig4_HTML.png",
+        "filename": "41467_2023_40447_Fig4_HTML.png",
+        "status": "hashed",
+        "sha256": "3d8ba250d2002114fb2590cc9a28fccc0ec0e63de8a5303a92b9d9f7ba470290",
+        "bytes": 963848,
+        "width": 1200,
+        "height": 2174,
+        "dhash": "e1cab01c08a894d0",
+        "phash": "b9c7c631a089c71d",
+        "detail_stddev": 52.237,
+        "error": null
+      },
+      {
+        "label": "Fig. 5",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-023-40447-y/MediaObjects/41467_2023_40447_Fig5_HTML.png",
+        "filename": "41467_2023_40447_Fig5_HTML.png",
+        "status": "hashed",
+        "sha256": "99ecdb7bc5c5b1d5866d966c31c3a44273a9326913b67856fca4bf45678b27ef",
+        "bytes": 562419,
+        "width": 1200,
+        "height": 1663,
+        "dhash": "a99c8682186725e5",
+        "phash": "d83a0e87eb4bc2a4",
+        "detail_stddev": 44.462,
+        "error": null
+      },
+      {
+        "label": "Fig. 6",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-023-40447-y/MediaObjects/41467_2023_40447_Fig6_HTML.png",
+        "filename": "41467_2023_40447_Fig6_HTML.png",
+        "status": "hashed",
+        "sha256": "974127c5e354b3663dab7eb9ea2fae04f1a44513c8190904b2be1949032a321d",
+        "bytes": 291676,
+        "width": 1200,
+        "height": 1159,
+        "dhash": "48409391b9913a4a",
+        "phash": "830707f8f89f0752",
+        "detail_stddev": 54.606,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "checked",
+    "files_found": 4,
+    "files_inspected": 1,
+    "files_skipped": 3,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-40447-y/MediaObjects/41467_2023_40447_MOESM1_ESM.pdf",
+        "label": "Supplementary Information (download PDF )",
+        "filename": "41467_2023_40447_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-40447-y/MediaObjects/41467_2023_40447_MOESM2_ESM.pdf",
+        "label": "Peer Review File (download PDF )",
+        "filename": "41467_2023_40447_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-40447-y/MediaObjects/41467_2023_40447_MOESM3_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "41467_2023_40447_MOESM3_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-40447-y/MediaObjects/41467_2023_40447_MOESM4_ESM.xlsx",
+        "label": "Source data (download XLSX )",
+        "filename": "41467_2023_40447_MOESM4_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "7eaef92d826c7f6cf822f37df49d5682cdcb7c4cdad171e442fffd80c89ab057",
+        "bytes": 1541771,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Fig. 1a",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig. 2b-c",
+              "state": "visible",
+              "formula_cells": 12,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 1,
+              "protected": false
+            },
+            {
+              "name": "Fig. 3d",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig. 4b-c",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 14,
+              "numeric_findings": 2,
+              "protected": false
+            },
+            {
+              "name": "Fig. 5a-c",
+              "state": "visible",
+              "formula_cells": 6,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 12,
+              "numeric_findings": 1,
+              "protected": false
+            },
+            {
+              "name": "Supplementary Fig. 6",
+              "state": "visible",
+              "formula_cells": 6,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Supplementary Fig. 8",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Supplementary Fig. 10b",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 1,
+              "protected": false
+            }
+          ],
+          "sheet_count": 8,
+          "formula_cells": 24,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {
+            "AVERAGE": 6,
+            "STDEV.P": 6,
+            "T.TEST": 4
+          },
+          "rng_samples": [],
+          "formula_samples": [
+            {
+              "sheet": "Fig. 2b-c",
+              "cell": "U3",
+              "formula": "_xlfn.T.TEST(O3:Q3, O8:Q8, 2, 1)",
+              "cached_value": "7.5612198383986169E-4"
+            },
+            {
+              "sheet": "Fig. 2b-c",
+              "cell": "U4",
+              "formula": "_xlfn.T.TEST(O4:Q4, O9:Q9, 2, 1)",
+              "cached_value": "0.29006481982287191"
+            },
+            {
+              "sheet": "Fig. 2b-c",
+              "cell": "U5",
+              "formula": "_xlfn.T.TEST(O5:Q5, O10:Q10, 2, 1)",
+              "cached_value": "1.6533065304177055E-2"
+            },
+            {
+              "sheet": "Fig. 2b-c",
+              "cell": "U6",
+              "formula": "_xlfn.T.TEST(O6:Q6, O11:Q11, 2, 1)",
+              "cached_value": "6.323709865193694E-2"
+            },
+            {
+              "sheet": "Fig. 2b-c",
+              "cell": "S8",
+              "formula": "AVERAGE(O8:Q8)",
+              "cached_value": "226.67307434544446"
+            },
+            {
+              "sheet": "Fig. 2b-c",
+              "cell": "T8",
+              "formula": "_xlfn.STDEV.P(O8:Q8)",
+              "cached_value": "4.8236490797262705"
+            },
+            {
+              "sheet": "Fig. 2b-c",
+              "cell": "S9",
+              "formula": "AVERAGE(O9:Q9)",
+              "cached_value": "229.98258738630082"
+            },
+            {
+              "sheet": "Fig. 2b-c",
+              "cell": "T9",
+              "formula": "_xlfn.STDEV.P(O9:Q9)",
+              "cached_value": "3.6539124128299938"
+            },
+            {
+              "sheet": "Fig. 5a-c",
+              "cell": "G28",
+              "formula": "AVERAGE(C28:E28)",
+              "cached_value": "1"
+            },
+            {
+              "sheet": "Fig. 5a-c",
+              "cell": "H28",
+              "formula": "_xlfn.STDEV.P(C28:E28)",
+              "cached_value": "0"
+            },
+            {
+              "sheet": "Fig. 5a-c",
+              "cell": "G29",
+              "formula": "AVERAGE(C29:E29)",
+              "cached_value": "4.3333333333333335E-2"
+            },
+            {
+              "sheet": "Fig. 5a-c",
+              "cell": "H29",
+              "formula": "_xlfn.STDEV.P(C29:E29)",
+              "cached_value": "2.4944382578492953E-2"
+            },
+            {
+              "sheet": "Supplementary Fig. 6",
+              "cell": "K4",
+              "formula": "AVERAGE(H4:J4)",
+              "cached_value": "447.22222222222217"
+            },
+            {
+              "sheet": "Supplementary Fig. 6",
+              "cell": "M4",
+              "formula": "_xlfn.STDEV.P(H4:J4)",
+              "cached_value": "23.905033304389054"
+            },
+            {
+              "sheet": "Supplementary Fig. 6",
+              "cell": "K5",
+              "formula": "AVERAGE(H5:J5)",
+              "cached_value": "10.332222222222223"
+            },
+            {
+              "sheet": "Supplementary Fig. 6",
+              "cell": "M5",
+              "formula": "_xlfn.STDEV.P(H5:J5)",
+              "cached_value": "0.83941043390180126"
+            }
+          ],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 42,
+          "numeric_findings": [
+            {
+              "sheet": "Fig. 2b-c",
+              "column": "R",
+              "kind": "constant",
+              "rows": 8,
+              "detail": "all numeric values are equal",
+              "sample": [
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3
+              ]
+            },
+            {
+              "sheet": "Fig. 4b-c",
+              "column": "F",
+              "kind": "constant",
+              "rows": 14,
+              "detail": "all numeric values are equal",
+              "sample": [
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3
+              ]
+            },
+            {
+              "sheet": "Fig. 4b-c",
+              "column": "O",
+              "kind": "constant",
+              "rows": 12,
+              "detail": "all numeric values are equal",
+              "sample": [
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3
+              ]
+            },
+            {
+              "sheet": "Fig. 5a-c",
+              "column": "F",
+              "kind": "constant",
+              "rows": 8,
+              "detail": "all numeric values are equal",
+              "sample": [
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3
+              ]
+            },
+            {
+              "sheet": "Supplementary Fig. 10b",
+              "column": "R",
+              "kind": "constant",
+              "rows": 16,
+              "detail": "all numeric values are equal",
+              "sample": [
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3
+              ]
+            }
+          ],
+          "signals": [
+            "supplement_formula_present",
+            "supplement_numeric_anomalies"
+          ],
+          "notes": []
+        }
+      }
+    ],
+    "signals": [
+      "supplement_formula_present",
+      "supplement_numeric_anomalies"
+    ],
+    "notes": [
+      "PDFs, movies and other non-tabular supplements are not inspected."
+    ]
+  },
+  "signals": [
+    "supplement_formula_present",
+    "supplement_numeric_anomalies"
+  ],
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

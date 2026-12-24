@@ -1,0 +1,988 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-jiemin-jia::https://openalex.org/W4392849456",
+  "researcher_id": "westlake-jiemin-jia",
+  "researcher_name_en": "Jie-Min Jia",
+  "researcher_name_zh": "贾洁敏",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s42003-024-06010-1",
+  "openalex_work_id": "https://openalex.org/W4392849456",
+  "title": "Ca2+ oscillation in vascular smooth muscle cells control myogenic spontaneous vasomotion and counteract post-ischemic no-reflow",
+  "journal": "Communications Biology",
+  "year": 2024,
+  "article_url": "https://www.nature.com/articles/s42003-024-06010-1",
+  "checked_at": "2026-12-24T03:39:32Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 8,
+    "figures_fetched": 8,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42003-024-06010-1/MediaObjects/42003_2024_6010_Fig1_HTML.png",
+        "filename": "42003_2024_6010_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "42029e72fb9830ea820e5687be90160b12068be93bd09f0e862b9cb47c921329",
+        "bytes": 1233605,
+        "width": 1200,
+        "height": 1875,
+        "dhash": "9bda32aacae8e036",
+        "phash": "89fdb68250d683a5",
+        "detail_stddev": 91.393,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42003-024-06010-1/MediaObjects/42003_2024_6010_Fig2_HTML.png",
+        "filename": "42003_2024_6010_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "571faa44900bd08c1acb7f663edc330b3b59e29fd7908aba98c483599e87bd96",
+        "bytes": 1349108,
+        "width": 1200,
+        "height": 1807,
+        "dhash": "4e9899c680a480a0",
+        "phash": "ad6de39cccc19282",
+        "detail_stddev": 102.085,
+        "error": null
+      },
+      {
+        "label": "Fig. 3",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42003-024-06010-1/MediaObjects/42003_2024_6010_Fig3_HTML.png",
+        "filename": "42003_2024_6010_Fig3_HTML.png",
+        "status": "hashed",
+        "sha256": "089b3310e6f9e09e33c4498a21c5ed3853ebf757d2fbde558e79d045c80f55e0",
+        "bytes": 1367467,
+        "width": 1200,
+        "height": 1638,
+        "dhash": "cb83a1a5a4ca8c92",
+        "phash": "f430aacdaa30aacd",
+        "detail_stddev": 100.881,
+        "error": null
+      },
+      {
+        "label": "Fig. 4",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42003-024-06010-1/MediaObjects/42003_2024_6010_Fig4_HTML.png",
+        "filename": "42003_2024_6010_Fig4_HTML.png",
+        "status": "hashed",
+        "sha256": "8fe8ea466ef37b8a4be00fbf997c76ad10f5af6adb52761e9e48dc40b20428a4",
+        "bytes": 2535690,
+        "width": 1200,
+        "height": 1930,
+        "dhash": "f969f1d2c0b0b2a2",
+        "phash": "9a73e4ac5a0c8cf1",
+        "detail_stddev": 107.286,
+        "error": null
+      },
+      {
+        "label": "Fig. 5",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42003-024-06010-1/MediaObjects/42003_2024_6010_Fig5_HTML.png",
+        "filename": "42003_2024_6010_Fig5_HTML.png",
+        "status": "hashed",
+        "sha256": "c5c2cc7ee80ae2ff3c4e7c9d9fa4b44ceb774100165fb237afe14ac4078e71c5",
+        "bytes": 1641196,
+        "width": 1200,
+        "height": 1620,
+        "dhash": "f290b0c2999964a8",
+        "phash": "ad13c2ecac92c2c7",
+        "detail_stddev": 77.151,
+        "error": null
+      },
+      {
+        "label": "Fig. 6",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42003-024-06010-1/MediaObjects/42003_2024_6010_Fig6_HTML.png",
+        "filename": "42003_2024_6010_Fig6_HTML.png",
+        "status": "hashed",
+        "sha256": "c65a8e374ba35064f93698916e72e6c3a059b8d6339626fc8a060ca0209d28fd",
+        "bytes": 1656404,
+        "width": 1200,
+        "height": 1814,
+        "dhash": "dccc8a369a9acac5",
+        "phash": "ec1e5e61e192926c",
+        "detail_stddev": 91.357,
+        "error": null
+      },
+      {
+        "label": "Fig. 7",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42003-024-06010-1/MediaObjects/42003_2024_6010_Fig7_HTML.png",
+        "filename": "42003_2024_6010_Fig7_HTML.png",
+        "status": "hashed",
+        "sha256": "23808449db8fee94fb1adb1617097e29b300edd6d1217f325b5b6f8b795a84f3",
+        "bytes": 1607442,
+        "width": 1200,
+        "height": 1961,
+        "dhash": "f2f2b2e2e49c9cc0",
+        "phash": "ef36d0499636c9c0",
+        "detail_stddev": 87.142,
+        "error": null
+      },
+      {
+        "label": "Fig. 8",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42003-024-06010-1/MediaObjects/42003_2024_6010_Fig8_HTML.png",
+        "filename": "42003_2024_6010_Fig8_HTML.png",
+        "status": "hashed",
+        "sha256": "fde506a0369c85f9ad2f23798a91138683c3c7ab550e676a359fa3ea53d738c3",
+        "bytes": 518957,
+        "width": 1200,
+        "height": 728,
+        "dhash": "afa9d84948589a1c",
+        "phash": "af36884ccea16569",
+        "detail_stddev": 48.204,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "checked",
+    "files_found": 11,
+    "files_inspected": 1,
+    "files_skipped": 10,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06010-1/MediaObjects/42003_2024_6010_MOESM1_ESM.pdf",
+        "label": "Peer review file (download PDF )",
+        "filename": "42003_2024_6010_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06010-1/MediaObjects/42003_2024_6010_MOESM2_ESM.pdf",
+        "label": "Supplementary Information (download PDF )",
+        "filename": "42003_2024_6010_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06010-1/MediaObjects/42003_2024_6010_MOESM3_ESM.pdf",
+        "label": "Description of Additional Supplementary Files (download PDF )",
+        "filename": "42003_2024_6010_MOESM3_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06010-1/MediaObjects/42003_2024_6010_MOESM4_ESM.xlsx",
+        "label": "Supplementary Data 1 (download XLSX )",
+        "filename": "42003_2024_6010_MOESM4_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "08991cfc670703a27537d639e6bd9b9a5d7eafd9a7ae517d12cb6e7d85d51ef9",
+        "bytes": 538125,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "F1",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 110,
+              "numeric_findings": 2,
+              "protected": false
+            },
+            {
+              "name": "F2",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 23,
+              "numeric_findings": 1,
+              "protected": false
+            },
+            {
+              "name": "F3",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 83,
+              "numeric_findings": 5,
+              "protected": false
+            },
+            {
+              "name": "F4",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 19,
+              "numeric_findings": 2,
+              "protected": false
+            },
+            {
+              "name": "F5",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 16,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "F6",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 730,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "F7",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 36,
+              "numeric_findings": 4,
+              "protected": false
+            },
+            {
+              "name": "FS1",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 80,
+              "numeric_findings": 2,
+              "protected": false
+            },
+            {
+              "name": "FS2",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "FS3",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 23,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "FS4",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "FS5",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "FS6",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 2,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "FS7",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 8,
+              "numeric_findings": 3,
+              "protected": false
+            },
+            {
+              "name": "FS8",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "FS10",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 16,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "FS11",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 12,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "FS12",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "FS13",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 16,
+              "numeric_findings": 2,
+              "protected": false
+            },
+            {
+              "name": "FS14",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 8,
+              "numeric_findings": 0,
+              "protected": false
+            }
+          ],
+          "sheet_count": 20,
+          "formula_cells": 0,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 1204,
+          "numeric_findings": [
+            {
+              "sheet": "F1",
+              "column": "A",
+              "kind": "arithmetic_sequence",
+              "rows": 50,
+              "detail": "consecutive difference is approximately 1.6",
+              "sample": [
+                1.6,
+                3.2,
+                4.8,
+                6.4,
+                8,
+                9.6,
+                11.2,
+                12.8
+              ]
+            },
+            {
+              "sheet": "F1",
+              "column": "DF",
+              "kind": "constant",
+              "rows": 10,
+              "detail": "all numeric values are equal",
+              "sample": [
+                100,
+                100,
+                100,
+                100,
+                100,
+                100,
+                100,
+                100
+              ]
+            },
+            {
+              "sheet": "F2",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "V",
+                "Y"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 90,
+              "rows": 90,
+              "sample": [
+                121.81,
+                122.42,
+                123.97,
+                109.6,
+                108.73,
+                109.55,
+                102.85,
+                101.32
+              ],
+              "detail": "block of 90 consecutive values appears in columns V (rows 1-90) and Y (rows 1-90)"
+            },
+            {
+              "sheet": "F3",
+              "column": "A",
+              "kind": "arithmetic_sequence",
+              "rows": 63,
+              "detail": "consecutive difference is approximately 1.08",
+              "sample": [
+                1.08,
+                2.16,
+                3.24,
+                4.32,
+                5.4,
+                6.48,
+                7.56,
+                8.64
+              ]
+            },
+            {
+              "sheet": "F3",
+              "column": "CG",
+              "kind": "arithmetic_sequence",
+              "rows": 63,
+              "detail": "consecutive difference is approximately 1.0",
+              "sample": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "sheet": "F3",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "AA",
+                "BH"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 63,
+              "rows": 63,
+              "sample": [
+                0.101512,
+                12.73942,
+                17.39264,
+                8.887277,
+                11.75298,
+                10.06944,
+                11.4163,
+                8.168827
+              ],
+              "detail": "block of 63 consecutive values appears in columns AA (rows 1-63) and BH (rows 1-63)"
+            },
+            {
+              "sheet": "F3",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "AB",
+                "BI"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 63,
+              "rows": 63,
+              "sample": [
+                0.050283,
+                3.23756,
+                4.531934,
+                2.937696,
+                2.429574,
+                1.650935,
+                1.621946,
+                1.755883
+              ],
+              "detail": "block of 63 consecutive values appears in columns AB (rows 1-63) and BI (rows 1-63)"
+            },
+            {
+              "sheet": "F3",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "AC",
+                "BJ"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 63,
+              "rows": 63,
+              "sample": [
+                0.037603,
+                6.571697,
+                10.91245,
+                9.601378,
+                8.198425,
+                5.273018,
+                5.49338,
+                6.769173
+              ],
+              "detail": "block of 63 consecutive values appears in columns AC (rows 1-63) and BJ (rows 1-63)"
+            },
+            {
+              "sheet": "F4",
+              "column": "A",
+              "kind": "constant",
+              "rows": 12,
+              "detail": "all numeric values are equal",
+              "sample": [
+                100,
+                100,
+                100,
+                100,
+                100,
+                100,
+                100,
+                100
+              ]
+            },
+            {
+              "sheet": "F4",
+              "column": "P",
+              "kind": "repeated_values",
+              "rows": 30,
+              "detail": "7 unique values among 30 rows; most common value occurs 19 times",
+              "sample": [
+                0,
+                0.01533131,
+                0.02299696,
+                0.03066262,
+                0.00742115,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "F7",
+              "column": "AF",
+              "kind": "repeated_value_block",
+              "rows": 26,
+              "detail": "block of 13 consecutive values repeats at positions 1-13 and 14-26 (numeric series order)",
+              "sample": [
+                -1,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "block_length": 13,
+              "positions": [
+                1,
+                14
+              ]
+            },
+            {
+              "sheet": "F7",
+              "column": "AR",
+              "kind": "repeated_values",
+              "rows": 39,
+              "detail": "8 unique values among 39 rows; most common value occurs 26 times",
+              "sample": [
+                14,
+                2,
+                1,
+                5,
+                6,
+                14,
+                14,
+                14
+              ]
+            },
+            {
+              "sheet": "F7",
+              "column": "B",
+              "kind": "constant",
+              "rows": 14,
+              "detail": "all numeric values are equal",
+              "sample": [
+                100,
+                100,
+                100,
+                100,
+                100,
+                100,
+                100,
+                100
+              ]
+            },
+            {
+              "sheet": "F7",
+              "column": "N",
+              "kind": "constant",
+              "rows": 20,
+              "detail": "all numeric values are equal",
+              "sample": [
+                100,
+                100,
+                100,
+                100,
+                100,
+                100,
+                100,
+                100
+              ]
+            },
+            {
+              "sheet": "FS1",
+              "column": "A",
+              "kind": "arithmetic_sequence",
+              "rows": 67,
+              "detail": "consecutive difference is approximately 1.6",
+              "sample": [
+                1.6,
+                3.2,
+                4.8,
+                6.4,
+                8,
+                9.6,
+                11.2,
+                12.8
+              ]
+            },
+            {
+              "sheet": "FS1",
+              "column": "H",
+              "kind": "arithmetic_sequence",
+              "rows": 100,
+              "detail": "consecutive difference is approximately 1.08",
+              "sample": [
+                1.08,
+                2.16,
+                3.24,
+                4.32,
+                5.4,
+                6.48,
+                7.56,
+                8.64
+              ]
+            },
+            {
+              "sheet": "FS7",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "A",
+                "I"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 8,
+              "rows": 8,
+              "sample": [
+                87.02,
+                114.33,
+                142.4,
+                133.92,
+                82.53,
+                62.58,
+                87.77,
+                89.45
+              ],
+              "detail": "block of 8 consecutive values appears in columns A (rows 1-8) and I (rows 1-8)"
+            },
+            {
+              "sheet": "FS7",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "B",
+                "L"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 8,
+              "rows": 8,
+              "sample": [
+                119.48,
+                111.08,
+                137.54,
+                165.77,
+                74.8,
+                42.89,
+                70.05,
+                61.78
+              ],
+              "detail": "block of 8 consecutive values appears in columns B (rows 1-8) and L (rows 1-8)"
+            },
+            {
+              "sheet": "FS7",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "F",
+                "K"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 6,
+              "rows": 6,
+              "sample": [
+                69.7,
+                51.04,
+                26.09,
+                65.48,
+                69.74,
+                44.18
+              ],
+              "detail": "block of 6 consecutive values appears in columns F (rows 1-6) and K (rows 1-6)"
+            },
+            {
+              "sheet": "FS13",
+              "column": "G",
+              "kind": "repeated_values",
+              "rows": 12,
+              "detail": "3 unique values among 12 rows; most common value occurs 6 times",
+              "sample": [
+                0.01,
+                0,
+                0.02,
+                0,
+                0.01,
+                0
+              ]
+            },
+            {
+              "sheet": "FS13",
+              "column": "R",
+              "kind": "constant",
+              "rows": 43,
+              "detail": "all numeric values are equal",
+              "sample": [
+                100,
+                100,
+                100,
+                100,
+                100,
+                100,
+                100,
+                100
+              ]
+            }
+          ],
+          "signals": [
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
+          ],
+          "notes": []
+        }
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06010-1/MediaObjects/42003_2024_6010_MOESM5_ESM.mp4",
+        "label": "Movie 1 (download MP4 )",
+        "filename": "42003_2024_6010_MOESM5_ESM.mp4",
+        "kind": "mp4",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06010-1/MediaObjects/42003_2024_6010_MOESM6_ESM.mp4",
+        "label": "Movie 2 (download MP4 )",
+        "filename": "42003_2024_6010_MOESM6_ESM.mp4",
+        "kind": "mp4",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06010-1/MediaObjects/42003_2024_6010_MOESM7_ESM.mp4",
+        "label": "Movie 3 (download MP4 )",
+        "filename": "42003_2024_6010_MOESM7_ESM.mp4",
+        "kind": "mp4",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06010-1/MediaObjects/42003_2024_6010_MOESM8_ESM.mp4",
+        "label": "Movie 4 (download MP4 )",
+        "filename": "42003_2024_6010_MOESM8_ESM.mp4",
+        "kind": "mp4",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06010-1/MediaObjects/42003_2024_6010_MOESM9_ESM.mp4",
+        "label": "Movie 5 (download MP4 )",
+        "filename": "42003_2024_6010_MOESM9_ESM.mp4",
+        "kind": "mp4",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06010-1/MediaObjects/42003_2024_6010_MOESM10_ESM.mp4",
+        "label": "Movie 6 (download MP4 )",
+        "filename": "42003_2024_6010_MOESM10_ESM.mp4",
+        "kind": "mp4",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06010-1/MediaObjects/42003_2024_6010_MOESM11_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "42003_2024_6010_MOESM11_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      }
+    ],
+    "signals": [
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks"
+    ],
+    "notes": [
+      "PDFs, movies and other non-tabular supplements are not inspected."
+    ]
+  },
+  "signals": [
+    "supplement_numeric_anomalies",
+    "supplement_repeated_value_blocks"
+  ],
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

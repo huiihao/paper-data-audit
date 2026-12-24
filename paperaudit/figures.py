@@ -149,6 +149,12 @@ def extract_figures(html: str, doi: str) -> list[dict[str, Any]]:
             return
         if not lower.endswith(FIGURE_EXTENSIONS):
             return
+        # Nature reuses a page thumbnail named ``..._Figa_HTML.png`` (often a
+        # duplicate of one main figure) that has no figure caption.  It is not
+        # a numbered article figure and would create false within-paper
+        # duplicate pairs.
+        if not re.search(r"Fig(?:ure)?\d", filename, re.I):
+            return
         canonical = _canonical_media_url(url)
         found.append(
             {

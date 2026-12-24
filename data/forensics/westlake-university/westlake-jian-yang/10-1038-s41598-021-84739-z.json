@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-jian-yang::https://openalex.org/W3134871565",
+  "researcher_id": "westlake-jian-yang",
+  "researcher_name_en": "Jian Yang",
+  "researcher_name_zh": "杨剑",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41598-021-84739-z",
+  "openalex_work_id": "https://openalex.org/W3134871565",
+  "title": "Quantifying genetic heterogeneity between continental populations for human height and body mass index",
+  "journal": "Scientific Reports",
+  "year": 2021,
+  "article_url": "https://www.nature.com/articles/s41598-021-84739-z",
+  "checked_at": "2026-12-24T02:47:51Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 1,
+    "figures_fetched": 1,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-021-84739-z/MediaObjects/41598_2021_84739_Fig1_HTML.png",
+        "filename": "41598_2021_84739_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "5aec36d7119cb3733936592d19c4604740e5d2154918b8f41bac6d4ca93f0e02",
+        "bytes": 159236,
+        "width": 1200,
+        "height": 627,
+        "dhash": "4ace6a4a5a08a4c6",
+        "phash": "b2334eace8533331",
+        "detail_stddev": 35.957,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "no_inspectable_files",
+    "files_found": 1,
+    "files_inspected": 0,
+    "files_skipped": 1,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-021-84739-z/MediaObjects/41598_2021_84739_MOESM1_ESM.pdf",
+        "label": "Supplementary Information (download PDF )",
+        "filename": "41598_2021_84739_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      }
+    ],
+    "signals": [],
+    "notes": []
+  },
+  "signals": [],
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}
