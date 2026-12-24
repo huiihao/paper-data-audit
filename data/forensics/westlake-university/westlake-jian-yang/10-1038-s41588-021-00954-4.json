@@ -2286,7 +2286,15 @@
   ],
   "review_priority": "medium",
   "human_review": {
-    "status": "not_reviewed"
+    "status": "dismissed",
+    "reviewed_at": "2026-12-24T05:05:00Z",
+    "reviewer": "paper-data-audit maintainer",
+    "reason": "Extended Data Fig. 4 (SAIGE, fastGWA-GLMM, REGENIE) and Extended Data Fig. 7 (fastGWA-GLMM, fastGWA-GLMM-Ped) reuse the same plotting layout and share the fastGWA-GLMM series, but are different figures with separate official Source Data (MOESM8 and MOESM11). Whole-figure hash distance reflects shared design, not image reuse.",
+    "evidence": [
+      "https://www.nature.com/articles/s41588-021-00954-4",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41588-021-00954-4/MediaObjects/41588_2021_954_MOESM8_ESM.xlsx",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41588-021-00954-4/MediaObjects/41588_2021_954_MOESM11_ESM.xlsx"
+    ]
   },
   "limitations": [
     "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",

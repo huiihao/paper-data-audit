@@ -232,6 +232,29 @@ python scripts/cli.py validate
 [证据包规范](evidence-bundle.md) 与 [治理规则](../GOVERNANCE.md) 提交经过人工复核的
 具体条目。
 
+### 人工排除（dismissed / cleared / rejected）
+
+机器信号被人工核对认为不成立时，**不要删除原始信号**，而是在对应逐篇报告里记录
+复核结论，保持证据链完整：
+
+```json
+"human_review": {
+  "status": "dismissed",
+  "reviewed_at": "2026-12-24T05:00:00Z",
+  "reviewer": "maintainer",
+  "reason": "两图共享版式与同一方法系列，但不是同一张图；官方分别提供 Source Data",
+  "evidence": ["https://www.nature.com/articles/..."]
+}
+```
+
+- `dismissed` / `cleared` / `rejected` 的论文不会再让研究者出现在
+  `data/lists/forensics-flags.json`；逐篇报告仍保留 `signals` 与
+  `review_priority`，方便追溯。
+- 重新运行 `python scripts/cli.py forensics --force` 时，已记录的人工复核字段会
+  被保留，不会被机器重扫覆盖。
+- 记录后需重跑 `python scripts/cli.py forensics-report` 与
+  `python scripts/cli.py validate`。
+
 ## 五、常见问题
 
 ### 1. 图片下载失败很多怎么办？
@@ -247,8 +270,9 @@ python scripts/cli.py validate
 ### 3. 有人要求删除一条线索？
 
 按 [隐私规则](../PRIVACY.md) 与 [治理规则](../GOVERNANCE.md) 处理：先核对事实，
-更正或撤下不成立的内容；机器线索本身也会在下一次重跑后被替换。不要直接删掉
-`forensics-flags.json` 后手工改回，校验会检查它与报告的一致性。
+更正或撤下不成立的内容；机器线索本身也会在下一次重跑后被替换。人工复核结论
+应记录在 `human_review` 字段中；不要直接删掉 `forensics-flags.json` 后手工改回，
+校验会检查它与报告的一致性。
 
 ### 4. 为什么不做图片裁剪/旋转/拼接检测？
 

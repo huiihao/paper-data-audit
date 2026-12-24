@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "institution_id": "westlake-university",
-  "generated_at": "2026-12-24T03:55:46Z",
+  "generated_at": "2026-12-24T05:01:32Z",
   "generator": "paper-data-audit forensics",
   "coverage": {
     "papers_scanned": 268,
@@ -68,38 +68,5 @@
     "image_hash": "SHA-256 exact; pHash/dHash near-duplicate triage",
     "supplement_checks": "XLSX/XLSM formulas, hidden sheets/rows/columns, external links, macros and numeric structure"
   },
-  "entries": [
-    {
-      "researcher_id": "westlake-jian-yang",
-      "name_en": "Jian Yang",
-      "name_zh": "杨剑",
-      "status": "machine_signal_review",
-      "review_priority": "medium",
-      "papers_checked": 30,
-      "papers_flagged": 1,
-      "signals": {
-        "image_near_duplicate_within_paper": 1,
-        "supplement_digit_bias": 1,
-        "supplement_numeric_anomalies": 1,
-        "supplement_repeated_value_blocks": 1
-      },
-      "papers": [
-        {
-          "forensics_id": "westlake-jian-yang::https://openalex.org/W3210382439",
-          "doi": "10.1038/s41588-021-00954-4",
-          "title": "A generalized linear mixed model association tool for biobank-scale data",
-          "journal": "Nature Genetics",
-          "year": 2021,
-          "review_priority": "medium",
-          "signals": [
-            "image_near_duplicate_within_paper",
-            "supplement_digit_bias",
-            "supplement_numeric_anomalies",
-            "supplement_repeated_value_blocks"
-          ],
-          "forensics_file": "data/forensics/westlake-university/westlake-jian-yang/10-1038-s41588-021-00954-4.json"
-        }
-      ]
-    }
-  ]
+  "entries": []
 }

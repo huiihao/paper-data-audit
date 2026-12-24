@@ -292,6 +292,16 @@ def run_forensics(
                     )
                 status = "failed"
             else:
+                # A maintainer's manual review must survive a re-scan: machine
+                # checks can be refreshed, but a recorded dismissal is a human
+                # decision and is not silently overwritten.
+                if out.exists():
+                    try:
+                        previous = read_json(out).get("human_review") or {}
+                    except Exception:  # noqa: BLE001 - rewrite corrupt output
+                        previous = {}
+                    if previous.get("status") not in (None, "not_reviewed"):
+                        document["human_review"] = previous
                 write_json(out, document)
                 status = "checked"
         if progress:
@@ -563,6 +573,11 @@ def build_forensics_flags(
     }
     by_researcher: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for path, doc in documents:
+        review = doc.get("human_review") or {}
+        if review.get("status") in ("dismissed", "cleared", "rejected"):
+            # Machine signal was reviewed and does not support public listing.
+            # The per-paper report keeps the machine signal and the review note.
+            continue
         rid = str(doc.get("researcher_id"))
         fid = str(doc.get("forensics_id"))
         cross = cross_by_paper.get(fid, {})

@@ -418,6 +418,39 @@ class ForensicsTests(unittest.TestCase):
                 ),
                 [],
             )
+            # A maintainer can dismiss the machine signal; the dismissal is
+            # preserved by --force and removes the researcher from the list.
+            for rid, suffix in (
+                ("westlake-a", suffix_a),
+                ("westlake-b", suffix_b),
+            ):
+                document_path = (
+                    root
+                    / "data"
+                    / "forensics"
+                    / "westlake-university"
+                    / rid
+                    / f"{suffix}.json"
+                )
+                document = read_json(document_path)
+                document["human_review"] = {
+                    "status": "dismissed",
+                    "reason": "Shared layout, not the same figure",
+                }
+                write_json(document_path, document)
+            run_forensics(root, client, workers=1, force=True)
+            build_forensics_outputs(root)
+            document = read_json(
+                root
+                / "data"
+                / "forensics"
+                / "westlake-university"
+                / "westlake-a"
+                / f"{suffix_a}.json"
+            )
+            self.assertEqual(document["human_review"]["status"], "dismissed")
+            flags = read_json(root / "data" / "lists" / "forensics-flags.json")
+            self.assertEqual(flags["entries"], [])
 
     def test_low_priority_signal_stays_out_of_flags_list(self):
         with temp_dir() as root:
