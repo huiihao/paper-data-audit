@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-yigong-shi::https://openalex.org/W4403680572",
+  "researcher_id": "westlake-yigong-shi",
+  "researcher_name_en": "Yigong Shi",
+  "researcher_name_zh": "施一公",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41586-024-08229-8",
+  "openalex_work_id": "https://openalex.org/W4403680572",
+  "title": "Molecular mechanism of IgE-mediated FcεRI activation",
+  "journal": "Nature",
+  "issn": [
+    "0028-0836",
+    "1476-4687"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "closed",
+  "landing_page_url": "https://doi.org/10.1038/s41586-024-08229-8",
+  "data_availability": {
+    "present": true,
+    "statement": "The atomic coordinates for the FcεRI dimer and the IgE–FcεRI complex have been deposited in the Protein Data Bank with the accession codes 8YVU and 8YWA , respectively. The corresponding EM maps have been deposited in the Electron Microscopy Data Bank (EMDB) with the accession codes EMD-39614 and EMD-39627 . The other structural coordinates used in this study are available from PDB 8C1C and 1F6A . The RNA-seq data generated in this project are available in the Gene Expression Omnibus (GEO) repository under accession GSE278387 . All materials are available from the corresponding authors upon reasonable request. Source data are provided with this paper.",
+    "code_statement": null,
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41586-024-08229-8",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "PDB",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE278387"
+    ],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://doi.org/10.2210/pdb8YVU/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:36:27Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.2210/pdb8YWA/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:36:27Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.2210/pdb8C1C/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:36:27Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.2210/pdb1F6A/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:36:27Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE278387",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:36:29Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "https://www.ebi.ac.uk/emdb/EMD-39614",
+      "https://www.ebi.ac.uk/emdb/EMD-39627"
+    ],
+    "all_links": [
+      "https://doi.org/10.2210/pdb8YVU/pdb",
+      "https://doi.org/10.2210/pdb8YWA/pdb",
+      "https://www.ebi.ac.uk/emdb/EMD-39614",
+      "https://www.ebi.ac.uk/emdb/EMD-39627",
+      "https://doi.org/10.2210/pdb8C1C/pdb",
+      "https://doi.org/10.2210/pdb1F6A/pdb",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE278387",
+      "https://www.nature.com/articles/s41586-024-08229-8"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "partial_on_request_clause"
+  ],
+  "paper_status": "needs_review",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:36:30Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4403680572"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41586-024-08229-8"
+    }
+  ]
+}

@@ -56,10 +56,15 @@ def _client(args: argparse.Namespace) -> HttpClient:
 def cmd_fetch_roster(args: argparse.Namespace) -> int:
     client = _client(args)
     roster = get_roster(Path(args.root), client)
+    by_unit: dict[str, int] = {}
+    for person in roster["researchers"]:
+        unit = person.get("unit") or "unknown"
+        by_unit[unit] = by_unit.get(unit, 0) + 1
     print(
         f"roster: {roster['count']} researchers -> "
         f"{Path(args.root) / 'data' / 'institutions' / 'westlake-university' / 'roster.json'}"
     )
+    print(json.dumps(by_unit, ensure_ascii=False, sort_keys=True))
     return 0
 
 
@@ -79,6 +84,7 @@ def cmd_resolve(args: argparse.Namespace) -> int:
         client,
         researcher_ids=args.researcher,
         force=args.force,
+        only_unresolved=args.only_unresolved,
         mailto=args.mailto,
         workers=args.workers,
     )
@@ -233,13 +239,21 @@ def build_parser() -> argparse.ArgumentParser:
     )
     sub = parser.add_subparsers(dest="command", required=True)
 
-    sub.add_parser("fetch-roster", help="fetch the Westlake SLS roster").set_defaults(
+    sub.add_parser(
+        "fetch-roster",
+        help="fetch the Westlake SLS and School of Medicine rosters",
+    ).set_defaults(
         func=cmd_fetch_roster
     )
 
     p = sub.add_parser("resolve-authors", help="match roster names to OpenAlex")
     p.add_argument("--researcher", action="append")
     p.add_argument("--force", action="store_true")
+    p.add_argument(
+        "--only-unresolved",
+        action="store_true",
+        help="only retry researchers without an OpenAlex id",
+    )
     p.add_argument("--workers", type=int, default=4)
     p.add_argument(
         "--set-author",

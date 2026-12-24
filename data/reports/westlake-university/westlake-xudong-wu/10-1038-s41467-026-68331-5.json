@@ -39,28 +39,28 @@
         "url": "http://doi.org/10.2210/pdb9XB1/pdb",
         "status": "reachable",
         "http_status": 200,
-        "checked_at": "2026-12-23T08:16:44Z",
+        "checked_at": "2026-12-24T05:36:16Z",
         "error": null
       },
       {
         "url": "http://doi.org/10.2210/pdb9UWI/pdb",
         "status": "reachable",
         "http_status": 200,
-        "checked_at": "2026-12-23T08:16:44Z",
+        "checked_at": "2026-12-24T05:36:16Z",
         "error": null
       },
       {
         "url": "http://doi.org/10.2210/pdb9UWJ/pdb%5d",
-        "status": "broken",
-        "http_status": 404,
-        "checked_at": "2026-12-23T08:16:44Z",
-        "error": "HTTP 404"
+        "status": "unverified",
+        "http_status": null,
+        "checked_at": "2026-12-24T05:36:16Z",
+        "error": "TimeoutError: timed out"
       },
       {
         "url": "http://doi.org/10.2210/pdb9UWL/pdb",
         "status": "reachable",
         "http_status": 200,
-        "checked_at": "2026-12-23T08:16:44Z",
+        "checked_at": "2026-12-24T05:36:16Z",
         "error": null
       }
     ],
@@ -84,11 +84,12 @@
     "retrieval_attempts": []
   },
   "signals": [
-    "link_broken",
-    "link_reachable"
+    "link_unverified",
+    "link_reachable",
+    "public_data_verified"
   ],
-  "paper_status": "needs_review",
-  "review_priority": "high",
+  "paper_status": "verified_public",
+  "review_priority": "info",
   "human_review": {
     "status": "not_reviewed",
     "reviewer": null,
@@ -96,7 +97,7 @@
     "decision": null,
     "notes": null
   },
-  "generated_at": "2026-12-23T08:16:48Z",
+  "generated_at": "2026-12-24T05:36:39Z",
   "generator": "paper-data-audit 0.1.0",
   "sources": [
     {

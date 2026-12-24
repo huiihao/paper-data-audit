@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-yongdeng-zhang::https://openalex.org/W4416407956",
+  "researcher_id": "westlake-yongdeng-zhang",
+  "researcher_name_en": "Yongdeng Zhang",
+  "researcher_name_zh": "章永登",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41592-025-02908-8",
+  "openalex_work_id": "https://openalex.org/W4416407956",
+  "title": "4Pi-SIMFLUX: 4Pi single-molecule localization microscopy with structured illumination",
+  "journal": "Nature Methods",
+  "issn": [
+    "1548-7091",
+    "1548-7105"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "closed",
+  "landing_page_url": "https://doi.org/10.1038/s41592-025-02908-8",
+  "data_availability": {
+    "present": true,
+    "statement": "An example dataset is available via figshare at https://doi.org/10.6084/m9.figshare.30022948.v1 (ref. 50 ). Due to the extensive size of the raw data (>1 TB per cell, >50 TB in total), uploading it to an online repository is currently impractical. However, the datasets generated and/or analyzed during the current study are available from the corresponding authors upon request.",
+    "code_statement": "4Pi-SIMFLUX reconstruction code is available at https://github.com/zhanglab-srm/4Pi-SIMFLUX . The package is licensed under the GNU GPL.",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41592-025-02908-8",
+    "classification": "public_repository",
+    "repositories": [
+      "figshare",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.30022948.v1",
+        "status": "reachable",
+        "http_status": 202,
+        "checked_at": "2026-12-24T05:36:31Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://doi.org/10.6084/m9.figshare.30022948.v1",
+      "https://www.nature.com/articles/s41592-025-02908-8"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "partial_on_request_clause"
+  ],
+  "paper_status": "needs_review",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:36:34Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4416407956"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41592-025-02908-8"
+    }
+  ]
+}

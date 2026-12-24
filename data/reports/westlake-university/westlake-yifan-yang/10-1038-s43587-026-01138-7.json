@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-yifan-yang::https://openalex.org/W7164018153",
+  "researcher_id": "westlake-yifan-yang",
+  "researcher_name_en": "Yifan Yang",
+  "researcher_name_zh": "杨一帆",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s43587-026-01138-7",
+  "openalex_work_id": "https://openalex.org/W7164018153",
+  "title": "A damage accumulation model identifies distinct aging regimes across species",
+  "journal": "Nature Aging",
+  "issn": [
+    "2662-8465"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s43587-026-01138-7",
+  "data_availability": {
+    "present": true,
+    "statement": "All datasets analyzed in this study derive from published sources (Extended Data Table 1 ). Raw data for S. cerevisiae and C. elegans were kindly provided by the authors of the original studies; with their permission, we will make both the unprocessed and cleaned data available upon request. All other data—raw and postprocessed—can be accessed via the original publications or via Zenodo at https://doi.org/10.5281/zenodo.19885995 (ref. 72 ).",
+    "code_statement": "All code used to clean and analyze the data as well as creating all the figures is available in the accompanying git https://github.com/AlonLabWIS/ComparativeAgingV3.git .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s43587-026-01138-7",
+    "classification": "public_repository",
+    "repositories": [
+      "Zenodo",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "Zenodo"
+    ],
+    "accessions": [],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://doi.org/10.5281/zenodo.19885995",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-24T05:36:22Z",
+        "error": "HTTP 403"
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.nature.com/articles/s43587-026-01138-7",
+      "https://doi.org/10.5281/zenodo.19885995"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified",
+    "partial_on_request_clause"
+  ],
+  "paper_status": "unverified",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:36:27Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7164018153"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s43587-026-01138-7"
+    }
+  ]
+}

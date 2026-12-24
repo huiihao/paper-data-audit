@@ -41,8 +41,8 @@
         "url": "https://huggingface.co/westlake-repl/Pinal",
         "status": "unverified",
         "http_status": null,
-        "checked_at": "2026-12-23T08:15:20Z",
-        "error": "URLError: <urlopen error timed out>"
+        "checked_at": "2026-12-24T05:33:09Z",
+        "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'huggingface.co'. (_ssl.c:1032)>"
       }
     ],
     "generic_resource_links": [
@@ -75,7 +75,7 @@
     "decision": null,
     "notes": null
   },
-  "generated_at": "2026-12-23T08:15:40Z",
+  "generated_at": "2026-12-24T05:33:10Z",
   "generator": "paper-data-audit 0.1.0",
   "sources": [
     {

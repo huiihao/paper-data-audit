@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-kiryl-d-piatkevich::https://openalex.org/W4415010545",
+  "researcher_id": "westlake-kiryl-d-piatkevich",
+  "researcher_name_en": "Kiryl D. Piatkevich",
+  "researcher_name_zh": "Kiryl D. Piatkevich",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41596-025-01256-3",
+  "openalex_work_id": "https://openalex.org/W4415010545",
+  "title": "Filter-aided expansion proteomics for the spatial analysis of single cells and organelles in FFPE tissue samples",
+  "journal": "Nature Protocols",
+  "issn": [
+    "1750-2799",
+    "1754-2189"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "closed",
+  "landing_page_url": "https://doi.org/10.1038/s41596-025-01256-3",
+  "data_availability": {
+    "present": true,
+    "statement": "The main data discussed in this Protocol are available in the supporting primary research paper and its source data 17 . The MS proteomics data have been deposited to the ProteomeXchange Consortium via the PRIDE 40 partner repository with the dataset identifier PXD041412 .",
+    "code_statement": "The code used for data analysis in this Protocol is available via GitHub at https://github.com/guomics-lab/FAXP and via Zenodo at https://doi.org/10.5281/zenodo.13843661 (ref. 41 ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41596-025-01256-3",
+    "classification": "public_repository",
+    "repositories": [
+      "PRIDE"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "PXD041412"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD041412",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-24T05:34:49Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD041412"
+    ],
+    "all_links": [
+      "https://www.nature.com/articles/s41596-025-01256-3",
+      "http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD041412",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD041412"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:34:55Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4415010545"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41596-025-01256-3"
+    }
+  ]
+}

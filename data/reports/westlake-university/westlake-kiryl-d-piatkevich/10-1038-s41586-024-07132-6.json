@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-kiryl-d-piatkevich::https://openalex.org/W4392242084",
+  "researcher_id": "westlake-kiryl-d-piatkevich",
+  "researcher_name_en": "Kiryl D. Piatkevich",
+  "researcher_name_zh": "Kiryl D. Piatkevich",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41586-024-07132-6",
+  "openalex_work_id": "https://openalex.org/W4392242084",
+  "title": "Multisensory gamma stimulation promotes glymphatic clearance of amyloid",
+  "journal": "Nature",
+  "issn": [
+    "0028-0836",
+    "1476-4687"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41586-024-07132-6",
+  "data_availability": {
+    "present": true,
+    "statement": "Sequencing data is available at the Gene Expression Omnibus (GEO) under accession number GSE249644 . All data necessary for the conclusions of this study are presented in the manuscript. Source data are provided with this paper.",
+    "code_statement": "The code used for the vasomotion analysis can be found at https://doi.org/10.5281/zenodo.10476268 . The code used for the snRNA-seq analysis can be found at https://doi.org/10.5281/zenodo.10480275 .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41586-024-07132-6",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE249644"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE249644",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:35:19Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE249644",
+      "https://www.nature.com/articles/s41586-024-07132-6"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:35:22Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4392242084"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41586-024-07132-6"
+    }
+  ]
+}

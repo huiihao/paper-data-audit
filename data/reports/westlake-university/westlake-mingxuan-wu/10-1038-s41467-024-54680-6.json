@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-mingxuan-wu::https://openalex.org/W4404684186",
+  "researcher_id": "westlake-mingxuan-wu",
+  "researcher_name_en": "Mingxuan Wu",
+  "researcher_name_zh": "吴明轩",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-024-54680-6",
+  "openalex_work_id": "https://openalex.org/W4404684186",
+  "title": "Mina53 demethylates histone H4 arginine 3 asymmetric dimethylation to regulate neural stem/progenitor cell identity",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-024-54680-6",
+  "data_availability": {
+    "present": true,
+    "statement": "The mass spectrometry proteomics data have been deposited to the ProteomeXchange Consortium via the PRIDE partner repository with the dataset identifier PXD045247 . The RNA-seq and CUT&Tag data generated in this study have been deposited to the NCBI Gene Expression Omnibus (GEO) datasets with the accession number GSE275270 ( https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi ). Imaging files have been deposited to the Zenodo database with following links: https://doi.org/10.5281/zenodo.14176224 . All the other data which support the findings of this study are available with in the article, supplementary information and source data. Source data are provided with this paper.",
+    "code_statement": null,
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-024-54680-6",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "PRIDE",
+      "Zenodo",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "Zenodo"
+    ],
+    "accessions": [
+      "GSE275270",
+      "PXD045247"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "http://www.ebi.ac.uk/pride/archive/projects/PXD045247",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-24T05:35:20Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:35:20Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.14176224",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-24T05:35:20Z",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE275270",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:35:20Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD045247",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-24T05:35:21Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "http://www.ebi.ac.uk/pride/archive/projects/PXD045247",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi",
+      "https://doi.org/10.5281/zenodo.14176224",
+      "https://www.nature.com/articles/s41467-024-54680-6",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE275270",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD045247"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified",
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:35:27Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4404684186"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-024-54680-6"
+    }
+  ]
+}

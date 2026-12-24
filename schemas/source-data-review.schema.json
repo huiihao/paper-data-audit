@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "source-data-review.schema.json",
+  "title": "Review queue for papers with publisher Source Data",
+  "type": "object",
+  "required": [
+    "schema_version", "institution_id", "generated_at", "generator",
+    "coverage", "status_note", "method", "entries"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"type": "string"},
+    "institution_id": {"type": "string"},
+    "generated_at": {"type": "string"},
+    "generator": {"type": "string"},
+    "coverage": {
+      "type": "object",
+      "required": [
+        "papers_scanned", "papers_in_scope", "complete",
+        "papers_with_source_data", "source_data_files_found",
+        "source_data_files_inspected", "source_data_files_skipped",
+        "source_data_files_failed", "source_data_papers_with_high_or_medium"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "papers_scanned": {"type": "integer", "minimum": 0},
+        "papers_in_scope": {"type": "integer", "minimum": 0},
+        "complete": {"type": "boolean"},
+        "papers_with_source_data": {"type": "integer", "minimum": 0},
+        "source_data_files_found": {"type": "integer", "minimum": 0},
+        "source_data_files_inspected": {"type": "integer", "minimum": 0},
+        "source_data_files_skipped": {"type": "integer", "minimum": 0},
+        "source_data_files_failed": {"type": "integer", "minimum": 0},
+        "source_data_papers_with_high_or_medium": {
+          "type": "integer", "minimum": 0
+        }
+      }
+    },
+    "status_note": {"type": "string"},
+    "method": {"type": "object", "additionalProperties": true},
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "forensics_id", "researcher_id", "name_en", "name_zh",
+          "doi", "title", "journal", "year", "review_priority",
+          "signals", "source_data_files", "source_data_inspected",
+          "source_data_skipped", "source_data_failed", "forensics_file"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "forensics_id": {"type": "string"},
+          "researcher_id": {"type": "string", "minLength": 1},
+          "name_en": {"type": ["string", "null"]},
+          "name_zh": {"type": ["string", "null"]},
+          "doi": {"type": ["string", "null"]},
+          "title": {"type": ["string", "null"]},
+          "journal": {"type": ["string", "null"]},
+          "year": {"type": ["integer", "null"]},
+          "review_priority": {
+            "type": "string",
+            "enum": ["info", "low", "medium", "high"]
+          },
+          "signals": {"type": "array", "items": {"type": "string"}},
+          "source_data_files": {"type": "integer", "minimum": 0},
+          "source_data_inspected": {"type": "integer", "minimum": 0},
+          "source_data_skipped": {"type": "integer", "minimum": 0},
+          "source_data_failed": {"type": "integer", "minimum": 0},
+          "forensics_file": {"type": "string"}
+        }
+      }
+    }
+  }
+}

@@ -259,7 +259,7 @@ class NumericTests(unittest.TestCase):
 class ExtractionTests(unittest.TestCase):
     def test_extract_figures_filters_doi_and_handles_extended_data(self):
         html = (
-            '<img src="//media.springernature.com/lw685/springer-static/image/'
+            '<img src="//media.springernature.com/m312/springer-static/image/'
             'art%3A10.1038%2Fs41467-022-29216-5/MediaObjects/41467_2022_29216_Fig1_HTML.png" '
             'alt="Fig. 1">'
             '<img src="//media.springernature.com/lw685/springer-static/image/'
@@ -418,6 +418,23 @@ class ForensicsTests(unittest.TestCase):
                 ),
                 [],
             )
+            source_review = read_json(
+                root / "data" / "lists" / "source-data-review.json"
+            )
+            self.assertEqual(
+                validate(
+                    source_review,
+                    load_schema("source-data-review.schema.json"),
+                ),
+                [],
+            )
+            self.assertEqual(len(source_review["entries"]), 2)
+            self.assertEqual(
+                source_review["coverage"]["papers_with_source_data"], 2
+            )
+            self.assertEqual(
+                source_review["coverage"]["source_data_files_inspected"], 2
+            )
             # A maintainer can dismiss the machine signal; the dismissal is
             # preserved by --force and removes the researcher from the list.
             for rid, suffix in (
@@ -500,6 +517,14 @@ class ForensicsTests(unittest.TestCase):
             self.assertEqual(document["review_priority"], "info")
             flags = read_json(root / "data" / "lists" / "forensics-flags.json")
             self.assertEqual(flags["entries"], [])
+            source_review = read_json(
+                root / "data" / "lists" / "source-data-review.json"
+            )
+            self.assertEqual(len(source_review["entries"]), 1)
+            self.assertEqual(source_review["entries"][0]["review_priority"], "info")
+            self.assertEqual(
+                source_review["entries"][0]["source_data_files"], 1
+            )
 
 
 if __name__ == "__main__":

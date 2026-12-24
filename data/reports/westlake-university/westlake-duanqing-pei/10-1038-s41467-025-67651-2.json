@@ -40,42 +40,42 @@
         "url": "https://doi.org/10.6084/m9.figshare.28408409",
         "status": "reachable",
         "http_status": 202,
-        "checked_at": "2026-12-23T08:15:22Z",
+        "checked_at": "2026-12-24T05:33:18Z",
         "error": null
       },
       {
         "url": "https://doi.org/10.2210/pdb9LW1/pdb",
         "status": "reachable",
         "http_status": 200,
-        "checked_at": "2026-12-23T08:15:22Z",
+        "checked_at": "2026-12-24T05:33:18Z",
         "error": null
       },
       {
         "url": "https://doi.org/10.2210/pdb6VUM/pdb",
         "status": "reachable",
         "http_status": 200,
-        "checked_at": "2026-12-23T08:15:22Z",
+        "checked_at": "2026-12-24T05:33:18Z",
         "error": null
       },
       {
         "url": "https://doi.org/10.2210/pdb6VP0/pdb",
         "status": "reachable",
         "http_status": 200,
-        "checked_at": "2026-12-23T08:15:22Z",
+        "checked_at": "2026-12-24T05:33:18Z",
         "error": null
       },
       {
         "url": "https://doi.org/10.2210/pdb7F3X/pdb",
-        "status": "reachable",
-        "http_status": 200,
-        "checked_at": "2026-12-23T08:15:25Z",
-        "error": null
+        "status": "unverified",
+        "http_status": null,
+        "checked_at": "2026-12-24T05:33:23Z",
+        "error": "TimeoutError: The read operation timed out"
       },
       {
         "url": "https://doi.org/10.2210/pdb7URA/pdb",
         "status": "reachable",
         "http_status": 200,
-        "checked_at": "2026-12-23T08:15:26Z",
+        "checked_at": "2026-12-24T05:33:23Z",
         "error": null
       }
     ],
@@ -96,6 +96,7 @@
     "retrieval_attempts": []
   },
   "signals": [
+    "link_unverified",
     "link_reachable",
     "partial_on_request_clause"
   ],
@@ -108,7 +109,7 @@
     "decision": null,
     "notes": null
   },
-  "generated_at": "2026-12-23T08:15:29Z",
+  "generated_at": "2026-12-24T05:33:44Z",
   "generator": "paper-data-audit 0.1.0",
   "sources": [
     {

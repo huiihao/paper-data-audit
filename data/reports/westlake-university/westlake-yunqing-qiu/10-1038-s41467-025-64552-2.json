@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-yunqing-qiu::https://openalex.org/W4415660387",
+  "researcher_id": "westlake-yunqing-qiu",
+  "researcher_name_en": "Yunqing Qiu",
+  "researcher_name_zh": "裘云庆",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-025-64552-2",
+  "openalex_work_id": "https://openalex.org/W4415660387",
+  "title": "Dynamic clinical trial success rates for drugs in the 21st century",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-025-64552-2",
+  "data_availability": {
+    "present": true,
+    "statement": "All data used in this study were collected from ClinicalTrials.gov ( https://clinicaltrials.gov/ ), Drugs@FDA ( https://www.fda.gov/drugs ) and Pharmaprojects ( https://citeline.informa.com/ ). The datasets generated for calculating ClinSR during the current study are available on the online platform ClinSR.org ( https://ClinSR.org/ ), which is accessible without login requirement by user. The source data and figures that support the findings of this study are also available in Figshare https://doi.org/10.6084/m9.figshare.29646407 ) Source data are provided with this paper.",
+    "code_statement": "Python 3.10 is used for data analysis. All code supporting the analyses is available at ClinSR.org ( https://ClinSR.org/ ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-025-64552-2",
+    "classification": "public_repository",
+    "repositories": [
+      "figshare",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.29646407",
+        "status": "reachable",
+        "http_status": 202,
+        "checked_at": "2026-12-24T05:36:32Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://clinicaltrials.gov/",
+      "https://www.fda.gov/drugs",
+      "https://citeline.informa.com/",
+      "https://ClinSR.org/",
+      "https://doi.org/10.6084/m9.figshare.29646407",
+      "https://www.nature.com/articles/s41467-025-64552-2"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:36:35Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4415660387"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-025-64552-2"
+    }
+  ]
+}

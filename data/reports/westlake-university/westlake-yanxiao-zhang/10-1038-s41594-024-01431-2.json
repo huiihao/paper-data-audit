@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-yanxiao-zhang::https://openalex.org/W4405419754",
+  "researcher_id": "westlake-yanxiao-zhang",
+  "researcher_name_en": "Yanxiao Zhang",
+  "researcher_name_zh": "张延晓",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41594-024-01431-2",
+  "openalex_work_id": "https://openalex.org/W4405419754",
+  "title": "Integrative analysis of the 3D genome and epigenome in mouse embryonic tissues",
+  "journal": "Nature Structural & Molecular Biology",
+  "issn": [
+    "1545-9985",
+    "1545-9993"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41594-024-01431-2",
+  "data_availability": {
+    "present": true,
+    "statement": "The H3K4me3 PLAC-seq and CTCF ChIP-seq datasets generated in this study were deposited to the Gene Expression Omnibus with accession number GSE200114 . The H3K4me3 PLAC-seq datasets are also available from the 4DN data portal with accession codes 4DNESG7Q6HPT , 4DNES8IEZPCJ , 4DNES8DEXNEY , 4DNESS2HA1AN , 4DNES2VIMAYW , 4DNESA85FV7T , 4DNESTLK5GLR , 4DNESBUE56SA , 4DNESV96LIGH , 4DNESO2R26BF , 4DNESR5QMPXM and 4DNESGAQJIF8 . The processed files of ChIP-seq, RNA-seq and ATAC-seq data for the mouse embryonic tissues were downloaded from the ENCODE portal ( https://www.encodeproject.org/ ; identifiers in Supplementary Table 7 ). The Gencode vM4 annotation was downloaded from ENCODE ( https://www.encodeproject.org/data-standards/reference-sequences/ ). The mouse E10.5–E13.5 LM and MB Capture-C datasets were downloaded from the Gene Expression Omnibus under accession number GSE84795 . Source data are provided with this paper.",
+    "code_statement": "The analysis of PLAC-seq and ChIP-seq data in this study was performed using publicly available software described in Methods .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41594-024-01431-2",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE200114",
+      "GSE84795"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200114",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:36:19Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84795",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:36:19Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200114",
+      "https://data.4dnucleome.org/experiment-set-replicates/4DNESG7Q6HPT/",
+      "https://data.4dnucleome.org/experiment-set-replicates/4DNES8IEZPCJ/",
+      "https://data.4dnucleome.org/experiment-set-replicates/4DNES8DEXNEY/",
+      "https://data.4dnucleome.org/experiment-set-replicates/4DNESS2HA1AN/",
+      "https://data.4dnucleome.org/experiment-set-replicates/4DNES2VIMAYW/",
+      "https://data.4dnucleome.org/experiment-set-replicates/4DNESA85FV7T/",
+      "https://data.4dnucleome.org/experiment-set-replicates/4DNESTLK5GLR/",
+      "https://data.4dnucleome.org/experiment-set-replicates/4DNESBUE56SA/",
+      "https://data.4dnucleome.org/experiment-set-replicates/4DNESV96LIGH/",
+      "https://data.4dnucleome.org/experiment-set-replicates/4DNESO2R26BF/",
+      "https://data.4dnucleome.org/experiment-set-replicates/4DNESR5QMPXM/",
+      "https://data.4dnucleome.org/experiment-set-replicates/4DNESGAQJIF8/",
+      "https://www.encodeproject.org/",
+      "https://www.nature.com/articles/s41594-024-01431-2",
+      "https://www.encodeproject.org/data-standards/reference-sequences/",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84795"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:36:22Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4405419754"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41594-024-01431-2"
+    }
+  ]
+}

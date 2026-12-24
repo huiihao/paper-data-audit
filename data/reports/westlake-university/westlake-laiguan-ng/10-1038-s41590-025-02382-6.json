@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-laiguan-ng::https://openalex.org/W7119465919",
+  "researcher_id": "westlake-laiguan-ng",
+  "researcher_name_en": "Lai Guan Ng",
+  "researcher_name_zh": "黄来源",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41590-025-02382-6",
+  "openalex_work_id": "https://openalex.org/W7119465919",
+  "title": "Temporal and spatial atlas of eosinophil specialization across tissues",
+  "journal": "Nature Immunology",
+  "issn": [
+    "1529-2908",
+    "1529-2916"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "green",
+  "landing_page_url": "https://doi.org/10.1038/s41590-025-02382-6",
+  "data_availability": {
+    "present": true,
+    "statement": "The scRNA-seq data reported in this paper have been deposited into the National Center for Biotechnology Information Sequence Read Archive under accession code PRJNA1301548 . Processed scRNA-seq data can be viewed in figshare at https://doi.org/10.6084/m9.figshare.29816303.v1 (ref. 45 ). scRNA-seq datasets are available in an interactive portal: Cell-omics Data Coordinate Platform under dataset ID SCDS0000645. All other data supporting the findings of this study are available in the main text and supplementary files. Source data are provided with this paper.",
+    "code_statement": "The code for scRNA-seq data analysis can be viewed in GitHub at https://github.com/liziyie/eosinophil_atlas .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41590-025-02382-6",
+    "classification": "public_repository",
+    "repositories": [
+      "SRA",
+      "figshare",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "PRJNA1301548"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "http://www.ncbi.nlm.nih.gov/sra/?term=PRJNA1301548",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:34:53Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.29816303.v1",
+        "status": "reachable",
+        "http_status": 202,
+        "checked_at": "2026-12-24T05:34:53Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1301548",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:34:53Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "http://www.ncbi.nlm.nih.gov/sra/?term=PRJNA1301548",
+      "https://doi.org/10.6084/m9.figshare.29816303.v1",
+      "https://www.nature.com/articles/s41590-025-02382-6",
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1301548"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:34:57Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7119465919"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41590-025-02382-6"
+    }
+  ]
+}

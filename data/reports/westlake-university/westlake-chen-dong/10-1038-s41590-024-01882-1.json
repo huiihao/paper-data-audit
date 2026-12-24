@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-chen-dong::https://openalex.org/W4400126530",
+  "researcher_id": "westlake-chen-dong",
+  "researcher_name_en": "Chen Dong",
+  "researcher_name_zh": "董晨",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41590-024-01882-1",
+  "openalex_work_id": "https://openalex.org/W4400126530",
+  "title": "Reciprocal regulation of T follicular helper cells and dendritic cells drives colitis development",
+  "journal": "Nature Immunology",
+  "issn": [
+    "1529-2908",
+    "1529-2916"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "green",
+  "landing_page_url": "https://doi.org/10.1038/s41590-024-01882-1",
+  "data_availability": {
+    "present": true,
+    "statement": "All data are available in the paper or the extended data. The public scRNA-seq datasets analyzed in this study are available in the Gene Expression Omnibus ( GSE125527 ). Raw scRNA-seq data are available at https://ngdc.cncb.ac.cn/gsa/browse/CRA016814 . The apoptosis-related gene sets from MSigDB could be accessed at https://www.gsea-msigdb.org/gsea/msigdb/mouse/genesets.jsp . Source data are provided with this paper.",
+    "code_statement": "Code was generated using publicly available packages from R v.4.0.3 and Python v.3.8.5. The rds file and code for the scRNA-seq analysis related to the animal model are accessible via figshare at https://doi.org/10.6084/m9.figshare.25690755 (ref. 51 ). The rds file and code for the reanalysis on the dataset GSE125527 is available via figshare at https://doi.org/10.6084/m9.figshare.25802005 (ref. 52 ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41590-024-01882-1",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "GSA",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE125527",
+      "CRA016814"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125527",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:33:11Z",
+        "error": null
+      },
+      {
+        "url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA016814",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-24T05:33:11Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125527",
+      "https://ngdc.cncb.ac.cn/gsa/browse/CRA016814",
+      "https://www.gsea-msigdb.org/gsea/msigdb/mouse/genesets.jsp",
+      "https://www.nature.com/articles/s41590-024-01882-1"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:33:14Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4400126530"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41590-024-01882-1"
+    }
+  ]
+}

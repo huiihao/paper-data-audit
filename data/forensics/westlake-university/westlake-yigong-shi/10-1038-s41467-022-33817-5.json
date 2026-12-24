@@ -1,0 +1,680 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-yigong-shi::https://openalex.org/W4307138113",
+  "researcher_id": "westlake-yigong-shi",
+  "researcher_name_en": "Yigong Shi",
+  "researcher_name_zh": "施一公",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-022-33817-5",
+  "openalex_work_id": "https://openalex.org/W4307138113",
+  "title": "Molecular basis for isoform-selective inhibition of presenilin-1 by MRK-560",
+  "journal": "Nature Communications",
+  "year": 2022,
+  "article_url": "https://www.nature.com/articles/s41467-022-33817-5",
+  "checked_at": "2026-12-24T05:32:03Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 4,
+    "figures_fetched": 4,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-022-33817-5/MediaObjects/41467_2022_33817_Fig1_HTML.png",
+        "filename": "41467_2022_33817_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "f93b0a544045e38a63a6a5404d855575182d54865922524e40d9e6330f4ceeb9",
+        "bytes": 219074,
+        "width": 1200,
+        "height": 620,
+        "dhash": "6ca9a4bb92acee46",
+        "phash": "cbb4b5b4b6518584",
+        "detail_stddev": 54.445,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-022-33817-5/MediaObjects/41467_2022_33817_Fig2_HTML.png",
+        "filename": "41467_2022_33817_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "338e9d6d7bdcf88974f84fe5a14e0f64e1f65629476b4f609578bbd612682f50",
+        "bytes": 706275,
+        "width": 1200,
+        "height": 1032,
+        "dhash": "b6b292d88c96d2d1",
+        "phash": "9f78e4a58e84f052",
+        "detail_stddev": 49.903,
+        "error": null
+      },
+      {
+        "label": "Fig. 3",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-022-33817-5/MediaObjects/41467_2022_33817_Fig3_HTML.png",
+        "filename": "41467_2022_33817_Fig3_HTML.png",
+        "status": "hashed",
+        "sha256": "489e525c68f27a8da6371d56550797c9ba8fe6db3e83cf7a541602b93b88871b",
+        "bytes": 420404,
+        "width": 1200,
+        "height": 710,
+        "dhash": "92d2923684185db4",
+        "phash": "d414aa59a9b0eaab",
+        "detail_stddev": 62.952,
+        "error": null
+      },
+      {
+        "label": "Fig. 4",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-022-33817-5/MediaObjects/41467_2022_33817_Fig4_HTML.png",
+        "filename": "41467_2022_33817_Fig4_HTML.png",
+        "status": "hashed",
+        "sha256": "5f81f0a84ff3d0f8bedc2172b31c23f07dfdd5e3f96dde0bd3ad5272f45e667f",
+        "bytes": 500470,
+        "width": 1200,
+        "height": 1126,
+        "dhash": "2d9ab496ceeecece",
+        "phash": "cfa99292b158c497",
+        "detail_stddev": 59.095,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "checked",
+    "files_found": 3,
+    "files_inspected": 1,
+    "files_skipped": 2,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-33817-5/MediaObjects/41467_2022_33817_MOESM1_ESM.pdf",
+        "label": "Supplementary Information (download PDF )",
+        "filename": "41467_2022_33817_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-33817-5/MediaObjects/41467_2022_33817_MOESM2_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "41467_2022_33817_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-33817-5/MediaObjects/41467_2022_33817_MOESM3_ESM.xlsx",
+        "label": "Source Data (download XLSX )",
+        "filename": "41467_2022_33817_MOESM3_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "a07d2dab05175168368263d951c4d34681ecf384876c3c2d3d41aea9a8895040",
+        "bytes": 653939,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Figure 1b",
+              "state": "visible",
+              "formula_cells": 90,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 9,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 18,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Figure 1c-d",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Figure 4a-b",
+              "state": "visible",
+              "formula_cells": 270,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 21,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 18,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Figure 4c",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            }
+          ],
+          "sheet_count": 4,
+          "formula_cells": 360,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 30,
+          "rng_functions": {},
+          "formula_functions": {
+            "AVERAGE": 31,
+            "STDEV": 31
+          },
+          "rng_samples": [],
+          "formula_samples": [
+            {
+              "sheet": "Figure 1b",
+              "cell": "B11",
+              "formula": "B7/342.7",
+              "cached_value": "1.3075336039726855E-2"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "C11",
+              "formula": "C7/342.7",
+              "cached_value": "1.0088755318561092E-2"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "F11",
+              "formula": "F7/342.7",
+              "cached_value": "0.90921969570495487"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "M11",
+              "formula": "M7/178.4",
+              "cached_value": "2.9837541221640748E-3"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "N11",
+              "formula": "N7/178.4",
+              "cached_value": "8.313622132352174E-3"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "B12",
+              "formula": "B8/342.7",
+              "cached_value": "1.3852487031560929E-2"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "F12",
+              "formula": "F8/342.7",
+              "cached_value": "0.91139614912890154"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "M12",
+              "formula": "M8/178.4",
+              "cached_value": "2.4542407531218326E-3"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "F13",
+              "formula": "F9/342.7",
+              "cached_value": "0.95059847191626634"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "B15",
+              "formula": "AVERAGE(B11:B13)",
+              "cached_value": "1.3835253620074447E-2"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "C15",
+              "formula": "AVERAGE(C11:C13)",
+              "cached_value": "9.870158426645452E-3"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "M15",
+              "formula": "AVERAGE(M11:M13)",
+              "cached_value": "2.6197140069099977E-3"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "N15",
+              "formula": "AVERAGE(N11:N13)",
+              "cached_value": "6.4374898267207598E-3"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "B16",
+              "formula": "STDEV(B11:B13)",
+              "cached_value": "7.5144909809970355E-4"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "C16",
+              "formula": "STDEV(C11:C13)",
+              "cached_value": "2.1577665628881302E-4"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "M16",
+              "formula": "STDEV(M11:M13)",
+              "cached_value": "3.1570191772134281E-4"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "N16",
+              "formula": "STDEV(N11:N13)",
+              "cached_value": "2.0347431696634472E-3"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "B11",
+              "formula": "B7/335.4",
+              "cached_value": "8.0869526666829134E-3"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "C11",
+              "formula": "C7/335.4",
+              "cached_value": "1.1631053035925787E-2"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "M11",
+              "formula": "M7/606.9",
+              "cached_value": "1.2808737567573022E-4"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "N11",
+              "formula": "N7/606.9",
+              "cached_value": "1.3308495308143231E-2"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "Q11",
+              "formula": "Q7/606.9",
+              "cached_value": "0.70803117085228695"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "B12",
+              "formula": "B8/335.4",
+              "cached_value": "8.0340744149193389E-3"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "M12",
+              "formula": "M8/606.9",
+              "cached_value": "7.9458220633628457E-5"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "B15",
+              "formula": "AVERAGE(B11:B13)",
+              "cached_value": "8.3219873336888173E-3"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "C15",
+              "formula": "AVERAGE(C11:C13)",
+              "cached_value": "1.1442969521623873E-2"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "M15",
+              "formula": "AVERAGE(M11:M13)",
+              "cached_value": "8.5942243194887593E-5"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "N15",
+              "formula": "AVERAGE(N11:N13)",
+              "cached_value": "1.2546452664235196E-2"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "Q15",
+              "formula": "AVERAGE(Q11:Q13)",
+              "cached_value": "0.68858538467774688"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "R15",
+              "formula": "AVERAGE(R11:R13)",
+              "cached_value": "0.33887967651844814"
+            }
+          ],
+          "derived_formula_samples": [
+            {
+              "sheet": "Figure 1b",
+              "cell": "B11",
+              "formula": "B7/342.7",
+              "cached_value": "1.3075336039726855E-2",
+              "source_cell": "B7",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "C11",
+              "formula": "C7/342.7",
+              "cached_value": "1.0088755318561092E-2",
+              "source_cell": "C7",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "F11",
+              "formula": "F7/342.7",
+              "cached_value": "0.90921969570495487",
+              "source_cell": "F7",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "M11",
+              "formula": "M7/178.4",
+              "cached_value": "2.9837541221640748E-3",
+              "source_cell": "M7",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "N11",
+              "formula": "N7/178.4",
+              "cached_value": "8.313622132352174E-3",
+              "source_cell": "N7",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "B12",
+              "formula": "B8/342.7",
+              "cached_value": "1.3852487031560929E-2",
+              "source_cell": "B8",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "F12",
+              "formula": "F8/342.7",
+              "cached_value": "0.91139614912890154",
+              "source_cell": "F8",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "M12",
+              "formula": "M8/178.4",
+              "cached_value": "2.4542407531218326E-3",
+              "source_cell": "M8",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 1b",
+              "cell": "F13",
+              "formula": "F9/342.7",
+              "cached_value": "0.95059847191626634",
+              "source_cell": "F9",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "B11",
+              "formula": "B7/335.4",
+              "cached_value": "8.0869526666829134E-3",
+              "source_cell": "B7",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "C11",
+              "formula": "C7/335.4",
+              "cached_value": "1.1631053035925787E-2",
+              "source_cell": "C7",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "M11",
+              "formula": "M7/606.9",
+              "cached_value": "1.2808737567573022E-4",
+              "source_cell": "M7",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "N11",
+              "formula": "N7/606.9",
+              "cached_value": "1.3308495308143231E-2",
+              "source_cell": "N7",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "Q11",
+              "formula": "Q7/606.9",
+              "cached_value": "0.70803117085228695",
+              "source_cell": "Q7",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "B12",
+              "formula": "B8/335.4",
+              "cached_value": "8.0340744149193389E-3",
+              "source_cell": "B8",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "M12",
+              "formula": "M8/606.9",
+              "cached_value": "7.9458220633628457E-5",
+              "source_cell": "M8",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "B28",
+              "formula": "B24/257.1",
+              "cached_value": "6.986693453932157E-3",
+              "source_cell": "B24",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "C28",
+              "formula": "C24/257.1",
+              "cached_value": "1.130869374804375E-2",
+              "source_cell": "C24",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "M28",
+              "formula": "M24/486",
+              "cached_value": "3.8499326791868209E-5",
+              "source_cell": "M24",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "N28",
+              "formula": "N24/486",
+              "cached_value": "1.3703965662472469E-2",
+              "source_cell": "N24",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "Q28",
+              "formula": "Q24/486",
+              "cached_value": "0.68044523329441264",
+              "source_cell": "Q24",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "B29",
+              "formula": "B25/257.1",
+              "cached_value": "8.5266566807973131E-3",
+              "source_cell": "B25",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "M29",
+              "formula": "M25/486",
+              "cached_value": "2.3282416953932644E-4",
+              "source_cell": "M25",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "B45",
+              "formula": "B41/330.5",
+              "cached_value": "1.4829487657929085E-2",
+              "source_cell": "B41",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "C45",
+              "formula": "C41/330.5",
+              "cached_value": "1.0854881933496817E-2",
+              "source_cell": "C41",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "M45",
+              "formula": "M41/693.5",
+              "cached_value": "1.3762695748897302E-4",
+              "source_cell": "M41",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "N45",
+              "formula": "N41/693.5",
+              "cached_value": "1.0441141040285035E-2",
+              "source_cell": "N41",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "Q45",
+              "formula": "Q41/693.5",
+              "cached_value": "0.36253638571133873",
+              "source_cell": "Q41",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "B46",
+              "formula": "B42/330.5",
+              "cached_value": "1.434592561560975E-2",
+              "source_cell": "B42",
+              "kind": "single_reference_arithmetic"
+            },
+            {
+              "sheet": "Figure 4a-b",
+              "cell": "M46",
+              "formula": "M42/693.5",
+              "cached_value": "2.9935064528526108E-4",
+              "source_cell": "M42",
+              "kind": "single_reference_arithmetic"
+            }
+          ],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 36,
+          "numeric_findings": [],
+          "signals": [
+            "supplement_formula_derived_values",
+            "supplement_formula_present"
+          ],
+          "notes": []
+        }
+      }
+    ],
+    "signals": [
+      "supplement_formula_derived_values",
+      "supplement_formula_present"
+    ],
+    "notes": [
+      "PDFs, movies and other non-tabular supplements are not inspected."
+    ]
+  },
+  "source_data": {
+    "status": "checked",
+    "files_found": 1,
+    "files_inspected": 1,
+    "files_skipped": 0,
+    "files_failed": 0,
+    "files": [
+      {
+        "label": "Source Data (download XLSX )",
+        "filename": "41467_2022_33817_MOESM3_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "bytes": 653939,
+        "sha256": "a07d2dab05175168368263d951c4d34681ecf384876c3c2d3d41aea9a8895040",
+        "signals": [
+          "supplement_formula_derived_values",
+          "supplement_formula_present"
+        ],
+        "error": null
+      }
+    ],
+    "signals": [
+      "supplement_formula_derived_values",
+      "supplement_formula_present"
+    ],
+    "notes": [
+      "Source Data files are identified by the publisher label 'Source Data'."
+    ]
+  },
+  "signals": [
+    "supplement_formula_derived_values",
+    "supplement_formula_present"
+  ],
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

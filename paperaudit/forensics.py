@@ -208,10 +208,66 @@ def build_forensics_document(
         "generator": "paper-data-audit forensics",
         "image_reuse": image_reuse,
         "supplements": supplements,
+        "source_data": _source_data_section(supplements),
         "signals": unique_signals,
         "review_priority": _priority(unique_signals),
         "human_review": {"status": "not_reviewed"},
         "limitations": LIMITATIONS,
+    }
+
+
+def _source_data_section(supplements: dict[str, Any]) -> dict[str, Any]:
+    """Extract the explicitly labelled Source Data files for a review queue.
+
+    Source Data is the publisher-hosted workbook behind a figure or table. It is
+    often the best place to look for leftover formulas, generated values and
+    repeated blocks, so it gets its own summary and priority queue.
+    """
+    all_files = supplements.get("files") or []
+    files = [
+        item
+        for item in all_files
+        if "source data" in str(item.get("label") or "").lower()
+    ]
+    signals: set[str] = set()
+    summary_files: list[dict[str, Any]] = []
+    for item in files:
+        inspection = item.get("inspection") or {}
+        file_signals = sorted(set(inspection.get("signals") or []))
+        signals.update(file_signals)
+        summary_files.append(
+            {
+                "label": item.get("label"),
+                "filename": item.get("filename"),
+                "kind": item.get("kind"),
+                "status": item.get("status"),
+                "bytes": item.get("bytes"),
+                "sha256": item.get("sha256"),
+                "signals": file_signals,
+                "error": item.get("error"),
+            }
+        )
+    if supplements.get("status") == "not_checked":
+        status = "not_checked"
+    elif not files:
+        status = "none"
+    elif supplements.get("status") == "inspected":
+        status = "inspected"
+    else:
+        status = str(supplements.get("status") or "unknown")
+    return {
+        "status": status,
+        "files_found": len(files),
+        "files_inspected": sum(1 for f in files if f.get("status") == "inspected"),
+        "files_skipped": sum(
+            1 for f in files if str(f.get("status") or "").startswith("skipped")
+        ),
+        "files_failed": sum(1 for f in files if f.get("status") == "failed"),
+        "files": summary_files,
+        "signals": sorted(signals),
+        "notes": [
+            "Source Data files are identified by the publisher label 'Source Data'."
+        ],
     }
 
 
@@ -689,6 +745,10 @@ def build_forensics_outputs(root: Path) -> dict[str, int]:
     write_json(forensics_base(root) / "image-similarity.json", similarity)
     flags = build_forensics_flags(root, similarity)
     write_json(root / "data" / "lists" / "forensics-flags.json", flags)
+    source_data_review = build_source_data_review(root)
+    write_json(
+        root / "data" / "lists" / "source-data-review.json", source_data_review
+    )
     return {
         "figures_considered": similarity["figures_considered"],
         "exact_groups": len(similarity["exact_groups"]),
@@ -696,4 +756,112 @@ def build_forensics_outputs(root: Path) -> dict[str, int]:
         "near_pairs_total": similarity["near_pairs_total"],
         "near_pairs_written": len(similarity["near_pairs"]),
         "flagged_researchers": len(flags["entries"]),
+        "source_data_papers": source_data_review["coverage"]["papers_with_source_data"],
+    }
+
+
+def build_source_data_review(root: Path) -> dict[str, Any]:
+    """Build an explicit, complete queue of papers with publisher Source Data.
+
+    This is a prioritisation aid, not a suspicion list: every paper with a
+    Source Data label is included, whether or not any machine signal fired.
+    """
+    root = Path(root)
+    documents = _load_forensics_documents(root)
+    roster = load_roster(root) or {}
+    names = {
+        person["id"]: person for person in roster.get("researchers", [])
+    }
+    priority_order = {"high": 0, "medium": 1, "low": 2, "info": 3}
+    entries: list[dict[str, Any]] = []
+    source_dois: set[str] = set()
+    scope_dois: set[str] = set()
+    scanned_dois: set[str] = set()
+    totals = {
+        "files_found": 0,
+        "files_inspected": 0,
+        "files_skipped": 0,
+        "files_failed": 0,
+    }
+    flagged_dois: set[str] = set()
+    for path, doc in documents:
+        doi = str(doc.get("doi") or "")
+        if doi:
+            scanned_dois.add(doi)
+        section = doc.get("source_data") or {}
+        found = int(section.get("files_found") or 0)
+        if found <= 0:
+            continue
+        if doi:
+            source_dois.add(doi)
+        for key in totals:
+            totals[key] += int(section.get(key) or 0)
+        signals = sorted(set(section.get("signals") or []))
+        priority = _priority(signals)
+        if priority in ("high", "medium") and doi:
+            flagged_dois.add(doi)
+        rid = str(doc.get("researcher_id"))
+        person = names.get(rid, {})
+        entries.append(
+            {
+                "forensics_id": doc.get("forensics_id"),
+                "researcher_id": rid,
+                "name_en": person.get("name_en"),
+                "name_zh": person.get("name_zh"),
+                "doi": doc.get("doi"),
+                "title": doc.get("title"),
+                "journal": doc.get("journal"),
+                "year": doc.get("year"),
+                "review_priority": priority,
+                "signals": signals,
+                "source_data_files": found,
+                "source_data_inspected": int(section.get("files_inspected") or 0),
+                "source_data_skipped": int(section.get("files_skipped") or 0),
+                "source_data_failed": int(section.get("files_failed") or 0),
+                "forensics_file": str(path.relative_to(root)).replace("\\", "/"),
+            }
+        )
+    entries.sort(
+        key=lambda entry: (
+            priority_order.get(entry["review_priority"], 9),
+            entry["researcher_id"],
+            str(entry.get("doi") or ""),
+        )
+    )
+    for report_path in iter_report_files(root):
+        report = read_json(report_path)
+        if not report.get("is_review_article") and report.get("doi"):
+            scope_dois.add(str(report["doi"]))
+    scope = len(scope_dois)
+    scanned = len(scanned_dois)
+    return {
+        "schema_version": "1.0",
+        "institution_id": INSTITUTION_ID,
+        "generated_at": utcnow(),
+        "generator": "paper-data-audit forensics",
+        "coverage": {
+            "papers_scanned": scanned,
+            "papers_in_scope": scope,
+            "complete": scanned >= scope,
+            "papers_with_source_data": len(source_dois),
+            "source_data_files_found": totals["files_found"],
+            "source_data_files_inspected": totals["files_inspected"],
+            "source_data_files_skipped": totals["files_skipped"],
+            "source_data_files_failed": totals["files_failed"],
+            "source_data_papers_with_high_or_medium": len(flagged_dois),
+        },
+        "status_note": (
+            "Prioritised review queue of papers whose publisher page labels "
+            "Source Data files. Every such paper is included, including papers "
+            "with no machine signal; inclusion is not suspicion. Source Data is "
+            "emphasised because it is the most direct place to check leftover "
+            "formulas, generated values and repeated blocks. Human review with "
+            "an evidence bundle is required before any public watchlist entry."
+        ),
+        "method": {
+            "selection": "publisher label contains 'Source Data'",
+            "scope": "papers with at least one labelled Source Data file, all priorities",
+            "priority": "highest signal on Source Data inspection (high/medium/low/info)",
+        },
+        "entries": entries,
     }

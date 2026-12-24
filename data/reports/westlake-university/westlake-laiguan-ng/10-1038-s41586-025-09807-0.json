@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-laiguan-ng::https://openalex.org/W4416956226",
+  "researcher_id": "westlake-laiguan-ng",
+  "researcher_name_en": "Lai Guan Ng",
+  "researcher_name_zh": "黄来源",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41586-025-09807-0",
+  "openalex_work_id": "https://openalex.org/W4416956226",
+  "title": "Architecture of the neutrophil compartment",
+  "journal": "Nature",
+  "issn": [
+    "0028-0836",
+    "1476-4687"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41586-025-09807-0",
+  "data_availability": {
+    "present": true,
+    "statement": "All the transcriptomics data are available in Gene Expression Omnibus (GEO) as a Super-series GSE266680 . Data used for the hNeuMap are available at the Chinese Academy of Sciences ( https://ngdc.cncb.ac.cn/gsa-human/ ), with accession number HRA013413 . The raw sequence data used to build the human NeuMap (Extended Data Fig. 4 ) have been deposited in the Genome Sequence Archive 90 in the National Genomics Data Center 91 , China National Center for Bioinformation/Beijing Institute of Genomics, Chinese Academy of Sciences (GSA-Human: HRA013413 ). Source data are provided with this paper.",
+    "code_statement": "Visualization and analysis of NeuMAP is available at the single-cell Data Analysis and Visualization (scDAVIS) web-based tool: https://bioinfo.cnic.es/scdavisr/ .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41586-025-09807-0",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "GSA",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE266680",
+      "HRA013413"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE266680",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:34:53Z",
+        "error": null
+      },
+      {
+        "url": "https://ngdc.cncb.ac.cn/gsa-human/browse/HRA013413",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-24T05:34:53Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "https://ngdc.cncb.ac.cn/gsa-human/"
+    ],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE266680",
+      "https://ngdc.cncb.ac.cn/gsa-human/",
+      "https://ngdc.cncb.ac.cn/gsa-human/browse/HRA013413",
+      "https://www.nature.com/articles/s41586-025-09807-0"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:34:57Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4416956226"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41586-025-09807-0"
+    }
+  ]
+}

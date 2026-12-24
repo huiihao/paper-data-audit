@@ -10,12 +10,14 @@
 > “数据可用性声明（Data availability statement, DAS）”是否指向可公开访问、
 > 可核验的数据或明确的受控访问途径？
 
-它不判断数据本身是否真实、是否完整、是否支持论文结论，也不判断作者是否有造假行为。
+数据可得性部分不判断数据本身是否真实、是否完整、是否支持论文结论，也不判断作者是否有
+造假行为；独立的图像/表格/数值取证线索层见 [forensics.md](forensics.md)，只做事后分诊，
+同样不判断造假。
 
 当前实现范围：
 
 - 机构：西湖大学（Westlake University，ROR `https://ror.org/05hfa4n20`）
-- 院系：生命科学学院公开教员名册（以及名册中的联合聘任人员）
+- 院系：生命科学学院与医学院公开教员名册（含联合聘任人员；名册以 `roster.json` 为准）
 - 期刊系列：OpenAlex 标记的 Nature Portfolio
 - 年份：2015-01-01 起（可用 `--since` 修改）
 - 论文类型：OpenAlex `type` 为 `article`；`review` 单列为 `not_applicable`
@@ -24,11 +26,15 @@
 
 ### 2.1 名册（roster）
 
-- 来源：`https://sls.westlake.edu.cn/Our_Faculty/json_401.json`
+- 来源：生命科学学院公开 JSON 接口（`https://sls.westlake.edu.cn/Our_Faculty/json_401.json`）
+  与医学院公开教员页面（`https://medicine.westlake.edu.cn/Faculty/` 及英文版）；两者按
+  个人页面 slug / 姓名合并。
 - 需要浏览器 User-Agent 与 `Referer`，否则服务器会返回 403。
 - 只保留姓名、职称、院系、实验室、个人页面等公开学术信息。
 - **不保存** 邮箱、照片等与数据可得性审计无关的个人信息。
 - `researcher_id` 由个人页面 slug 生成，例如 `westlake-kunliang-guan`。
+- 医学院只在名册中新增公开的学术身份、院系、职称与个人页面；不会因为“医学院”身份而
+  改变论文纳入标准（仍为西湖大学 ROR 下的 Nature Portfolio 论文）。
 
 ### 2.2 作者身份解析（OpenAlex）
 

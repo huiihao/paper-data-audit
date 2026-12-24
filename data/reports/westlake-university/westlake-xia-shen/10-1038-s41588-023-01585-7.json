@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-xia-shen::https://openalex.org/W4390582245",
+  "researcher_id": "westlake-xia-shen",
+  "researcher_name_en": "Xia Shen",
+  "researcher_name_zh": "沈侠",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41588-023-01585-7",
+  "openalex_work_id": "https://openalex.org/W4390582245",
+  "title": "A compendium of genetic regulatory effects across pig tissues",
+  "journal": "Nature Genetics",
+  "issn": [
+    "1061-4036",
+    "1546-1718"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41588-023-01585-7",
+  "data_availability": {
+    "present": true,
+    "statement": "All raw data analyzed in this study are publicly available for download without restrictions from SRA ( https://www.ncbi.nlm.nih.gov/sra/ ) and BIGD ( https://bigd.big.ac.cn/bioproject/ ) databases. Details of RNA-seq, WGS, WGBS, single-cell RNA-seq and Hi-C datasets can be found in Supplementary Tables 1 , 2 , 5 , 8 and 9 , respectively. All the WGS data newly generated in this study are available under CNCB GSA ( https://ngdc.cncb.ac.cn/ ) accessions PRJCA016120, PRJCA016130, PRJCA017284, PRJCA016012 and PRJCA016216. All processed data and the full summary statistics of molQTL mapping are available at http://piggtex.farmgtex.org/ .",
+    "code_statement": "All the computational scripts and codes for RNA-seq, WGS, WGBS, single-cell RNA-seq and Hi-C dataset analyses, as well as the respective quality control, molecular phenotype normalization, genotype imputation, molQTL mapping, functional enrichment, colocalization, SMR and TWAS, are available at the FarmGTEx GitHub website ( https://github.com/FarmGTEx/PigGTEx-Pipeline-v0 , https://doi.org/10.6084/m9.figshare.24247771 ) 65 .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41588-023-01585-7",
+    "classification": "public_repository",
+    "repositories": [
+      "SRA",
+      "GenBank",
+      "GSA",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/sra/",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:35:53Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "https://ngdc.cncb.ac.cn/"
+    ],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/sra/",
+      "https://bigd.big.ac.cn/bioproject/",
+      "https://www.nature.com/articles/s41588-023-01585-7",
+      "https://ngdc.cncb.ac.cn/",
+      "http://piggtex.farmgtex.org/"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:35:55Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4390582245"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41588-023-01585-7"
+    }
+  ]
+}

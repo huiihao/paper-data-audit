@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-hongbin-ji::https://openalex.org/W7165118403",
+  "researcher_id": "westlake-hongbin-ji",
+  "researcher_name_en": "Hongbin Ji",
+  "researcher_name_zh": "季红斌",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-026-73271-1",
+  "openalex_work_id": "https://openalex.org/W7165118403",
+  "title": "TRIM21-mediated ubiquitination of PARP1 regulated by the PI3K/AKT-STAT5A axis suppresses small cell lung cancer",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-026-73271-1",
+  "data_availability": {
+    "present": true,
+    "statement": "All the mass spectrometry proteomics data have been deposited to the ProteomeXchange Consortium ( http://proteomecentral.proteomexchange.org ) via the iProX partner repository with the dataset identifier PXD068168. The mass spectrometry analysis was performed once ( n = 1, no biological replicates), and the potential PARP1-associated proteins are listed in Supplementary Data 1 . The RNA-seq data for 1,019 cancer cell lines and the proteomic profiles of 375 cancer cell lines were retrieved from the Cancer Cell Line Encyclopedia (CCLE) via https://portals.broadinstitute.org/ccle/data . The RNA-seq datasets were downloaded from the NCBI Gene Expression Omnibus under accessions GSE40564 , GSE60052 , GSE30219 , GDS4794 , GSE149507 , and GSE40564 ; obtained from the Genome Sequence Archive ( http://bigd.big.ac.cn/gsa-human ) under accession HRA003419 ; and obtained from the European Genome-phenome Archive under accession EGAS00001000925 . The proteomic data were secured from the OMIX database under accession OMIX002489 . All ChIP-seq data were sourced from the ChIP-Atlas database under accessions SRX831872 , SRX041292 , SRX18444036 , SRX9681372 , SRX9932045 , and SRX190177 . The information on compounds and antibodies is provided in Supplementary Data 2 . All the sequences of oligos used in this study are presented in Supplementary Data 3 . The original photographs of immunoblots are provided in the source data file. The remaining data are available within the Article, Supplementary Information, or Source Data file. Source data are provided with this paper.",
+    "code_statement": null,
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-026-73271-1",
+    "classification": "controlled_access",
+    "repositories": [
+      "SRA",
+      "GEO",
+      "GSA",
+      "PRIDE",
+      "EGA",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "SRX831872",
+      "SRX041292",
+      "SRX18444036",
+      "SRX9681372",
+      "SRX9932045",
+      "SRX190177",
+      "GSE40564",
+      "GSE60052",
+      "GSE30219",
+      "GSE149507",
+      "PXD068168",
+      "EGAS00001000925",
+      "HRA003419"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40564",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:33:39Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE60052",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:33:39Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30219",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:33:39Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GDS4794",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:33:39Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149507",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:33:41Z",
+        "error": null
+      },
+      {
+        "url": "https://ngdc.cncb.ac.cn/gsa-human/browse/HRA003419",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-24T05:33:41Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "http://proteomecentral.proteomexchange.org"
+    ],
+    "all_links": [
+      "http://proteomecentral.proteomexchange.org",
+      "https://www.nature.com/articles/s41467-026-73271-1",
+      "https://portals.broadinstitute.org/ccle/data",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40564",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE60052",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30219",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GDS4794",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149507",
+      "http://bigd.big.ac.cn/gsa-human",
+      "https://ngdc.cncb.ac.cn/gsa-human/browse/HRA003419",
+      "https://ega-archive.org/studies/EGAS00001000925",
+      "https://ngdc.cncb.ac.cn/omix/release/OMIX002489",
+      "https://chip-atlas.org/view?id=SRX831872",
+      "https://chip-atlas.org/view?id=SRX041292",
+      "https://chip-atlas.org/view?id=SRX18444036",
+      "https://chip-atlas.org/view?id=SRX9681372",
+      "https://chip-atlas.org/view?id=SRX9932045",
+      "https://chip-atlas.org/view?id=SRX190177",
+      "https://www.ncbi.nlm.nih.gov/sra/SRX831872",
+      "https://www.ncbi.nlm.nih.gov/sra/SRX041292",
+      "https://www.ncbi.nlm.nih.gov/sra/SRX18444036",
+      "https://www.ncbi.nlm.nih.gov/sra/SRX9681372",
+      "https://www.ncbi.nlm.nih.gov/sra/SRX9932045",
+      "https://www.ncbi.nlm.nih.gov/sra/SRX190177",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD068168"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "controlled_access"
+  ],
+  "paper_status": "controlled_access",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:33:42Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7165118403"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-026-73271-1"
+    }
+  ]
+}

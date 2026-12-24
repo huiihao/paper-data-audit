@@ -60,7 +60,7 @@ def _canonical_media_url(url: str, size: str = "lw1200") -> str:
         url = "https:" + url
     parts = urllib.parse.urlsplit(url)
     path = re.sub(
-        r"/(?:lw\d+|w\d+|full|original)(?=/)",
+        r"/(?:lw\d+|m\d+|w\d+|full|original)(?=/)",
         f"/{size}",
         parts.path,
         count=1,

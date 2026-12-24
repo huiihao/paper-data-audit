@@ -32,6 +32,18 @@ def _save_roster(root: Path, roster: dict[str, Any]) -> None:
 
 def get_roster(root: Path, client: HttpClient) -> dict[str, Any]:
     roster = fetch_roster(client)
+    previous = load_roster(root)
+    if previous:
+        old_by_id = {p["id"]: p for p in previous.get("researchers", [])}
+        for person in roster.get("researchers", []):
+            old = old_by_id.get(person["id"])
+            if not old:
+                continue
+            for field in ("openalex_author_id", "openalex_match", "status"):
+                if old.get(field) is not None:
+                    person[field] = old[field]
+            if not person.get("website") and old.get("website"):
+                person["website"] = old["website"]
     _save_roster(root, roster)
     return roster
 
@@ -55,6 +67,7 @@ def resolve_authors(
     *,
     researcher_ids: Iterable[str] | None = None,
     force: bool = False,
+    only_unresolved: bool = False,
     mailto: str | None = None,
     workers: int = 4,
 ) -> dict[str, int]:
@@ -62,6 +75,8 @@ def resolve_authors(
     if roster is None:
         raise RuntimeError("roster missing; run fetch-roster first")
     targets = _select(roster, researcher_ids)
+    if only_unresolved:
+        targets = [p for p in targets if not p.get("openalex_author_id")]
 
     def work(person: dict[str, Any]) -> None:
         if person.get("openalex_author_id") and not force:
@@ -261,4 +276,3 @@ def regenerate_lists(root: Path) -> dict[str, Any]:
     data = build_lists(root)
     write_lists(root, data)
     return data
-

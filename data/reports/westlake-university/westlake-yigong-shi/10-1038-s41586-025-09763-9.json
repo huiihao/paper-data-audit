@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-yigong-shi::https://openalex.org/W4416717021",
+  "researcher_id": "westlake-yigong-shi",
+  "researcher_name_en": "Yigong Shi",
+  "researcher_name_zh": "施一公",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41586-025-09763-9",
+  "openalex_work_id": "https://openalex.org/W4416717021",
+  "title": "Inhibitors supercharge kinase turnover through native proteolytic circuits",
+  "journal": "Nature",
+  "issn": [
+    "0028-0836",
+    "1476-4687"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41586-025-09763-9",
+  "data_availability": {
+    "present": true,
+    "statement": "Data associated with the drug screening such as hit scores as well as data associated with compounds or kinases are provided in Supplementary Data 1 . Drug screening data have been deposited online ( https://science.aithyra.at/KinDegData ). Additional CRISPR–Cas9 screening data generated in the revision process have been deposited alongside. All processed sequencing and proteomics data are provided in Supplementary Data 2 – 7 . Moreover, the proteomics data have been deposited to the ProteomeXchange Consortium via the PRIDE partner repository under dataset identifiers PXD062184 (in vivo biotinylation experiments), PXD053130 and PXD059599 (full proteome profiling) and PXD064676 (TAK285 chemoproteomics). Human protein fasta files were retrieved from UniProtKB (Taxonomic identified 9606, status reviewed, downloaded on 1 December 2019 or 29 April 2024; https://www.uniprot.org/ ) and have been deposited alongside the respective MS data. The Kinobeads data have been deposited at the ProteomeXchange Consortium via the MASSIVE partner repository under data set identifier MSV000095265 alongside with the used human protein fasta files (UniProtKB, Taxonomic identified 9606, status reviewed, downloaded on the 22 March 2016).",
+    "code_statement": "All analysis was performed with previously published analysis pipelines or was performed using standard data analysis processing and associated packages as described in the Methods .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41586-025-09763-9",
+    "classification": "public_repository",
+    "repositories": [
+      "PRIDE"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "PXD062184",
+      "PXD053130",
+      "PXD059599",
+      "PXD064676"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD062184",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-24T05:36:24Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD053130",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-24T05:36:24Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD059599",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-24T05:36:24Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD064676",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-24T05:36:24Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD062184",
+      "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD053130",
+      "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD059599",
+      "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD064676"
+    ],
+    "all_links": [
+      "https://www.nature.com/articles/s41586-025-09763-9",
+      "https://science.aithyra.at/KinDegData",
+      "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD062184",
+      "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD053130",
+      "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD059599",
+      "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD064676",
+      "https://www.uniprot.org/",
+      "https://massive.ucsd.edu/ProteoSAFe/QueryMSV?id=MSV000095265",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD062184",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD053130",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD059599",
+      "https://www.ebi.ac.uk/pride/archive/projects/PXD064676"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:36:28Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4416717021"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41586-025-09763-9"
+    }
+  ]
+}

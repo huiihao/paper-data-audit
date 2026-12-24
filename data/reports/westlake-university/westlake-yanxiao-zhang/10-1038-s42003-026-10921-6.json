@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-yanxiao-zhang::https://openalex.org/W7211992778",
+  "researcher_id": "westlake-yanxiao-zhang",
+  "researcher_name_en": "Yanxiao Zhang",
+  "researcher_name_zh": "张延晓",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s42003-026-10921-6",
+  "openalex_work_id": "https://openalex.org/W7211992778",
+  "title": "Conserved nuclear receptor antagonism balances Hippo and Notch to control tissue growth and tumor suppression",
+  "journal": "Communications Biology",
+  "issn": [
+    "2399-3642"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s42003-026-10921-6",
+  "data_availability": {
+    "present": true,
+    "statement": "The raw sequencing data from the CUT&Tag experiments in this study have been deposited in the National Center for Biotechnology Information (NCBI) Sequence Read Archive (SRA) with the accession number BioProject: PRJNA1414251. The numerical source data for the graphs and the uncropped and unedited blot images are included in the Supplementary Data, and confocal images of the main figure are uploaded to Figshare ( https://doi.org/10.6084/m9.figshare.32894954 ).",
+    "code_statement": "The scripts used to analyze the CUT&Tag data generated in this study are publicly available at https://github.com/zmbxa/Hr3_CutTag_Drosophila .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s42003-026-10921-6",
+    "classification": "public_repository",
+    "repositories": [
+      "SRA",
+      "GenBank",
+      "figshare",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "PRJNA1414251"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.32894954",
+        "status": "reachable",
+        "http_status": 202,
+        "checked_at": "2026-12-24T05:36:19Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1414251",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:36:19Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://doi.org/10.6084/m9.figshare.32894954",
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1414251"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:36:24Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W7211992778"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s42003-026-10921-6"
+    }
+  ]
+}

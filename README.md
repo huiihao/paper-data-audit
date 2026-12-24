@@ -17,9 +17,12 @@
 
 ## 当前范围
 
-首批对象：**西湖大学生命科学学院**全体教员（[官方名册](https://sls.westlake.edu.cn/Our_Faculty/)）。
+首批对象：**西湖大学生命科学学院**（[官方名册](https://sls.westlake.edu.cn/Our_Faculty/)）与
+**西湖大学医学院**（[官方名册](https://medicine.westlake.edu.cn/Faculty/)）的公开教员名册，
+含两院联合聘任人员。
 
-- 名册抓取自学院页面的公开 JSON 接口，119 位研究者。
+- 名册抓取自两院公开页面（生命科学学院 98 位、联合聘任 21 位、医学院新增 24 位；以
+  `roster.json` 当前内容为准）。
 - 通过 OpenAlex 机构标识（ROR `https://ror.org/05hfa4n20`）匹配作者；匹配失败者进入
   `unresolved_authors`，不会被静默忽略或归入白名单。
 - 论文范围：2015 年以来、OpenAlex 标记为 Nature Portfolio 的论文。
@@ -62,6 +65,7 @@
 | [`data/lists/unresolved-authors.json`](data/lists/unresolved-authors.json) | 尚未能确认 OpenAlex 作者身份 |
 | [`data/lists/watchlist.json`](data/lists/watchlist.json) | 人工复核并接受的证据条目，初始为空 |
 | [`data/lists/forensics-flags.json`](data/lists/forensics-flags.json) | 图像/补充表格/数值结构机器线索，状态为 `machine_signal_review`，只收 high/medium（随机数公式、图片精确/近重复），**不是嫌疑名单** |
+| [`data/lists/source-data-review.json`](data/lists/source-data-review.json) | 所有标注 Source Data 的论文的完整复核队列（含无信号论文），按 Source Data 信号优先级排序；**不是嫌疑名单** |
 
 ### 论文级状态
 

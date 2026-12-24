@@ -6,7 +6,7 @@ import urllib.parse
 from typing import Any
 
 from .http import FetchError, HttpClient
-from .util import name_key, utcnow
+from .util import name_key, strip_degrees, utcnow
 
 OPENALEX = "https://api.openalex.org"
 
@@ -15,10 +15,15 @@ def _params(base: dict[str, str], mailto: str | None) -> str:
     params = dict(base)
     if mailto:
         params["mailto"] = mailto
+    return urllib.parse.urlencode(params)
+
+
+def _request_url(endpoint: str, query: str) -> str:
+    """Add the API key only to the request URL, never to stored query metadata."""
     api_key = os.environ.get("OPENALEX_API_KEY")
     if api_key:
-        params["api_key"] = api_key
-    return urllib.parse.urlencode(params)
+        return f"{endpoint}?{query}&api_key={urllib.parse.quote(api_key, safe='')}"
+    return f"{endpoint}?{query}"
 
 
 def resolve_author(
@@ -33,9 +38,18 @@ def resolve_author(
     Conservative: when exact-name candidates are ambiguous and have similar
     publication counts, no id is returned for automatic use.
     """
+    search_name = strip_degrees(name)
+    if not search_name:
+        return {
+            "openalex_author_id": None,
+            "confidence": "none",
+            "reason": "empty name",
+            "resolved_at": utcnow(),
+            "candidates": [],
+        }
     query = _params(
         {
-            "search": name,
+            "search": search_name,
             "filter": f"last_known_institutions.ror:{ror}",
             "per_page": "10",
             "select": "id,display_name,works_count,orcid,last_known_institutions",
@@ -44,7 +58,7 @@ def resolve_author(
     )
     url = f"{OPENALEX}/authors?{query}"
     try:
-        data = client.get_json(url)
+        data = client.get_json(_request_url(f"{OPENALEX}/authors", query))
     except FetchError as exc:
         return {
             "openalex_author_id": None,
@@ -53,7 +67,7 @@ def resolve_author(
             "resolved_at": utcnow(),
             "candidates": [],
         }
-    target = name_key(name)
+    target = name_key(search_name)
     cands = []
     for a in data.get("results", []):
         exact = name_key(a.get("display_name") or "") == target
@@ -127,7 +141,7 @@ def fetch_works(
             },
             mailto,
         )
-        data = client.get_json(f"{OPENALEX}/works?{query}")
+        data = client.get_json(_request_url(f"{OPENALEX}/works", query))
         results = data.get("results", [])
         out.extend(normalize_work(w) for w in results)
         meta = data.get("meta", {})

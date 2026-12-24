@@ -43,15 +43,15 @@
       {
         "url": "https://doi.org/10.5281/zenodo.7535703",
         "status": "unverified",
-        "http_status": 403,
-        "checked_at": "2026-12-23T08:16:23Z",
-        "error": "HTTP 403"
+        "http_status": null,
+        "checked_at": "2026-12-24T05:35:29Z",
+        "error": "URLError: <urlopen error _ssl.c:1015: The handshake operation timed out>"
       },
       {
         "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJEB72096",
         "status": "reachable",
         "http_status": 200,
-        "checked_at": "2026-12-23T08:16:23Z",
+        "checked_at": "2026-12-24T05:35:29Z",
         "error": null
       }
     ],
@@ -80,7 +80,7 @@
     "decision": null,
     "notes": null
   },
-  "generated_at": "2026-12-23T08:16:27Z",
+  "generated_at": "2026-12-24T05:35:53Z",
   "generator": "paper-data-audit 0.1.0",
   "sources": [
     {

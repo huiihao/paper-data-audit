@@ -416,5 +416,28 @@
     "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
     "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
     "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
-  ]
+  ],
+  "source_data": {
+    "status": "checked",
+    "files_found": 1,
+    "files_inspected": 1,
+    "files_skipped": 0,
+    "files_failed": 0,
+    "files": [
+      {
+        "label": "Source data (download XLSX )",
+        "filename": "41467_2025_59421_MOESM4_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "bytes": 8486077,
+        "sha256": "493d854fb4125d3fd0a98811cf39ce25bd0b49f9eeb2a6b34bdf5cd0df793577",
+        "signals": [],
+        "error": null
+      }
+    ],
+    "signals": [],
+    "notes": [
+      "Source Data files are identified by the publisher label 'Source Data'."
+    ]
+  }
 }

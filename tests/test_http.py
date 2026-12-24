@@ -43,14 +43,18 @@ class HttpClientTests(unittest.TestCase):
             server.shutdown()
             server.server_close()
 
-    def test_openalex_api_key_is_added_from_environment(self):
+    def test_openalex_api_key_is_added_only_to_request_url(self):
         with mock.patch.dict("os.environ", {"OPENALEX_API_KEY": "test-key"}):
             query = openalex._params({"filter": "x"}, "me@example.org")
-        self.assertIn("api_key=test-key", query)
+            url = openalex._request_url("https://api.openalex.org/authors", query)
+        self.assertNotIn("api_key", query)
         self.assertIn("mailto=me%40example.org", query)
+        self.assertIn("api_key=test-key", url)
         with mock.patch.dict("os.environ", {}, clear=True):
             query = openalex._params({"filter": "x"}, None)
+            url = openalex._request_url("https://api.openalex.org/authors", query)
         self.assertNotIn("api_key", query)
+        self.assertNotIn("api_key", url)
 
 
 if __name__ == "__main__":

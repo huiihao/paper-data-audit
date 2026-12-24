@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-kaiyuan-sun::https://openalex.org/W4408912722",
+  "researcher_id": "westlake-kaiyuan-sun",
+  "researcher_name_en": "Kaiyuan Sun",
+  "researcher_name_zh": "孙开元",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-026-76037-x",
+  "openalex_work_id": "https://openalex.org/W4408912722",
+  "title": "The roles of pre-season immunity, age, viral shedding, and community exposures in shaping influenza household transmission dynamics",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2026,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-026-76037-x",
+  "data_availability": {
+    "present": true,
+    "statement": "The PHIRST Cohort Data are available under restricted access as the individual-level data cannot be publicly shared due to ethical restrictions and the potential for identifying included individuals. Access to the individual participant data, and a data dictionary defining each field in the dataset, requires provision of protocol and ethics approval for the proposed use. To request individual participant data access, please submit a proposal to CC ([redacted-email]), who will respond within 1 month of request. Upon approval, data can be made available through a data sharing agreement. Source Data are provided with this paper; these data are aggregate, de-identified and/or model-derived estimates sufficient to reproduce all data-driven figures and tables presented in the manuscript. For the underlying models requiring individual-level participant data, pseudo-data, structured in the same format as the clinical data, can be found at https://github.com/msauter19/phirst-flu-shed-trans . Source data are provided with this paper.",
+    "code_statement": "All the statistical analysis for this study and the figures were performed in R (version 4.3.1, RStudio 2023.6.2.561). The corresponding code to reproduce all figures, as well as executable code using pseudo data to validate the viral shedding kinetics model, viral shedding regression models, and household transmission model, can be found at https://github.com/msauter19/phirst-flu-shed-trans .",
+    "redacted": true,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-026-76037-x",
+    "classification": "public_repository",
+    "repositories": [
+      "linked repository"
+    ],
+    "code_repositories": [
+      "GitHub"
+    ],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://github.com/msauter19/phirst-flu-shed-trans",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-24T05:34:46Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://github.com/msauter19/phirst-flu-shed-trans",
+      "https://www.nature.com/articles/s41467-026-76037-x"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:34:53Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4408912722"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-026-76037-x"
+    }
+  ]
+}

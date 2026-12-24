@@ -41,6 +41,23 @@ class RosterTests(unittest.TestCase):
         self.assertNotIn("photo_url", person)
         self.assertIsNone(person["openalex_author_id"])
 
+    def test_uses_latin_doctitle_when_english_name_is_empty(self):
+        payload = {
+            "data": {
+                "ldata": [
+                    {
+                        "recurl": "https://sls.westlake.edu.cn/Our_Faculty/Kiryl-D-Piatkevich.shtml",
+                        "en_name": "",
+                        "doctitle": "Kiryl D. Piatkevich, Ph. D.",
+                        "school": "生命科学学院",
+                    }
+                ]
+            }
+        }
+        roster = fetch_roster(FakeClient(payload))
+        person = roster["researchers"][0]
+        self.assertEqual(person["name_en"], "Kiryl D. Piatkevich")
+
 
 if __name__ == "__main__":
     unittest.main()

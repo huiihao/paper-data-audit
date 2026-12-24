@@ -266,6 +266,24 @@ class RepositoryValidationTests(unittest.TestCase):
             errors = validate_repository(root)
             self.assertTrue(any("verified_public requires" in e for e in errors))
 
+    def test_api_key_in_data_is_rejected(self):
+        with temp_dir() as tmp:
+            root = Path(tmp)
+            make_repo(root)
+            path = (
+                root
+                / "data"
+                / "reports"
+                / "westlake-university"
+                / "westlake-test"
+                / "paper.json"
+            )
+            report = read_json(path)
+            report["landing_page_url"] = "https://example.org/x?api_key=test"
+            write_json(path, report)
+            errors = validate_repository(root)
+            self.assertTrue(any("API key" in error for error in errors))
+
     def test_watchlist_evidence_hash(self):
         with temp_dir() as tmp:
             root = Path(tmp)

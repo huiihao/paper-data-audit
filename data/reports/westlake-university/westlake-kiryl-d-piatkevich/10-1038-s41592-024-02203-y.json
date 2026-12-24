@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-kiryl-d-piatkevich::https://openalex.org/W4392163682",
+  "researcher_id": "westlake-kiryl-d-piatkevich",
+  "researcher_name_en": "Kiryl D. Piatkevich",
+  "researcher_name_zh": "Kiryl D. Piatkevich",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41592-024-02203-y",
+  "openalex_work_id": "https://openalex.org/W4392163682",
+  "title": "Bright and stable monomeric green fluorescent protein derived from StayGold",
+  "journal": "Nature Methods",
+  "issn": [
+    "1548-7091",
+    "1548-7105"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "green",
+  "landing_page_url": "https://doi.org/10.1038/s41592-024-02203-y",
+  "data_availability": {
+    "present": true,
+    "statement": "The PDB IDs are 8QBJ , 8Q79 and 8QDD for atomic structures of mBaoJin crystallized at pH 4.6, pH 6.5 and pH 8.5, respectively. The total size of the files acquired for this study exceeds the 20-GB limit of the FigShare repository, therefore only the most essential raw datasets, including source files for supplementary figures and raw unprocessed images, are available at figshare ( https://doi.org/10.6084/m9.figshare.25001768 ). The remaining files are available from the corresponding author upon request. All plasmids used in this study are available from WeKwikGene ( https://wekwikgene.wllsb.edu.cn/ ). Source data are provided with this paper.",
+    "code_statement": "Custom code used in this study for BaLM imaging reconstruction is available at https://github.com/Perfus/mBaoJin .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41592-024-02203-y",
+    "classification": "public_repository",
+    "repositories": [
+      "figshare",
+      "PDB",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://www.rcsb.org/structure/8QBJ",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:35:19Z",
+        "error": null
+      },
+      {
+        "url": "https://www.rcsb.org/structure/8Q79",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:35:19Z",
+        "error": null
+      },
+      {
+        "url": "https://www.rcsb.org/structure/8QDD",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:35:19Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.25001768",
+        "status": "reachable",
+        "http_status": 202,
+        "checked_at": "2026-12-24T05:35:19Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.rcsb.org/structure/8QBJ",
+      "https://www.rcsb.org/structure/8Q79",
+      "https://www.rcsb.org/structure/8QDD",
+      "https://doi.org/10.6084/m9.figshare.25001768",
+      "https://wekwikgene.wllsb.edu.cn/",
+      "https://www.nature.com/articles/s41592-024-02203-y"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "partial_on_request_clause"
+  ],
+  "paper_status": "needs_review",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:35:27Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4392163682"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41592-024-02203-y"
+    }
+  ]
+}

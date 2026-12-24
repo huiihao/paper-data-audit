@@ -3302,5 +3302,191 @@
     "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
     "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
     "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
-  ]
+  ],
+  "source_data": {
+    "status": "checked",
+    "files_found": 14,
+    "files_inspected": 13,
+    "files_skipped": 1,
+    "files_failed": 0,
+    "files": [
+      {
+        "label": "Source Data Fig. 1 (download XLSX )",
+        "filename": "41589_2025_2017_MOESM5_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "bytes": 199503,
+        "sha256": "95e001f8a823f70a3b5cdb8ac1e1d697c513672cde9e344a7df38635e634c193",
+        "signals": [
+          "supplement_digit_bias",
+          "supplement_numeric_anomalies"
+        ],
+        "error": null
+      },
+      {
+        "label": "Source Data Fig. 2 (download XLSX )",
+        "filename": "41589_2025_2017_MOESM6_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "bytes": 206922,
+        "sha256": "d5396bb4999a33daab1260183b8a474db51bb6049a15a6a22765ad9929d1e450",
+        "signals": [],
+        "error": null
+      },
+      {
+        "label": "Source Data Fig. 3 (download XLSX )",
+        "filename": "41589_2025_2017_MOESM7_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "bytes": 83012,
+        "sha256": "befd02f6a32a268a56974b2153ae0eedaa60b7d419596d43c377a0df9e9b45c4",
+        "signals": [],
+        "error": null
+      },
+      {
+        "label": "Source Data Fig. 4 (download XLSX )",
+        "filename": "41589_2025_2017_MOESM8_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "bytes": 21763,
+        "sha256": "98bb04566d948a430792ab57a584b30173ac1eef0e235885e75840d82933ffd1",
+        "signals": [
+          "supplement_formula_derived_values",
+          "supplement_formula_present"
+        ],
+        "error": null
+      },
+      {
+        "label": "Source Data Fig. 5 (download XLSX )",
+        "filename": "41589_2025_2017_MOESM9_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "bytes": 41264,
+        "sha256": "5929a283fef42c9ea450b477eabd7ffe406f323f8ab251de84a99ac7650da2dd",
+        "signals": [
+          "supplement_numeric_anomalies",
+          "supplement_repeated_value_blocks"
+        ],
+        "error": null
+      },
+      {
+        "label": "Source Data Fig. 6 (download XLSX )",
+        "filename": "41589_2025_2017_MOESM10_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "bytes": 30908,
+        "sha256": "9d0ca274308fa6d5693217c7bb87fa1d324097ec64c39e3d41da4c2b1753e19c",
+        "signals": [
+          "supplement_digit_bias",
+          "supplement_formula_derived_values",
+          "supplement_formula_present",
+          "supplement_numeric_anomalies"
+        ],
+        "error": null
+      },
+      {
+        "label": "Source Data Extended Data Fig. 1 (download XLSX )",
+        "filename": "41589_2025_2017_MOESM11_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "bytes": 171041,
+        "sha256": "82de9ff0d322272d5e21a31635513e5465f9900398e52a42cd1ccbf58039ede9",
+        "signals": [
+          "supplement_digit_bias",
+          "supplement_numeric_anomalies",
+          "supplement_repeated_value_blocks"
+        ],
+        "error": null
+      },
+      {
+        "label": "Source Data Extended Data Fig. 2 (download XLSX )",
+        "filename": "41589_2025_2017_MOESM12_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "bytes": 171464,
+        "sha256": "c903baa10e05c3ed6ac7fedfc25222e3bd05c5d7ba52f1e899c88561ac85e18d",
+        "signals": [],
+        "error": null
+      },
+      {
+        "label": "Source Data Extended Data Fig. 3 (download XLSX )",
+        "filename": "41589_2025_2017_MOESM13_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "bytes": 148154,
+        "sha256": "239efc66c35680a45b63bab5112866fe664d1c41ec29afd3ebd30fd8dbe4e1bb",
+        "signals": [
+          "supplement_numeric_anomalies",
+          "supplement_repeated_value_blocks"
+        ],
+        "error": null
+      },
+      {
+        "label": "Source Data Extended Data Fig. 4 (download XLSX )",
+        "filename": "41589_2025_2017_MOESM14_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "bytes": 95659,
+        "sha256": "d2e0d6afd683f543ddcca6724d86eb1847d345ac64e02d951424f9ce839bdfce",
+        "signals": [],
+        "error": null
+      },
+      {
+        "label": "Source Data Extended Data Fig. 6 (download XLSX )",
+        "filename": "41589_2025_2017_MOESM15_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "bytes": 9991,
+        "sha256": "0f303b2ac7c4e58867e9de80fac50087d433c0df4a71122bf736ed2efb75d054",
+        "signals": [
+          "supplement_formula_derived_values",
+          "supplement_formula_present"
+        ],
+        "error": null
+      },
+      {
+        "label": "Source Data Extended Data Fig. 7 (download XLSX )",
+        "filename": "41589_2025_2017_MOESM16_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "bytes": 22662,
+        "sha256": "298062cce8f8cd7a126a625ef5c00ed837366609702481a47265532c02f0b32d",
+        "signals": [
+          "supplement_numeric_anomalies",
+          "supplement_repeated_value_blocks"
+        ],
+        "error": null
+      },
+      {
+        "label": "Source Data Extended Data Fig. 9 (download XLSX )",
+        "filename": "41589_2025_2017_MOESM17_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "bytes": 15231,
+        "sha256": "b4600649b117273089afa20b1ca5d1fa620538d6e33ea4e12ff09d0379998f25",
+        "signals": [],
+        "error": null
+      },
+      {
+        "label": "Source Data Extended Data Fig. 10 (download PDF )",
+        "filename": "41589_2025_2017_MOESM18_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "bytes": null,
+        "sha256": null,
+        "signals": [],
+        "error": null
+      }
+    ],
+    "signals": [
+      "supplement_digit_bias",
+      "supplement_formula_derived_values",
+      "supplement_formula_present",
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks"
+    ],
+    "notes": [
+      "Source Data files are identified by the publisher label 'Source Data'."
+    ]
+  }
 }

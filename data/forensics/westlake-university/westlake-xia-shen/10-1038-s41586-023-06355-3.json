@@ -1,0 +1,1289 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-xia-shen::https://openalex.org/W4386485278",
+  "researcher_id": "westlake-xia-shen",
+  "researcher_name_en": "Xia Shen",
+  "researcher_name_zh": "沈侠",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41586-023-06355-3",
+  "openalex_work_id": "https://openalex.org/W4386485278",
+  "title": "A second update on mapping the human genetic architecture of COVID-19",
+  "journal": "Nature",
+  "year": 2023,
+  "article_url": "https://www.nature.com/articles/s41586-023-06355-3",
+  "checked_at": "2026-12-24T05:27:06Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 3,
+    "figures_fetched": 3,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41586-023-06355-3/MediaObjects/41586_2023_6355_Fig1_HTML.png",
+        "filename": "41586_2023_6355_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "9c5df9677fcd6bbb1628b1520f22ee06f798e29fd41f7ac53609348d0c8eede6",
+        "bytes": 227500,
+        "width": 1200,
+        "height": 464,
+        "dhash": "50ba6a9a26e4b4e2",
+        "phash": "e76ea3a31c648c31",
+        "detail_stddev": 42.931,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41586-023-06355-3/MediaObjects/41586_2023_6355_Fig2_HTML.png",
+        "filename": "41586_2023_6355_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "726cf064cec714d2917440665d608999fff0e01120a9a9ab5df167dd654cdb93",
+        "bytes": 448799,
+        "width": 1200,
+        "height": 1092,
+        "dhash": "c0e9c81e49448958",
+        "phash": "f68ae052aec52e34",
+        "detail_stddev": 32.253,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 1",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41586-023-06355-3/MediaObjects/41586_2023_6355_Fig3_ESM.jpg",
+        "filename": "41586_2023_6355_Fig3_ESM.jpg",
+        "status": "hashed",
+        "sha256": "7d56d29cb5f863b58bbbff177affd19febdb135e6352273386a351be81d2820a",
+        "bytes": 142061,
+        "width": 1200,
+        "height": 502,
+        "dhash": "131b58193dc84848",
+        "phash": "e831363696c4785e",
+        "detail_stddev": 46.381,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "checked",
+    "files_found": 4,
+    "files_inspected": 1,
+    "files_skipped": 3,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-06355-3/MediaObjects/41586_2023_6355_MOESM1_ESM.pdf",
+        "label": "Supplementary Information (download PDF )",
+        "filename": "41586_2023_6355_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-06355-3/MediaObjects/41586_2023_6355_MOESM2_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "41586_2023_6355_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-06355-3/MediaObjects/41586_2023_6355_MOESM3_ESM.pdf",
+        "label": "Supplementary Fig. 8 (download PDF )",
+        "filename": "41586_2023_6355_MOESM3_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-06355-3/MediaObjects/41586_2023_6355_MOESM4_ESM.xlsx",
+        "label": "Supplementary Tables (download XLSX )",
+        "filename": "41586_2023_6355_MOESM4_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "936046e4a882a811c0de7e3f69f9d1734dc0782300817267d6c91b12a848946e",
+        "bytes": 1161074,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "S1_study_descriptive",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 7,
+              "numeric_findings": 2,
+              "protected": false
+            },
+            {
+              "name": "S2_main_table_results",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 11,
+              "numeric_findings": 4,
+              "protected": false
+            },
+            {
+              "name": "S3_R6_R7_comparison",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 15,
+              "numeric_findings": 1,
+              "protected": false
+            },
+            {
+              "name": "S4_false_positive_loci",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 6,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S5_lead_variants_classification",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 13,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S6_between_ancestry_heterogenei",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 54,
+              "numeric_findings": 29,
+              "protected": false
+            },
+            {
+              "name": "S7_heritability",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 4,
+              "protected": false
+            },
+            {
+              "name": "S8_egenes",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 2,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S9_phewas",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S10_rg_results",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 5,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S11_MR_results",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 14,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "S12_competing_interests",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            }
+          ],
+          "sheet_count": 12,
+          "formula_cells": 0,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 1,
+          "protected_sheets": [],
+          "numeric_columns_checked": 135,
+          "numeric_findings": [
+            {
+              "sheet": "S1_study_descriptive",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "F",
+                "H"
+              ],
+              "positions": [
+                21,
+                39
+              ],
+              "block_length": 6,
+              "rows": 37,
+              "sample": [
+                1336,
+                352,
+                41384,
+                3698,
+                3317,
+                113882
+              ],
+              "detail": "block of 6 consecutive values appears in columns F (rows 21-26) and H (rows 39-44)"
+            },
+            {
+              "sheet": "S1_study_descriptive",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "F",
+                "H"
+              ],
+              "positions": [
+                30,
+                58
+              ],
+              "block_length": 5,
+              "rows": 37,
+              "sample": [
+                768,
+                900,
+                1413,
+                2610,
+                2149
+              ],
+              "detail": "block of 5 consecutive values appears in columns F (rows 30-34) and H (rows 58-62)"
+            },
+            {
+              "sheet": "S2_main_table_results",
+              "column": "B",
+              "kind": "terminal_digit_bias",
+              "rows": 153,
+              "detail": "last-digit counts [6, 30, 12, 18, 15, 3, 18, 18, 3, 30]; chi-square=55.8, p=8.48e-09 under a uniform 0-9 null (alpha=0.0001)",
+              "sample": [
+                6,
+                30,
+                12,
+                18,
+                15,
+                3,
+                18,
+                18,
+                3,
+                30
+              ],
+              "test": "chi_square_terminal_digit_uniformity",
+              "statistic": 55.823529,
+              "p_value": 8.482781948821585e-09,
+              "counts": [
+                6,
+                30,
+                12,
+                18,
+                15,
+                3,
+                18,
+                18,
+                3,
+                30
+              ]
+            },
+            {
+              "sheet": "S2_main_table_results",
+              "column": "C",
+              "kind": "benford_leading_digit_bias",
+              "rows": 153,
+              "detail": "leading-digit counts [51, 21, 24, 30, 3, 9, 9, 6, 0]; chi-square=33.1, p=6.03e-05 under Benford's law (alpha=0.0001)",
+              "sample": [
+                51,
+                21,
+                24,
+                30,
+                3,
+                9,
+                9,
+                6,
+                0
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 33.052591,
+              "p_value": 6.025885679734259e-05,
+              "counts": [
+                51,
+                21,
+                24,
+                30,
+                3,
+                9,
+                9,
+                6,
+                0
+              ]
+            },
+            {
+              "sheet": "S2_main_table_results",
+              "column": "F",
+              "kind": "benford_leading_digit_bias",
+              "rows": 153,
+              "detail": "leading-digit counts [21, 18, 42, 21, 15, 18, 12, 6, 0]; chi-square=61.7, p=2.2e-10 under Benford's law (alpha=0.0001)",
+              "sample": [
+                21,
+                18,
+                42,
+                21,
+                15,
+                18,
+                12,
+                6,
+                0
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 61.657424,
+              "p_value": 2.2023047751291622e-10,
+              "counts": [
+                21,
+                18,
+                42,
+                21,
+                15,
+                18,
+                12,
+                6,
+                0
+              ]
+            },
+            {
+              "sheet": "S2_main_table_results",
+              "column": "L",
+              "kind": "benford_leading_digit_bias",
+              "rows": 153,
+              "detail": "leading-digit counts [61, 15, 12, 24, 3, 7, 4, 18, 9]; chi-square=42.8, p=9.49e-07 under Benford's law (alpha=0.0001)",
+              "sample": [
+                61,
+                15,
+                12,
+                24,
+                3,
+                7,
+                4,
+                18,
+                9
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 42.820607,
+              "p_value": 9.494641688633879e-07,
+              "counts": [
+                61,
+                15,
+                12,
+                24,
+                3,
+                7,
+                4,
+                18,
+                9
+              ]
+            },
+            {
+              "sheet": "S3_R6_R7_comparison",
+              "column": "Q",
+              "kind": "arithmetic_sequence",
+              "rows": 51,
+              "detail": "consecutive difference is approximately -1e-09",
+              "sample": [
+                4.5e-08,
+                2e-09,
+                0,
+                0,
+                0,
+                6e-09,
+                0,
+                0
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "AK",
+              "kind": "repeated_values",
+              "rows": 51,
+              "detail": "12 unique values among 51 rows; most common value occurs 22 times",
+              "sample": [
+                3077,
+                3952,
+                22522,
+                10377,
+                2201,
+                3952,
+                3077,
+                3077
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "AL",
+              "kind": "repeated_values",
+              "rows": 51,
+              "detail": "5 unique values among 51 rows; most common value occurs 30 times",
+              "sample": [
+                15447,
+                13486,
+                1579,
+                1483,
+                147,
+                1579,
+                15447,
+                15447
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "AM",
+              "kind": "terminal_digit_bias",
+              "rows": 51,
+              "detail": "last-digit counts [0, 0, 1, 14, 4, 3, 1, 2, 0, 26]; chi-square=126, p=7.65e-23 under a uniform 0-9 null (alpha=0.0001)",
+              "sample": [
+                0,
+                0,
+                1,
+                14,
+                4,
+                3,
+                1,
+                2,
+                0,
+                26
+              ],
+              "test": "chi_square_terminal_digit_uniformity",
+              "statistic": 126.058824,
+              "p_value": 7.6529488201768e-23,
+              "counts": [
+                0,
+                0,
+                1,
+                14,
+                4,
+                3,
+                1,
+                2,
+                0,
+                26
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "AO",
+              "kind": "repeated_values",
+              "rows": 51,
+              "detail": "12 unique values among 51 rows; most common value occurs 30 times",
+              "sample": [
+                1974,
+                9860,
+                9072,
+                1551,
+                352,
+                1974,
+                1974,
+                1974
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "AO",
+              "kind": "terminal_digit_bias",
+              "rows": 51,
+              "detail": "last-digit counts [10, 2, 4, 1, 30, 1, 1, 1, 1, 0]; chi-square=150, p=8.9e-28 under a uniform 0-9 null (alpha=0.0001)",
+              "sample": [
+                10,
+                2,
+                4,
+                1,
+                30,
+                1,
+                1,
+                1,
+                1,
+                0
+              ],
+              "test": "chi_square_terminal_digit_uniformity",
+              "statistic": 149.980392,
+              "p_value": 8.902503320525194e-28,
+              "counts": [
+                10,
+                2,
+                4,
+                1,
+                30,
+                1,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "AQ",
+              "kind": "repeated_values",
+              "rows": 51,
+              "detail": "12 unique values among 51 rows; most common value occurs 22 times",
+              "sample": [
+                66686,
+                203384,
+                107107,
+                74556,
+                61626,
+                203384,
+                66686,
+                66686
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "AR",
+              "kind": "repeated_values",
+              "rows": 51,
+              "detail": "3 unique values among 51 rows; most common value occurs 36 times",
+              "sample": [
+                1952,
+                3271,
+                768,
+                1952,
+                1952,
+                1952
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "AS",
+              "kind": "terminal_digit_bias",
+              "rows": 51,
+              "detail": "last-digit counts [1, 1, 6, 0, 13, 18, 1, 2, 3, 6]; chi-square=62.9, p=3.65e-10 under a uniform 0-9 null (alpha=0.0001)",
+              "sample": [
+                1,
+                1,
+                6,
+                0,
+                13,
+                18,
+                1,
+                2,
+                3,
+                6
+              ],
+              "test": "chi_square_terminal_digit_uniformity",
+              "statistic": 62.921569,
+              "p_value": 3.6536167134389833e-10,
+              "counts": [
+                1,
+                1,
+                6,
+                0,
+                13,
+                18,
+                1,
+                2,
+                3,
+                6
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "AT",
+              "kind": "terminal_digit_bias",
+              "rows": 51,
+              "detail": "last-digit counts [25, 5, 4, 2, 1, 1, 4, 1, 7, 1]; chi-square=93.9, p=2.68e-16 under a uniform 0-9 null (alpha=0.0001)",
+              "sample": [
+                25,
+                5,
+                4,
+                2,
+                1,
+                1,
+                4,
+                1,
+                7,
+                1
+              ],
+              "test": "chi_square_terminal_digit_uniformity",
+              "statistic": 93.901961,
+              "p_value": 2.6757050169529294e-16,
+              "counts": [
+                25,
+                5,
+                4,
+                2,
+                1,
+                1,
+                4,
+                1,
+                7,
+                1
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "AU",
+              "kind": "repeated_values",
+              "rows": 51,
+              "detail": "12 unique values among 51 rows; most common value occurs 30 times",
+              "sample": [
+                56490,
+                52486,
+                48788,
+                12723,
+                8878,
+                56490,
+                56490,
+                56490
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "AU",
+              "kind": "terminal_digit_bias",
+              "rows": 51,
+              "detail": "last-digit counts [31, 1, 1, 3, 0, 0, 9, 0, 5, 1]; chi-square=161, p=5.66e-30 under a uniform 0-9 null (alpha=0.0001)",
+              "sample": [
+                31,
+                1,
+                1,
+                3,
+                0,
+                0,
+                9,
+                0,
+                5,
+                1
+              ],
+              "test": "chi_square_terminal_digit_uniformity",
+              "statistic": 160.568627,
+              "p_value": 5.657648381513944e-30,
+              "counts": [
+                31,
+                1,
+                1,
+                3,
+                0,
+                0,
+                9,
+                0,
+                5,
+                1
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "AW",
+              "kind": "repeated_values",
+              "rows": 51,
+              "detail": "12 unique values among 51 rows; most common value occurs 22 times",
+              "sample": [
+                69763,
+                207336,
+                129629,
+                84933,
+                63827,
+                207336,
+                69763,
+                69763
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "AW",
+              "kind": "terminal_digit_bias",
+              "rows": 51,
+              "detail": "last-digit counts [1, 0, 2, 26, 0, 2, 10, 2, 0, 8]; chi-square=116, p=7.79e-21 under a uniform 0-9 null (alpha=0.0001)",
+              "sample": [
+                1,
+                0,
+                2,
+                26,
+                0,
+                2,
+                10,
+                2,
+                0,
+                8
+              ],
+              "test": "chi_square_terminal_digit_uniformity",
+              "statistic": 116.254902,
+              "p_value": 7.79361584880357e-21,
+              "counts": [
+                1,
+                0,
+                2,
+                26,
+                0,
+                2,
+                10,
+                2,
+                0,
+                8
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "AX",
+              "kind": "repeated_values",
+              "rows": 51,
+              "detail": "5 unique values among 51 rows; most common value occurs 30 times",
+              "sample": [
+                17399,
+                16757,
+                3531,
+                4754,
+                915,
+                3531,
+                17399,
+                17399
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "AY",
+              "kind": "terminal_digit_bias",
+              "rows": 51,
+              "detail": "last-digit counts [3, 9, 1, 1, 18, 2, 0, 10, 7, 0]; chi-square=60.6, p=1.04e-09 under a uniform 0-9 null (alpha=0.0001)",
+              "sample": [
+                3,
+                9,
+                1,
+                1,
+                18,
+                2,
+                0,
+                10,
+                7,
+                0
+              ],
+              "test": "chi_square_terminal_digit_uniformity",
+              "statistic": 60.568627,
+              "p_value": 1.041570181268111e-09,
+              "counts": [
+                3,
+                9,
+                1,
+                1,
+                18,
+                2,
+                0,
+                10,
+                7,
+                0
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "AZ",
+              "kind": "terminal_digit_bias",
+              "rows": 51,
+              "detail": "last-digit counts [6, 1, 24, 4, 4, 3, 3, 1, 5, 0]; chi-square=84.1, p=2.47e-14 under a uniform 0-9 null (alpha=0.0001)",
+              "sample": [
+                6,
+                1,
+                24,
+                4,
+                4,
+                3,
+                3,
+                1,
+                5,
+                0
+              ],
+              "test": "chi_square_terminal_digit_uniformity",
+              "statistic": 84.098039,
+              "p_value": 2.4695516475693492e-14,
+              "counts": [
+                6,
+                1,
+                24,
+                4,
+                4,
+                3,
+                3,
+                1,
+                5,
+                0
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "BA",
+              "kind": "repeated_values",
+              "rows": 51,
+              "detail": "11 unique values among 51 rows; most common value occurs 30 times",
+              "sample": [
+                58464,
+                62346,
+                57860,
+                14274,
+                57906,
+                58464,
+                58464,
+                58464
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "BC",
+              "kind": "repeated_values",
+              "rows": 51,
+              "detail": "9 unique values among 51 rows; most common value occurs 22 times",
+              "sample": [
+                7,
+                8,
+                13,
+                12,
+                10,
+                8,
+                7,
+                7
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "BC",
+              "kind": "terminal_digit_bias",
+              "rows": 51,
+              "detail": "last-digit counts [3, 0, 4, 8, 0, 2, 2, 22, 9, 1]; chi-square=79, p=2.55e-13 under a uniform 0-9 null (alpha=0.0001)",
+              "sample": [
+                3,
+                0,
+                4,
+                8,
+                0,
+                2,
+                2,
+                22,
+                9,
+                1
+              ],
+              "test": "chi_square_terminal_digit_uniformity",
+              "statistic": 79.0,
+              "p_value": 2.5527133590795747e-13,
+              "counts": [
+                3,
+                0,
+                4,
+                8,
+                0,
+                2,
+                2,
+                22,
+                9,
+                1
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "BD",
+              "kind": "repeated_values",
+              "rows": 51,
+              "detail": "3 unique values among 51 rows; most common value occurs 41 times",
+              "sample": [
+                5,
+                4,
+                1,
+                4,
+                5,
+                5
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "BE",
+              "kind": "repeated_values",
+              "rows": 51,
+              "detail": "10 unique values among 51 rows; most common value occurs 18 times",
+              "sample": [
+                7,
+                8,
+                6,
+                13,
+                10,
+                8,
+                7,
+                7
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "BE",
+              "kind": "terminal_digit_bias",
+              "rows": 51,
+              "detail": "last-digit counts [3, 4, 2, 5, 1, 1, 6, 18, 11, 0]; chi-square=54.3, p=1.66e-08 under a uniform 0-9 null (alpha=0.0001)",
+              "sample": [
+                3,
+                4,
+                2,
+                5,
+                1,
+                1,
+                6,
+                18,
+                11,
+                0
+              ],
+              "test": "chi_square_terminal_digit_uniformity",
+              "statistic": 54.294118,
+              "p_value": 1.659707395633266e-08,
+              "counts": [
+                3,
+                4,
+                2,
+                5,
+                1,
+                1,
+                6,
+                18,
+                11,
+                0
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "BF",
+              "kind": "repeated_values",
+              "rows": 51,
+              "detail": "8 unique values among 51 rows; most common value occurs 25 times",
+              "sample": [
+                6,
+                2,
+                5,
+                9,
+                1,
+                6,
+                6,
+                6
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "BF",
+              "kind": "repeated_value_block",
+              "rows": 51,
+              "detail": "block of 5 consecutive values repeats at positions 12-16 and 24-28 (numeric series order)",
+              "sample": [
+                6,
+                6,
+                2,
+                1,
+                6
+              ],
+              "block_length": 5,
+              "positions": [
+                12,
+                24
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "BF",
+              "kind": "terminal_digit_bias",
+              "rows": 51,
+              "detail": "last-digit counts [1, 3, 6, 3, 0, 5, 25, 0, 3, 5]; chi-square=93.9, p=2.68e-16 under a uniform 0-9 null (alpha=0.0001)",
+              "sample": [
+                1,
+                3,
+                6,
+                3,
+                0,
+                5,
+                25,
+                0,
+                3,
+                5
+              ],
+              "test": "chi_square_terminal_digit_uniformity",
+              "statistic": 93.901961,
+              "p_value": 2.675705016952949e-16,
+              "counts": [
+                1,
+                3,
+                6,
+                3,
+                0,
+                5,
+                25,
+                0,
+                3,
+                5
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "column": "BG",
+              "kind": "repeated_values",
+              "rows": 51,
+              "detail": "4 unique values among 51 rows; most common value occurs 38 times",
+              "sample": [
+                5,
+                4,
+                2,
+                3,
+                5,
+                5,
+                5
+              ]
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "BC",
+                "BE"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 8,
+              "rows": 51,
+              "sample": [
+                8,
+                7,
+                7,
+                13,
+                7,
+                8,
+                7,
+                10
+              ],
+              "detail": "block of 8 consecutive values appears in columns BC (rows 1-8) and BE (rows 1-8)"
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "BC",
+                "BE"
+              ],
+              "positions": [
+                28,
+                28
+              ],
+              "block_length": 7,
+              "rows": 51,
+              "sample": [
+                10,
+                13,
+                13,
+                7,
+                7,
+                8,
+                8
+              ],
+              "detail": "block of 7 consecutive values appears in columns BC (rows 28-34) and BE (rows 28-34)"
+            },
+            {
+              "sheet": "S6_between_ancestry_heterogenei",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "BC",
+                "BE"
+              ],
+              "positions": [
+                16,
+                16
+              ],
+              "block_length": 6,
+              "rows": 51,
+              "sample": [
+                8,
+                7,
+                7,
+                7,
+                13,
+                6
+              ],
+              "detail": "block of 6 consecutive values appears in columns BC (rows 16-21) and BE (rows 16-21)"
+            },
+            {
+              "sheet": "S7_heritability",
+              "column": "B",
+              "kind": "repeated_values",
+              "rows": 45,
+              "detail": "3 unique values among 45 rows; most common value occurs 15 times",
+              "sample": [
+                1952417,
+                2825170,
+                2962058,
+                2825170,
+                2825170,
+                2825170
+              ]
+            },
+            {
+              "sheet": "S7_heritability",
+              "column": "C",
+              "kind": "repeated_values",
+              "rows": 45,
+              "detail": "3 unique values among 45 rows; most common value occurs 15 times",
+              "sample": [
+                57186.8463,
+                117200.964,
+                570790.218,
+                570790.218,
+                570790.218,
+                570790.218
+              ]
+            },
+            {
+              "sheet": "S7_heritability",
+              "column": "E",
+              "kind": "repeated_values",
+              "rows": 45,
+              "detail": "3 unique values among 45 rows; most common value occurs 15 times",
+              "sample": [
+                1.0787,
+                1.099,
+                1.1174,
+                1.0787,
+                1.0787,
+                1.0787
+              ]
+            },
+            {
+              "sheet": "S7_heritability",
+              "column": "I",
+              "kind": "repeated_values",
+              "rows": 45,
+              "detail": "3 unique values among 45 rows; most common value occurs 15 times",
+              "sample": [
+                4.21,
+                7.22,
+                8.17,
+                4.21,
+                4.21,
+                4.21
+              ]
+            }
+          ],
+          "signals": [
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks",
+            "supplement_digit_bias"
+          ],
+          "notes": []
+        }
+      }
+    ],
+    "signals": [
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks",
+      "supplement_digit_bias"
+    ],
+    "notes": [
+      "PDFs, movies and other non-tabular supplements are not inspected."
+    ]
+  },
+  "source_data": {
+    "status": "none",
+    "files_found": 0,
+    "files_inspected": 0,
+    "files_skipped": 0,
+    "files_failed": 0,
+    "files": [],
+    "signals": [],
+    "notes": [
+      "Source Data files are identified by the publisher label 'Source Data'."
+    ]
+  },
+  "signals": [
+    "supplement_digit_bias",
+    "supplement_numeric_anomalies",
+    "supplement_repeated_value_blocks"
+  ],
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

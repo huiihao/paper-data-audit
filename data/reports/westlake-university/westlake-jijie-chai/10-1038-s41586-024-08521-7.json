@@ -40,28 +40,28 @@
         "url": "https://doi.org/10.2210/pdb4NFU/pdb",
         "status": "reachable",
         "http_status": 200,
-        "checked_at": "2026-12-23T08:15:52Z",
+        "checked_at": "2026-12-24T05:34:23Z",
         "error": null
       },
       {
         "url": "https://doi.org/10.2210/pdb7XJP/pdb",
-        "status": "reachable",
+        "status": "unverified",
         "http_status": 200,
-        "checked_at": "2026-12-23T08:15:52Z",
-        "error": null
+        "checked_at": "2026-12-24T05:34:23Z",
+        "error": "TimeoutError: The read operation timed out"
       },
       {
         "url": "https://doi.org/10.2210/pdb8YN1/pdb",
         "status": "reachable",
         "http_status": 200,
-        "checked_at": "2026-12-23T08:15:52Z",
+        "checked_at": "2026-12-24T05:34:23Z",
         "error": null
       },
       {
         "url": "https://doi.org/10.2210/pdb8YN0/pdb",
         "status": "reachable",
         "http_status": 200,
-        "checked_at": "2026-12-23T08:15:52Z",
+        "checked_at": "2026-12-24T05:34:23Z",
         "error": null
       }
     ],
@@ -76,6 +76,7 @@
     "retrieval_attempts": []
   },
   "signals": [
+    "link_unverified",
     "link_reachable",
     "public_data_verified"
   ],
@@ -88,7 +89,7 @@
     "decision": null,
     "notes": null
   },
-  "generated_at": "2026-12-23T08:15:55Z",
+  "generated_at": "2026-12-24T05:34:46Z",
   "generator": "paper-data-audit 0.1.0",
   "sources": [
     {

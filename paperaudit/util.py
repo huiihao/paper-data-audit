@@ -60,6 +60,21 @@ def name_key(name: str) -> str:
     return re.sub(r"[^a-z0-9]+", "", name)
 
 
+def strip_degrees(name: str) -> str:
+    """Remove trailing degree/honorific fragments such as 'M.D. Ph.D.'."""
+    name = (name or "").strip()
+    while True:
+        cleaned = re.sub(
+            r"(?i)[,，;；\s]*(?:Ph\.?\s*D\.?|M\.?\s*D\.?|M\.?B\.?B\.?S\.?)\s*$",
+            "",
+            name,
+        ).strip()
+        cleaned = re.sub(r"[,，;；\s]+$", "", cleaned).strip()
+        if cleaned == name:
+            return cleaned
+        name = cleaned
+
+
 def slugify(text: str, max_len: int = 80) -> str:
     text = ascii_fold(text).lower()
     text = re.sub(r"[^a-z0-9._-]+", "-", text)
@@ -83,4 +98,3 @@ def dedupe(items: list[Any]) -> list[Any]:
         seen.add(item)
         out.append(item)
     return out
-

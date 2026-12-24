@@ -6,7 +6,7 @@
   "required": [
     "schema_version", "forensics_id", "researcher_id", "doi", "title",
     "journal", "year", "article_url", "checked_at", "generator",
-    "image_reuse", "supplements", "signals", "review_priority",
+    "image_reuse", "supplements", "source_data", "signals", "review_priority",
     "human_review", "limitations"
   ],
   "additionalProperties": false,
@@ -54,6 +54,27 @@
       }
     },
     "supplements": {
+      "type": "object",
+      "required": [
+        "status", "files_found", "files_inspected", "files_skipped",
+        "files_failed", "files", "signals", "notes"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "status": {"type": "string"},
+        "files_found": {"type": "integer", "minimum": 0},
+        "files_inspected": {"type": "integer", "minimum": 0},
+        "files_skipped": {"type": "integer", "minimum": 0},
+        "files_failed": {"type": "integer", "minimum": 0},
+        "files": {
+          "type": "array",
+          "items": {"type": "object", "additionalProperties": true}
+        },
+        "signals": {"type": "array", "items": {"type": "string"}},
+        "notes": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "source_data": {
       "type": "object",
       "required": [
         "status", "files_found", "files_inspected", "files_skipped",

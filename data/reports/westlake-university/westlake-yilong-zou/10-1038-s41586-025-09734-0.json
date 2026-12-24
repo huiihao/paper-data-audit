@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-yilong-zou::https://openalex.org/W4416147013",
+  "researcher_id": "westlake-yilong-zou",
+  "researcher_name_en": "Yilong Zou",
+  "researcher_name_zh": "邹贻龙",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41586-025-09734-0",
+  "openalex_work_id": "https://openalex.org/W4416147013",
+  "title": "iPEX enables micrometre-resolution deep spatial proteomics via tissue expansion",
+  "journal": "Nature",
+  "issn": [
+    "0028-0836",
+    "1476-4687"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "closed",
+  "landing_page_url": "https://doi.org/10.1038/s41586-025-09734-0",
+  "data_availability": {
+    "present": true,
+    "statement": "Reference libraries, ion lists and annotations from iPEX data analyses and LC–MS/MS proteomic, lipidomic and metabolomic datasets included in this study are presented as Supplementary Datasets . Raw lipidomic datasets have been deposited into Zenodo ( https://doi.org/10.5281/zenodo.17011514 ) 87 . Anatomical annotations of brain images were acquired from the Allen Mouse Brain Reference Atlas ( https://mouse.brain-map.org ) and the Allen Brain Reference Atlases ( https://atlas.brain-map.org ). The external dataset of proteomic analysis in 5-month-old and 10-month-old wild-type mice and 5xFAD mice used in Extended Data Fig. 6j can be found in ref. 46 . Source data are provided with this paper.",
+    "code_statement": "Original code for data analysis is presented as a Supplementary Code and has been deposited into GitHub ( https://github.com/zouyilonglab/ipex ), which is also accessible at Zenodo ( https://doi.org/10.5281/zenodo.17061817 ) 88 .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41586-025-09734-0",
+    "classification": "public_repository",
+    "repositories": [
+      "Zenodo",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "Zenodo"
+    ],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://doi.org/10.5281/zenodo.17011514",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-24T05:36:27Z",
+        "error": "HTTP 403"
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.nature.com/articles/s41586-025-09734-0",
+      "https://doi.org/10.5281/zenodo.17011514",
+      "https://mouse.brain-map.org",
+      "https://atlas.brain-map.org"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified"
+  ],
+  "paper_status": "unverified",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:36:31Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4416147013"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41586-025-09734-0"
+    }
+  ]
+}

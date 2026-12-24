@@ -1,0 +1,1002 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-hongbin-ji::https://openalex.org/W7165118403",
+  "researcher_id": "westlake-hongbin-ji",
+  "researcher_name_en": "Hongbin Ji",
+  "researcher_name_zh": "季红斌",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-026-73271-1",
+  "openalex_work_id": "https://openalex.org/W7165118403",
+  "title": "TRIM21-mediated ubiquitination of PARP1 regulated by the PI3K/AKT-STAT5A axis suppresses small cell lung cancer",
+  "journal": "Nature Communications",
+  "year": 2026,
+  "article_url": "https://www.nature.com/articles/s41467-026-73271-1",
+  "checked_at": "2026-12-24T05:24:43Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 8,
+    "figures_fetched": 8,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-73271-1/MediaObjects/41467_2026_73271_Fig1_HTML.png",
+        "filename": "41467_2026_73271_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "e0694b34d95cea00b11506ff2360527a6eb9a3f1e9116c599d0ab47358b092d3",
+        "bytes": 824320,
+        "width": 1200,
+        "height": 1761,
+        "dhash": "a0a09c9696b6cace",
+        "phash": "b8c738b8a74498e6",
+        "detail_stddev": 66.336,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-73271-1/MediaObjects/41467_2026_73271_Fig2_HTML.png",
+        "filename": "41467_2026_73271_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "beec3d371695ab2d72bbe16b38906c56ee7efeca8a6543da3705856195373b61",
+        "bytes": 940440,
+        "width": 1200,
+        "height": 1856,
+        "dhash": "96b6a4a093939292",
+        "phash": "f8f3808c4699b9c6",
+        "detail_stddev": 57.987,
+        "error": null
+      },
+      {
+        "label": "Fig. 3",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-73271-1/MediaObjects/41467_2026_73271_Fig3_HTML.png",
+        "filename": "41467_2026_73271_Fig3_HTML.png",
+        "status": "hashed",
+        "sha256": "41e0e6a6e08b09f12635ee44a35abc62743daa82be78b99881dfeda2a636bcbd",
+        "bytes": 1474610,
+        "width": 1200,
+        "height": 1677,
+        "dhash": "d2d334aa8416d899",
+        "phash": "d2ec645485adfc03",
+        "detail_stddev": 54.539,
+        "error": null
+      },
+      {
+        "label": "Fig. 4",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-73271-1/MediaObjects/41467_2026_73271_Fig4_HTML.png",
+        "filename": "41467_2026_73271_Fig4_HTML.png",
+        "status": "hashed",
+        "sha256": "20acb2e5a1b8d3c4e50da56b0b013487740e70fa7ec9ff33f95f631f28a131f0",
+        "bytes": 1816344,
+        "width": 1200,
+        "height": 1734,
+        "dhash": "930bab2c84b2b2d6",
+        "phash": "dbb4a52baaa2b380",
+        "detail_stddev": 48.241,
+        "error": null
+      },
+      {
+        "label": "Fig. 5",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-73271-1/MediaObjects/41467_2026_73271_Fig5_HTML.png",
+        "filename": "41467_2026_73271_Fig5_HTML.png",
+        "status": "hashed",
+        "sha256": "a0e7a35a0acf5dc28c1643aca2e29b8acca5aa33d5c68198a6429739afac9c42",
+        "bytes": 757457,
+        "width": 1200,
+        "height": 1354,
+        "dhash": "a8aea989868aa8ad",
+        "phash": "b165ce9293ce90e4",
+        "detail_stddev": 92.397,
+        "error": null
+      },
+      {
+        "label": "Fig. 6",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-73271-1/MediaObjects/41467_2026_73271_Fig6_HTML.png",
+        "filename": "41467_2026_73271_Fig6_HTML.png",
+        "status": "hashed",
+        "sha256": "62be8b8c0bca0b953beb593d01c15e8df75932737c998383d573a36d738a4fe5",
+        "bytes": 663391,
+        "width": 1200,
+        "height": 1399,
+        "dhash": "92aad9cbca9296d2",
+        "phash": "cb61a2b49d96b452",
+        "detail_stddev": 59.932,
+        "error": null
+      },
+      {
+        "label": "Fig. 7",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-73271-1/MediaObjects/41467_2026_73271_Fig7_HTML.png",
+        "filename": "41467_2026_73271_Fig7_HTML.png",
+        "status": "hashed",
+        "sha256": "3251012dde01e1584d9dcfeacd277c29fce0b7a98c20becea3f8dc1a72905320",
+        "bytes": 795719,
+        "width": 1200,
+        "height": 1629,
+        "dhash": "a636578a84cacadb",
+        "phash": "cb6202999d95f84b",
+        "detail_stddev": 59.256,
+        "error": null
+      },
+      {
+        "label": "Fig. 8",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-73271-1/MediaObjects/41467_2026_73271_Fig8_HTML.png",
+        "filename": "41467_2026_73271_Fig8_HTML.png",
+        "status": "hashed",
+        "sha256": "840d9091a2f3c25b8024dbbc6c78542d6471e5b54d956a98d5af9d4bdd73defc",
+        "bytes": 924585,
+        "width": 1200,
+        "height": 1833,
+        "dhash": "d6d63792b61629bb",
+        "phash": "f3813cc8fa8cca31",
+        "detail_stddev": 48.68,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "partial",
+    "files_found": 8,
+    "files_inspected": 3,
+    "files_skipped": 4,
+    "files_failed": 1,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-73271-1/MediaObjects/41467_2026_73271_MOESM1_ESM.pdf",
+        "label": "Supplementary Information (download PDF )",
+        "filename": "41467_2026_73271_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-73271-1/MediaObjects/41467_2026_73271_MOESM2_ESM.pdf",
+        "label": "Description of Additional Supplementary Files (download PDF )",
+        "filename": "41467_2026_73271_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-73271-1/MediaObjects/41467_2026_73271_MOESM3_ESM.xlsx",
+        "label": "Supplementary Data 1 (download XLSX )",
+        "filename": "41467_2026_73271_MOESM3_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "15c768470621f2df8e94ddaffec6a5342e299db2dab9bed3e63af76229b76715",
+        "bytes": 67153,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "293T-IgG_293T-PARP1",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 22,
+              "numeric_findings": 29,
+              "protected": false
+            }
+          ],
+          "sheet_count": 1,
+          "formula_cells": 0,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 22,
+          "numeric_findings": [
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "AA",
+              "kind": "constant",
+              "rows": 227,
+              "detail": "all numeric values are equal",
+              "sample": [
+                1340500000,
+                25644000,
+                2095200000,
+                34356000,
+                2510300,
+                226070000,
+                25941000,
+                40013000
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "F",
+              "kind": "repeated_values",
+              "rows": 228,
+              "detail": "9 unique values among 228 rows; most common value occurs 181 times",
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "F",
+              "kind": "terminal_digit_bias",
+              "rows": 228,
+              "detail": "last-digit counts [0, 181, 26, 11, 4, 2, 1, 2, 1, 0]; chi-square=1.24e+03, p=2.35e-262 under a uniform 0-9 null (alpha=0.0001)",
+              "sample": [
+                0,
+                181,
+                26,
+                11,
+                4,
+                2,
+                1,
+                2,
+                1,
+                0
+              ],
+              "test": "chi_square_terminal_digit_uniformity",
+              "statistic": 1244.982456,
+              "p_value": 2.353756193420237e-262,
+              "counts": [
+                0,
+                181,
+                26,
+                11,
+                4,
+                2,
+                1,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "G",
+              "kind": "repeated_values",
+              "rows": 228,
+              "detail": "18 unique values among 228 rows; most common value occurs 66 times",
+              "sample": [
+                1,
+                2,
+                4,
+                3,
+                5,
+                108,
+                27,
+                17
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "G",
+              "kind": "terminal_digit_bias",
+              "rows": 228,
+              "detail": "last-digit counts [6, 67, 51, 26, 26, 19, 12, 10, 7, 4]; chi-square=173, p=1.31e-32 under a uniform 0-9 null (alpha=0.0001)",
+              "sample": [
+                6,
+                67,
+                51,
+                26,
+                26,
+                19,
+                12,
+                10,
+                7,
+                4
+              ],
+              "test": "chi_square_terminal_digit_uniformity",
+              "statistic": 173.22807,
+              "p_value": 1.3110414880371253e-32,
+              "counts": [
+                6,
+                67,
+                51,
+                26,
+                26,
+                19,
+                12,
+                10,
+                7,
+                4
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "H",
+              "kind": "repeated_values",
+              "rows": 228,
+              "detail": "17 unique values among 228 rows; most common value occurs 72 times",
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                108,
+                27,
+                17
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "H",
+              "kind": "terminal_digit_bias",
+              "rows": 228,
+              "detail": "last-digit counts [4, 73, 55, 27, 23, 15, 10, 11, 7, 3]; chi-square=216, p=1.2e-41 under a uniform 0-9 null (alpha=0.0001)",
+              "sample": [
+                4,
+                73,
+                55,
+                27,
+                23,
+                15,
+                10,
+                11,
+                7,
+                3
+              ],
+              "test": "chi_square_terminal_digit_uniformity",
+              "statistic": 216.385965,
+              "p_value": 1.2038789747331805e-41,
+              "counts": [
+                4,
+                73,
+                55,
+                27,
+                23,
+                15,
+                10,
+                11,
+                7,
+                3
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "I",
+              "kind": "repeated_values",
+              "rows": 228,
+              "detail": "16 unique values among 228 rows; most common value occurs 77 times",
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                108,
+                27,
+                17
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "I",
+              "kind": "terminal_digit_bias",
+              "rows": 228,
+              "detail": "last-digit counts [2, 78, 55, 27, 23, 14, 9, 12, 6, 2]; chi-square=247, p=4.11e-48 under a uniform 0-9 null (alpha=0.0001)",
+              "sample": [
+                2,
+                78,
+                55,
+                27,
+                23,
+                14,
+                9,
+                12,
+                6,
+                2
+              ],
+              "test": "chi_square_terminal_digit_uniformity",
+              "statistic": 247.087719,
+              "p_value": 4.108571181622684e-48,
+              "counts": [
+                2,
+                78,
+                55,
+                27,
+                23,
+                14,
+                9,
+                12,
+                6,
+                2
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "N",
+              "kind": "repeated_values",
+              "rows": 227,
+              "detail": "13 unique values among 227 rows; most common value occurs 87 times",
+              "sample": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                0,
+                0,
+                6
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "N",
+              "kind": "repeated_value_block",
+              "rows": 227,
+              "detail": "block of 5 consecutive values repeats at positions 17-21 and 47-51 (numeric series order)",
+              "sample": [
+                0,
+                0,
+                1,
+                1,
+                7
+              ],
+              "block_length": 5,
+              "positions": [
+                17,
+                47
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "N",
+              "kind": "repeated_value_block",
+              "rows": 227,
+              "detail": "block of 5 consecutive values repeats at positions 101-105 and 212-216 (numeric series order)",
+              "sample": [
+                3,
+                4,
+                1,
+                3,
+                3
+              ],
+              "block_length": 5,
+              "positions": [
+                101,
+                212
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "O",
+              "kind": "repeated_values",
+              "rows": 227,
+              "detail": "15 unique values among 227 rows; most common value occurs 89 times",
+              "sample": [
+                1,
+                0,
+                2,
+                4,
+                3,
+                108,
+                27,
+                17
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "P",
+              "kind": "repeated_values",
+              "rows": 227,
+              "detail": "13 unique values among 227 rows; most common value occurs 95 times",
+              "sample": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                0,
+                0,
+                6
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "P",
+              "kind": "repeated_value_block",
+              "rows": 227,
+              "detail": "block of 5 consecutive values repeats at positions 17-21 and 47-51 (numeric series order)",
+              "sample": [
+                0,
+                0,
+                1,
+                1,
+                7
+              ],
+              "block_length": 5,
+              "positions": [
+                17,
+                47
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "P",
+              "kind": "repeated_value_block",
+              "rows": 227,
+              "detail": "block of 5 consecutive values repeats at positions 101-105 and 212-216 (numeric series order)",
+              "sample": [
+                3,
+                4,
+                1,
+                3,
+                3
+              ],
+              "block_length": 5,
+              "positions": [
+                101,
+                212
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "Q",
+              "kind": "repeated_values",
+              "rows": 227,
+              "detail": "15 unique values among 227 rows; most common value occurs 94 times",
+              "sample": [
+                1,
+                2,
+                0,
+                4,
+                3,
+                108,
+                27,
+                17
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "R",
+              "kind": "repeated_values",
+              "rows": 227,
+              "detail": "12 unique values among 227 rows; most common value occurs 99 times",
+              "sample": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                0,
+                0,
+                6
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "R",
+              "kind": "repeated_value_block",
+              "rows": 227,
+              "detail": "block of 5 consecutive values repeats at positions 17-21 and 47-51 (numeric series order)",
+              "sample": [
+                0,
+                0,
+                0,
+                1,
+                7
+              ],
+              "block_length": 5,
+              "positions": [
+                17,
+                47
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "R",
+              "kind": "repeated_value_block",
+              "rows": 227,
+              "detail": "block of 5 consecutive values repeats at positions 101-105 and 212-216 (numeric series order)",
+              "sample": [
+                3,
+                4,
+                1,
+                3,
+                3
+              ],
+              "block_length": 5,
+              "positions": [
+                101,
+                212
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "S",
+              "kind": "repeated_values",
+              "rows": 227,
+              "detail": "15 unique values among 227 rows; most common value occurs 95 times",
+              "sample": [
+                1,
+                0,
+                2,
+                4,
+                3,
+                108,
+                27,
+                17
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "V",
+              "kind": "constant",
+              "rows": 227,
+              "detail": "all numeric values are equal",
+              "sample": [
+                84454000000,
+                1513000000,
+                12844000000,
+                893260000,
+                173210000,
+                7996500000,
+                1089000000,
+                320100000
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "W",
+              "kind": "constant",
+              "rows": 227,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                273080000,
+                0,
+                0,
+                2796900000,
+                310740000,
+                0
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "X",
+              "kind": "constant",
+              "rows": 227,
+              "detail": "all numeric values are equal",
+              "sample": [
+                84454000000,
+                1513000000,
+                12571000000,
+                893260000,
+                173210000,
+                5199500000,
+                778230000,
+                320100000
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "Y",
+              "kind": "constant",
+              "rows": 227,
+              "detail": "all numeric values are equal",
+              "sample": [
+                1340500000,
+                25644000,
+                2140700000,
+                34356000,
+                2510300,
+                347670000,
+                36299000,
+                40013000
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "column": "Z",
+              "kind": "constant",
+              "rows": 227,
+              "detail": "all numeric values are equal",
+              "sample": [
+                0,
+                0,
+                45513000,
+                0,
+                0,
+                121610000,
+                10358000,
+                0
+              ]
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "P",
+                "R"
+              ],
+              "positions": [
+                94,
+                94
+              ],
+              "block_length": 92,
+              "rows": 227,
+              "sample": [
+                5,
+                3,
+                10,
+                4,
+                5,
+                2,
+                0,
+                3
+              ],
+              "detail": "block of 92 consecutive values appears in columns P (rows 94-185) and R (rows 94-185)"
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "N",
+                "P"
+              ],
+              "positions": [
+                8,
+                8
+              ],
+              "block_length": 51,
+              "rows": 227,
+              "sample": [
+                0,
+                4,
+                0,
+                6,
+                0,
+                0,
+                0,
+                0
+              ],
+              "detail": "block of 51 consecutive values appears in columns N (rows 8-58) and P (rows 8-58)"
+            },
+            {
+              "sheet": "293T-IgG_293T-PARP1",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "G",
+                "H"
+              ],
+              "positions": [
+                1,
+                1
+              ],
+              "block_length": 46,
+              "rows": 228,
+              "sample": [
+                108,
+                27,
+                17,
+                17,
+                12,
+                13,
+                10,
+                9
+              ],
+              "detail": "block of 46 consecutive values appears in columns G (rows 1-46) and H (rows 1-46)"
+            }
+          ],
+          "signals": [
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks",
+            "supplement_digit_bias"
+          ],
+          "notes": []
+        }
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-73271-1/MediaObjects/41467_2026_73271_MOESM4_ESM.xlsx",
+        "label": "Supplementary Data 2 (download XLSX )",
+        "filename": "41467_2026_73271_MOESM4_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "93f46cff5fafc9063090f30cea954f534fd33f4327a536bcb9ce5f8b63a5f27e",
+        "bytes": 12958,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Sheet1",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            }
+          ],
+          "sheet_count": 1,
+          "formula_cells": 0,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 0,
+          "numeric_findings": [],
+          "signals": [],
+          "notes": []
+        }
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-73271-1/MediaObjects/41467_2026_73271_MOESM5_ESM.xlsx",
+        "label": "Supplementary Data 3 (download XLSX )",
+        "filename": "41467_2026_73271_MOESM5_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "b7e604a56fce07a8a9aa2d4413efdf376a61a3868648e4e5c6fce72e4d9ac93c",
+        "bytes": 11308,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Sheet1",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 0,
+              "numeric_findings": 0,
+              "protected": false
+            }
+          ],
+          "sheet_count": 1,
+          "formula_cells": 0,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 0,
+          "numeric_findings": [],
+          "signals": [],
+          "notes": []
+        }
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-73271-1/MediaObjects/41467_2026_73271_MOESM6_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "41467_2026_73271_MOESM6_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-73271-1/MediaObjects/41467_2026_73271_MOESM7_ESM.pdf",
+        "label": "Transparent Peer Review file (download PDF )",
+        "filename": "41467_2026_73271_MOESM7_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-73271-1/MediaObjects/41467_2026_73271_MOESM8_ESM.xlsx",
+        "label": "Source Data (download XLSX )",
+        "filename": "41467_2026_73271_MOESM8_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "too_large",
+        "sha256": null,
+        "bytes": null,
+        "error": "response for https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-73271-1/MediaObjects/41467_2026_73271_MOESM8_ESM.xlsx (90023067 bytes) exceeds 62914560",
+        "inspection": null
+      }
+    ],
+    "signals": [
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks",
+      "supplement_digit_bias"
+    ],
+    "notes": [
+      "PDFs, movies and other non-tabular supplements are not inspected."
+    ]
+  },
+  "source_data": {
+    "status": "partial",
+    "files_found": 1,
+    "files_inspected": 0,
+    "files_skipped": 0,
+    "files_failed": 0,
+    "files": [
+      {
+        "label": "Source Data (download XLSX )",
+        "filename": "41467_2026_73271_MOESM8_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "too_large",
+        "bytes": null,
+        "sha256": null,
+        "signals": [],
+        "error": "response for https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-73271-1/MediaObjects/41467_2026_73271_MOESM8_ESM.xlsx (90023067 bytes) exceeds 62914560"
+      }
+    ],
+    "signals": [],
+    "notes": [
+      "Source Data files are identified by the publisher label 'Source Data'."
+    ]
+  },
+  "signals": [
+    "supplement_digit_bias",
+    "supplement_numeric_anomalies",
+    "supplement_repeated_value_blocks"
+  ],
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

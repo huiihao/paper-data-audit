@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-chen-dong::https://openalex.org/W4416589900",
+  "researcher_id": "westlake-chen-dong",
+  "researcher_name_en": "Chen Dong",
+  "researcher_name_zh": "董晨",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41590-025-02330-4",
+  "openalex_work_id": "https://openalex.org/W4416589900",
+  "title": "Analysis of the three-dimensional genome of exhausted CD8+ T cells reveals a critical role of IRF8 in their differentiation and functions in cancer",
+  "journal": "Nature Immunology",
+  "issn": [
+    "1529-2908",
+    "1529-2916"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "closed",
+  "landing_page_url": "https://doi.org/10.1038/s41590-025-02330-4",
+  "data_availability": {
+    "present": true,
+    "statement": "The datasets generated and analyzed during this study are available in the Gene Expression Omnibus repository under the following accession numbers: GSE269676 and GSE299305 (Hi-C data), GSE277972 and GSE299306 (RNA-seq data) and GSE277973 (ChIP–seq data). Source data are provided with this paper.",
+    "code_statement": "All essential code used for analysis is available at GitHub ( https://github.com/Ruifengpku/IRF8 ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41590-025-02330-4",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE269676",
+      "GSE299305",
+      "GSE277972",
+      "GSE299306",
+      "GSE277973"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE269676",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:33:11Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299305",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:33:11Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE277972",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:33:11Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299306",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:33:11Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE277973",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:33:14Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE269676",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299305",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE277972",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299306",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE277973",
+      "https://www.nature.com/articles/s41590-025-02330-4"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:33:15Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4416589900"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41590-025-02330-4"
+    }
+  ]
+}

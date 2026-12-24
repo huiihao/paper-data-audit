@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-kiryl-d-piatkevich::https://openalex.org/W4386826859",
+  "researcher_id": "westlake-kiryl-d-piatkevich",
+  "researcher_name_en": "Kiryl D. Piatkevich",
+  "researcher_name_zh": "Kiryl D. Piatkevich",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41592-023-02005-8",
+  "openalex_work_id": "https://openalex.org/W4386826859",
+  "title": "Statistically unbiased prediction enables accurate denoising of voltage imaging data",
+  "journal": "Nature Methods",
+  "issn": [
+    "1548-7091",
+    "1548-7105"
+  ],
+  "year": 2023,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41592-023-02005-8",
+  "data_availability": {
+    "present": true,
+    "statement": "The dataset of one-photon epifluorescence imaging with targeted illumination of QuasAr6a expressing mouse cortex L2/3 neurons simultaneously recorded with patch clamp can be downloaded from https://zenodo.org/record/8176722 . The dataset of one-photon epifluorescence imaging with targeted illumination of Voltron2 expressing mouse cortex L2/3 neurons simultaneously recorded with patch clamp can be downloaded from https://zenodo.org/record/8176722 . The dataset of wide-field fluorescence imaging of SomArchon expressing mouse hippocampus neurons can be downloaded from https://zenodo.org/record/8176722 . The dataset of confocal imaging of volumetric structural imaging of Penicillium can be downloaded from https://zenodo.org/record/8176722 . The dataset of confocal imaging of volumetric structural imaging of Alexa fluor 488 NHS-ester stained mouse embryos can be downloaded from https://zenodo.org/record/8176722 . The dataset of in vivo single-neuron simultaneous calcium recording of jGCaMP8f and electrophysiology can be downloaded from the DANDI ( https://dandiarchive.org/dandiset/000168?search=jgcamp8m&pos=1 ). The dataset of confocal imaging of GCaMP7a expressing zebrafish neurons can be downloaded from ( https://zenodo.org/record/8176722 ). The datasets from previous publications are publicly available, and the corresponding links can be found in each respective publication. Source data are provided with this paper.",
+    "code_statement": "Code for Pytorch implementation of SUPPORT is available online at GitHub repository ( https://github.com/NICALab/SUPPORT ).",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41592-023-02005-8",
+    "classification": "public_repository",
+    "repositories": [
+      "Zenodo",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "Zenodo"
+    ],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://zenodo.org/record/8176722",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-24T05:35:28Z",
+        "error": "HTTP 403"
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://zenodo.org/record/8176722",
+      "https://dandiarchive.org/dandiset/000168?search=jgcamp8m&pos=1",
+      "https://www.nature.com/articles/s41592-023-02005-8"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified"
+  ],
+  "paper_status": "unverified",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:35:32Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4386826859"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41592-023-02005-8"
+    }
+  ]
+}

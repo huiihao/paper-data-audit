@@ -40,22 +40,22 @@
         "url": "https://doi.org/10.2210/pdb8W6F/pdb",
         "status": "reachable",
         "http_status": 200,
-        "checked_at": "2026-12-23T08:15:22Z",
+        "checked_at": "2026-12-24T05:33:15Z",
         "error": null
       },
       {
         "url": "https://doi.org/10.2210/pdb8W6E/pdb",
         "status": "reachable",
         "http_status": 200,
-        "checked_at": "2026-12-23T08:15:22Z",
+        "checked_at": "2026-12-24T05:33:15Z",
         "error": null
       },
       {
         "url": "https://doi.org/10.2210/pdb9IVK/pdb",
-        "status": "reachable",
-        "http_status": 200,
-        "checked_at": "2026-12-23T08:15:22Z",
-        "error": null
+        "status": "unverified",
+        "http_status": null,
+        "checked_at": "2026-12-24T05:33:15Z",
+        "error": "TimeoutError: The read operation timed out"
       }
     ],
     "generic_resource_links": [
@@ -71,6 +71,7 @@
     "retrieval_attempts": []
   },
   "signals": [
+    "link_unverified",
     "link_reachable",
     "public_data_verified"
   ],
@@ -83,7 +84,7 @@
     "decision": null,
     "notes": null
   },
-  "generated_at": "2026-12-23T08:15:26Z",
+  "generated_at": "2026-12-24T05:33:39Z",
   "generator": "paper-data-audit 0.1.0",
   "sources": [
     {

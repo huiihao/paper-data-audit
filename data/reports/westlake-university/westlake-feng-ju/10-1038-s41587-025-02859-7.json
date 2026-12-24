@@ -40,10 +40,10 @@
     "links": [
       {
         "url": "https://huggingface.co/datasets/westlake-repl/AF2_UniRef50",
-        "status": "unverified",
-        "http_status": null,
-        "checked_at": "2026-12-23T08:15:29Z",
-        "error": "URLError: <urlopen error timed out>"
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:33:27Z",
+        "error": null
       }
     ],
     "generic_resource_links": [
@@ -59,10 +59,10 @@
     "retrieval_attempts": []
   },
   "signals": [
-    "link_unverified",
+    "link_reachable",
     "partial_on_request_clause"
   ],
-  "paper_status": "unverified",
+  "paper_status": "needs_review",
   "review_priority": "low",
   "human_review": {
     "status": "not_reviewed",
@@ -71,7 +71,7 @@
     "decision": null,
     "notes": null
   },
-  "generated_at": "2026-12-23T08:15:49Z",
+  "generated_at": "2026-12-24T05:33:36Z",
   "generator": "paper-data-audit 0.1.0",
   "sources": [
     {

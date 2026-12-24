@@ -232,6 +232,26 @@ python scripts/cli.py validate
 [证据包规范](evidence-bundle.md) 与 [治理规则](../GOVERNANCE.md) 提交经过人工复核的
 具体条目。
 
+### Source Data 重点复核队列
+
+`forensics-report` 还会生成
+[`data/lists/source-data-review.json`](../data/lists/source-data-review.json)：
+收录所有文章页明确标注为 **Source Data** 的附件所在论文（`source_data.files_found > 0`），
+**包括没有任何机器信号的论文**。它不是嫌疑名单，而是“官方原始数据最值得优先看哪几篇”的
+完整队列：
+
+- 每篇取证报告新增 `source_data` 段：`status`、`files_found`、`files_inspected`、
+  `files_skipped`、`files_failed`、`files[]`（label/filename/kind/status/bytes/
+  sha256/signals/error）与 `signals`。
+- 队列条目按该论文 Source Data 附件的最高信号 `review_priority` 排序（`high` 随机数
+  公式、`medium` 重复数值块等、`low` 末位/Benford/隐藏行列/派生公式、`info` 普通公式）。
+- `coverage` 记录已扫描论文/范围论文、含 Source Data 的论文数、附件数量与被检查/
+  跳过/失败数，以及含 high/medium Source Data 信号的论文数。
+- 队列基于标签中的 “Source Data” 文本识别；如果出版商改写标签、只放在不可下载的
+  压缩包或页面结构变化，可能漏收。**未出现在队列中不等于没有 Source Data。**
+- 查看顺序建议：先看 high/medium 条目，再按研究者/期刊抽查 low/info 条目；不要只因为
+  某篇在队列里就认为它有问题。
+
 ### 人工排除（dismissed / cleared / rejected）
 
 机器信号被人工核对认为不成立时，**不要删除原始信号**，而是在对应逐篇报告里记录

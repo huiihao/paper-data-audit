@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-yifan-yang::https://openalex.org/W4409256941",
+  "researcher_id": "westlake-yifan-yang",
+  "researcher_name_en": "Yifan Yang",
+  "researcher_name_zh": "杨一帆",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-025-57807-5",
+  "openalex_work_id": "https://openalex.org/W4409256941",
+  "title": "Compression of morbidity by interventions that steepen the survival curve",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-025-57807-5",
+  "data_availability": {
+    "present": true,
+    "statement": "This study does not generate original primary data. All data supporting the findings described in this manuscript are available in the article and in the Supplementary Information and from the corresponding author upon request. The raw (individual-level longitudinal health) data for mice, flies and worms needed to reproduce both Fig. 3 and Supplementary Figs. 2–4 can be assessed at https://github.com/y1fanyang/compressMorbidity . The primary data from ref. 41 (worms movement) and ref. 42 (mice frailty index) can be downloaded from GitHub https://github.com/nstroustrup/2022_hierarchical_process_model and figshare ( https://doi.org/10.6084/m9.figshare.25125587 ), respectively. The processed cohort-level intervention data behind Fig. 3 can be found as Supplementary Tables 1 – 4 and in the source data file. The primary NIA ITP survival times data needed to reproduce Figs. 4a , 5 , and Supplementary Figs. 5 – 7 , 9 and 10 can be downloaded from the Mouse Phenome Database https://phenome.jax.org/projects/ITP1 . The processed intervention data for mice (Figs. 4 and 5 and Supplementary Figs. 5 – 8 ) analyzed with and without NIA ITP can be found as Supplementary Dataset 1 and 2 , respectively. The human mortality data used in this study in Fig. 6 , such as Exposure-to-risk and Death rates, are available Human Mortality Database https://www.mortality.org/ , under pages for cohort data from individual countries. Source data are provided with this paper.",
+    "code_statement": "The code needed to reproduce this study is available at https://github.com/y1fanyang/compressMorbidity 99 .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-025-57807-5",
+    "classification": "public_repository",
+    "repositories": [
+      "figshare",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "GitHub"
+    ],
+    "accessions": [],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://github.com/y1fanyang/compressMorbidity",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-24T05:36:22Z",
+        "error": null
+      },
+      {
+        "url": "https://github.com/nstroustrup/2022_hierarchical_process_model",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-24T05:36:22Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.25125587",
+        "status": "reachable",
+        "http_status": 202,
+        "checked_at": "2026-12-24T05:36:22Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.nature.com/articles/s41467-025-57807-5",
+      "https://github.com/y1fanyang/compressMorbidity",
+      "https://github.com/nstroustrup/2022_hierarchical_process_model",
+      "https://doi.org/10.6084/m9.figshare.25125587",
+      "https://phenome.jax.org/projects/ITP1",
+      "https://www.mortality.org/"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "partial_on_request_clause"
+  ],
+  "paper_status": "needs_review",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:36:27Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4409256941"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-025-57807-5"
+    }
+  ]
+}

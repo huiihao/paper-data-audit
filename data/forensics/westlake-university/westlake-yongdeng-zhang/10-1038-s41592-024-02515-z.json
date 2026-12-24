@@ -1,0 +1,820 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-yongdeng-zhang::https://openalex.org/W4405699937",
+  "researcher_id": "westlake-yongdeng-zhang",
+  "researcher_name_en": "Yongdeng Zhang",
+  "researcher_name_zh": "章永登",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41592-024-02515-z",
+  "openalex_work_id": "https://openalex.org/W4405699937",
+  "title": "Elucidating subcellular architecture and dynamics at isotropic 100-nm resolution with 4Pi-SIM",
+  "journal": "Nature Methods",
+  "year": 2024,
+  "article_url": "https://www.nature.com/articles/s41592-024-02515-z",
+  "checked_at": "2026-12-24T05:33:15Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 16,
+    "figures_fetched": 16,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_Fig1_HTML.png",
+        "filename": "41592_2024_2515_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "cf507038dc5c2e12c02ef1a7456354305ddbd405d42ca20d0b7ea1db83a0bcb0",
+        "bytes": 324512,
+        "width": 1200,
+        "height": 550,
+        "dhash": "3335b4b44652cac5",
+        "phash": "b9c4c439113bc6ce",
+        "detail_stddev": 104.564,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_Fig2_HTML.png",
+        "filename": "41592_2024_2515_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "33912685edc689628936f0b92a9b2a1404d108d8c14d4c9426d3ce09e7d94a23",
+        "bytes": 1663229,
+        "width": 1200,
+        "height": 1530,
+        "dhash": "ccce8590888ca4a4",
+        "phash": "db742ca3d1588ca6",
+        "detail_stddev": 100.518,
+        "error": null
+      },
+      {
+        "label": "Fig. 3",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_Fig3_HTML.png",
+        "filename": "41592_2024_2515_Fig3_HTML.png",
+        "status": "hashed",
+        "sha256": "a623991aa1558e8994c2db3f5703d4e135d0e51f9aa7f5244ef534df02ddb494",
+        "bytes": 1589308,
+        "width": 1200,
+        "height": 1294,
+        "dhash": "15353f1bb24d4d58",
+        "phash": "e3e1081e0eeacb53",
+        "detail_stddev": 67.356,
+        "error": null
+      },
+      {
+        "label": "Fig. 4",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_Fig4_HTML.png",
+        "filename": "41592_2024_2515_Fig4_HTML.png",
+        "status": "hashed",
+        "sha256": "1676748019811e054779ed9b2977bbc70fa37a4f44aa8ebcc32cceafb4b3bcd8",
+        "bytes": 2560945,
+        "width": 1200,
+        "height": 1502,
+        "dhash": "d3d697bbb1b0b4b1",
+        "phash": "b69818e2e7e78198",
+        "detail_stddev": 85.087,
+        "error": null
+      },
+      {
+        "label": "Fig. 5",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_Fig5_HTML.png",
+        "filename": "41592_2024_2515_Fig5_HTML.png",
+        "status": "hashed",
+        "sha256": "e657f7d3bb24eaaaa6e6911a600cb39782e4b1cdba9aa881b3811210e81f685e",
+        "bytes": 2997821,
+        "width": 1200,
+        "height": 1522,
+        "dhash": "898888aea8acad96",
+        "phash": "d59f2f86c0f8a884",
+        "detail_stddev": 81.176,
+        "error": null
+      },
+      {
+        "label": "Fig. 6",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_Fig6_HTML.png",
+        "filename": "41592_2024_2515_Fig6_HTML.png",
+        "status": "hashed",
+        "sha256": "7d57f9fc7ce29641a555f560474fbb575cde8812dac75d29775c60b879933f43",
+        "bytes": 2180276,
+        "width": 1200,
+        "height": 962,
+        "dhash": "cedbcada988a989a",
+        "phash": "c6e84077c7a8a966",
+        "detail_stddev": 79.813,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 1",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_Fig7_ESM.jpg",
+        "filename": "41592_2024_2515_Fig7_ESM.jpg",
+        "status": "hashed",
+        "sha256": "e3bc34d4b2df6a6ad4d1906e41e4901b453c63775dfe215e781a0e62b9f408f7",
+        "bytes": 179547,
+        "width": 1200,
+        "height": 1055,
+        "dhash": "6a5bbbbb5b9b9999",
+        "phash": "fad1397a8485c685",
+        "detail_stddev": 103.989,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 2",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_Fig8_ESM.jpg",
+        "filename": "41592_2024_2515_Fig8_ESM.jpg",
+        "status": "hashed",
+        "sha256": "e36ed40817bdc99370d1008f61ef4649dee1cd23efc0de0261536d0830358773",
+        "bytes": 104255,
+        "width": 1200,
+        "height": 637,
+        "dhash": "d282a5a592ba0b22",
+        "phash": "fd0712c7d1d0d1c4",
+        "detail_stddev": 34.769,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 3",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_Fig9_ESM.jpg",
+        "filename": "41592_2024_2515_Fig9_ESM.jpg",
+        "status": "hashed",
+        "sha256": "4fbff9c338593e1f709fc70ccb764137f9d8302aedf66eeb904c9176b419c165",
+        "bytes": 426692,
+        "width": 1200,
+        "height": 1678,
+        "dhash": "f8f0f09a98838a83",
+        "phash": "cbdde0b294ba8c82",
+        "detail_stddev": 94.443,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 4",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_Fig10_ESM.jpg",
+        "filename": "41592_2024_2515_Fig10_ESM.jpg",
+        "status": "hashed",
+        "sha256": "b26077b98b503a0dc3e0cd449ee74e594a1988c5e92d12ee891e4fcc65b26acc",
+        "bytes": 120297,
+        "width": 1200,
+        "height": 742,
+        "dhash": "32b21a4b6a58b8ba",
+        "phash": "bce3c21c3c86e13c",
+        "detail_stddev": 55.808,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 5",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_Fig11_ESM.jpg",
+        "filename": "41592_2024_2515_Fig11_ESM.jpg",
+        "status": "hashed",
+        "sha256": "1eddba5a62750f3d312d39d94903299dccdba216bcaab89ab9ff006680664fec",
+        "bytes": 221527,
+        "width": 1200,
+        "height": 1724,
+        "dhash": "f9e92b38e9d92962",
+        "phash": "8ff2926b70d00ad3",
+        "detail_stddev": 33.375,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 6",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_Fig12_ESM.jpg",
+        "filename": "41592_2024_2515_Fig12_ESM.jpg",
+        "status": "hashed",
+        "sha256": "b0b41424794e13457a3712064a9bad1219e23f0b2d3a3688b668abdbf776f812",
+        "bytes": 190644,
+        "width": 1200,
+        "height": 1286,
+        "dhash": "4a2b0a4a6ace8688",
+        "phash": "a4d26d92be691625",
+        "detail_stddev": 49.294,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 7",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_Fig13_ESM.jpg",
+        "filename": "41592_2024_2515_Fig13_ESM.jpg",
+        "status": "hashed",
+        "sha256": "bda8a4a2469960bb774be5387ef1e922d7baaf1badda27c51eee48bd7886d748",
+        "bytes": 411552,
+        "width": 1200,
+        "height": 1328,
+        "dhash": "90f9f981829ccc82",
+        "phash": "db25e4249bde9901",
+        "detail_stddev": 113.383,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 8",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_Fig14_ESM.jpg",
+        "filename": "41592_2024_2515_Fig14_ESM.jpg",
+        "status": "hashed",
+        "sha256": "c120e6276929fdd4571dc444463dfe3bd9810f04002b38120de85ca0afce9a12",
+        "bytes": 630657,
+        "width": 1200,
+        "height": 1393,
+        "dhash": "9bdc9cdbd89ddddd",
+        "phash": "e384a1aee282d657",
+        "detail_stddev": 77.739,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 9",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_Fig15_ESM.jpg",
+        "filename": "41592_2024_2515_Fig15_ESM.jpg",
+        "status": "hashed",
+        "sha256": "37decdec9ebfc28298a59d514f180aadc905fcbb1956f91d2deb408a26fd1226",
+        "bytes": 372268,
+        "width": 1200,
+        "height": 664,
+        "dhash": "c9acbcb1b59f9d8d",
+        "phash": "aa914a5ab5a51f85",
+        "detail_stddev": 86.603,
+        "error": null
+      },
+      {
+        "label": "Extended Data Fig. 10",
+        "kind": "extended_data",
+        "url": "https://media.springernature.com/lw1200/springer-static/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_Fig16_ESM.jpg",
+        "filename": "41592_2024_2515_Fig16_ESM.jpg",
+        "status": "hashed",
+        "sha256": "658309e31ad0f6a99d2e4542c4894cf6285b462f7e1861d673e3cb800d28ca6e",
+        "bytes": 183809,
+        "width": 1200,
+        "height": 491,
+        "dhash": "5d7dedbd9d9dc89c",
+        "phash": "d6c0e327bd990e88",
+        "detail_stddev": 86.364,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "checked",
+    "files_found": 19,
+    "files_inspected": 1,
+    "files_skipped": 18,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_MOESM1_ESM.pdf",
+        "label": "Supplementary Information (download PDF )",
+        "filename": "41592_2024_2515_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_MOESM2_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "41592_2024_2515_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_MOESM3_ESM.avi",
+        "label": "Supplementary Video 1 (download AVI )",
+        "filename": "41592_2024_2515_MOESM3_ESM.avi",
+        "kind": "avi",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_MOESM4_ESM.avi",
+        "label": "Supplementary Video 2 (download AVI )",
+        "filename": "41592_2024_2515_MOESM4_ESM.avi",
+        "kind": "avi",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_MOESM5_ESM.avi",
+        "label": "Supplementary Video 3 (download AVI )",
+        "filename": "41592_2024_2515_MOESM5_ESM.avi",
+        "kind": "avi",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_MOESM6_ESM.avi",
+        "label": "Supplementary Video 4 (download AVI )",
+        "filename": "41592_2024_2515_MOESM6_ESM.avi",
+        "kind": "avi",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_MOESM7_ESM.avi",
+        "label": "Supplementary Video 5 (download AVI )",
+        "filename": "41592_2024_2515_MOESM7_ESM.avi",
+        "kind": "avi",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_MOESM8_ESM.avi",
+        "label": "Supplementary Video 6 (download AVI )",
+        "filename": "41592_2024_2515_MOESM8_ESM.avi",
+        "kind": "avi",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_MOESM9_ESM.avi",
+        "label": "Supplementary Video 7 (download AVI )",
+        "filename": "41592_2024_2515_MOESM9_ESM.avi",
+        "kind": "avi",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_MOESM10_ESM.avi",
+        "label": "Supplementary Video 8 (download AVI )",
+        "filename": "41592_2024_2515_MOESM10_ESM.avi",
+        "kind": "avi",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_MOESM11_ESM.avi",
+        "label": "Supplementary Video 9 (download AVI )",
+        "filename": "41592_2024_2515_MOESM11_ESM.avi",
+        "kind": "avi",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_MOESM12_ESM.avi",
+        "label": "Supplementary Video 10 (download AVI )",
+        "filename": "41592_2024_2515_MOESM12_ESM.avi",
+        "kind": "avi",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_MOESM13_ESM.avi",
+        "label": "Supplementary Video 11 (download AVI )",
+        "filename": "41592_2024_2515_MOESM13_ESM.avi",
+        "kind": "avi",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_MOESM14_ESM.avi",
+        "label": "Supplementary Video 12 (download AVI )",
+        "filename": "41592_2024_2515_MOESM14_ESM.avi",
+        "kind": "avi",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_MOESM15_ESM.avi",
+        "label": "Supplementary Video 13 (download AVI )",
+        "filename": "41592_2024_2515_MOESM15_ESM.avi",
+        "kind": "avi",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_MOESM16_ESM.avi",
+        "label": "Supplementary Video 14 (download AVI )",
+        "filename": "41592_2024_2515_MOESM16_ESM.avi",
+        "kind": "avi",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_MOESM17_ESM.avi",
+        "label": "Supplementary Video 15 (download AVI )",
+        "filename": "41592_2024_2515_MOESM17_ESM.avi",
+        "kind": "avi",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_MOESM18_ESM.avi",
+        "label": "Supplementary Video 16 (download AVI )",
+        "filename": "41592_2024_2515_MOESM18_ESM.avi",
+        "kind": "avi",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-024-02515-z/MediaObjects/41592_2024_2515_MOESM19_ESM.xlsx",
+        "label": "Source Data Fig. 1 (download XLSX )",
+        "filename": "41592_2024_2515_MOESM19_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "ae503aefccefd174f21e517433405ba73200dd80d6d90c87c9611cb39db3c271",
+        "bytes": 29184,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Fig 1.f",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 7,
+              "numeric_findings": 7,
+              "protected": false
+            },
+            {
+              "name": "Fig 1.g",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 7,
+              "numeric_findings": 4,
+              "protected": false
+            }
+          ],
+          "sheet_count": 2,
+          "formula_cells": 0,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 14,
+          "numeric_findings": [
+            {
+              "sheet": "Fig 1.f",
+              "column": "A",
+              "kind": "arithmetic_sequence",
+              "rows": 150,
+              "detail": "consecutive difference is approximately 1.0",
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "sheet": "Fig 1.f",
+              "column": "F",
+              "kind": "repeated_value_block",
+              "rows": 150,
+              "detail": "block of 16 consecutive values repeats at positions 43-58 and 98-113 (numeric series order)",
+              "sample": [
+                563.7841775,
+                572.9417276,
+                574.3439775,
+                553.5825168,
+                544.4436613,
+                544.2644798,
+                559.9030827,
+                563.7327717
+              ],
+              "block_length": 16,
+              "positions": [
+                43,
+                98
+              ]
+            },
+            {
+              "sheet": "Fig 1.f",
+              "column": "F",
+              "kind": "repeated_value_block",
+              "rows": 150,
+              "detail": "block of 14 consecutive values repeats at positions 11-24 and 64-77 (numeric series order)",
+              "sample": [
+                579.3823229,
+                577.3264597,
+                578.9319009,
+                555.3238058,
+                562.0859319,
+                577.2916509,
+                571.5484381,
+                562.1866635
+              ],
+              "block_length": 14,
+              "positions": [
+                11,
+                64
+              ]
+            },
+            {
+              "sheet": "Fig 1.f",
+              "column": "F",
+              "kind": "repeated_value_block",
+              "rows": 150,
+              "detail": "block of 10 consecutive values repeats at positions 32-41 and 88-97 (numeric series order)",
+              "sample": [
+                573.3274764,
+                552.0508584,
+                566.1947789,
+                573.4832059,
+                570.9966274,
+                561.2247542,
+                574.4239266,
+                543.292326
+              ],
+              "block_length": 10,
+              "positions": [
+                32,
+                88
+              ]
+            },
+            {
+              "sheet": "Fig 1.f",
+              "column": "G",
+              "kind": "repeated_value_block",
+              "rows": 150,
+              "detail": "block of 16 consecutive values repeats at positions 43-58 and 98-113 (numeric series order)",
+              "sample": [
+                349.6812451,
+                325.1762752,
+                318.8483132,
+                348.3739886,
+                318.8716691,
+                314.1453802,
+                310.8618945,
+                307.6929764
+              ],
+              "block_length": 16,
+              "positions": [
+                43,
+                98
+              ]
+            },
+            {
+              "sheet": "Fig 1.f",
+              "column": "G",
+              "kind": "repeated_value_block",
+              "rows": 150,
+              "detail": "block of 14 consecutive values repeats at positions 11-24 and 64-77 (numeric series order)",
+              "sample": [
+                306.2935767,
+                300.139101,
+                315.5930148,
+                309.9696758,
+                315.9449528,
+                321.3686479,
+                351.6401813,
+                343.2041914
+              ],
+              "block_length": 14,
+              "positions": [
+                11,
+                64
+              ]
+            },
+            {
+              "sheet": "Fig 1.f",
+              "column": "G",
+              "kind": "repeated_value_block",
+              "rows": 150,
+              "detail": "block of 10 consecutive values repeats at positions 32-41 and 88-97 (numeric series order)",
+              "sample": [
+                322.6476924,
+                341.5680586,
+                314.649936,
+                347.4322989,
+                333.4150277,
+                335.4289518,
+                301.9966991,
+                342.7811101
+              ],
+              "block_length": 10,
+              "positions": [
+                32,
+                88
+              ]
+            },
+            {
+              "sheet": "Fig 1.g",
+              "column": "A",
+              "kind": "arithmetic_sequence",
+              "rows": 75,
+              "detail": "consecutive difference is approximately 1.0",
+              "sample": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "sheet": "Fig 1.g",
+              "column": "F",
+              "kind": "repeated_value_block",
+              "rows": 75,
+              "detail": "block of 9 consecutive values repeats at positions 1-9 and 10-18 (numeric series order)",
+              "sample": [
+                526.35551293,
+                541.436174469,
+                525.583705349,
+                560.532633503,
+                628.662243363,
+                568.397145411,
+                598.497039586,
+                628.726466897
+              ],
+              "block_length": 9,
+              "positions": [
+                1,
+                10
+              ]
+            },
+            {
+              "sheet": "Fig 1.g",
+              "column": "G",
+              "kind": "repeated_value_block",
+              "rows": 75,
+              "detail": "block of 9 consecutive values repeats at positions 1-9 and 10-18 (numeric series order)",
+              "sample": [
+                315.25651047,
+                343.98922749,
+                350.391895176,
+                331.824317573,
+                356.914879974,
+                353.766304153,
+                305.342554257,
+                331.213338705
+              ],
+              "block_length": 9,
+              "positions": [
+                1,
+                10
+              ]
+            },
+            {
+              "sheet": "Fig 1.g",
+              "column": "H",
+              "kind": "repeated_value_block",
+              "rows": 75,
+              "detail": "block of 9 consecutive values repeats at positions 1-9 and 10-18 (numeric series order)",
+              "sample": [
+                104.190344937,
+                110.297875174,
+                104.128949245,
+                112.814059574,
+                104.36973574,
+                112.773507958,
+                108.175051771,
+                93.515846197
+              ],
+              "block_length": 9,
+              "positions": [
+                1,
+                10
+              ]
+            }
+          ],
+          "signals": [
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks"
+          ],
+          "notes": []
+        }
+      }
+    ],
+    "signals": [
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks"
+    ],
+    "notes": [
+      "PDFs, movies and other non-tabular supplements are not inspected."
+    ]
+  },
+  "source_data": {
+    "status": "checked",
+    "files_found": 1,
+    "files_inspected": 1,
+    "files_skipped": 0,
+    "files_failed": 0,
+    "files": [
+      {
+        "label": "Source Data Fig. 1 (download XLSX )",
+        "filename": "41592_2024_2515_MOESM19_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "bytes": 29184,
+        "sha256": "ae503aefccefd174f21e517433405ba73200dd80d6d90c87c9611cb39db3c271",
+        "signals": [
+          "supplement_numeric_anomalies",
+          "supplement_repeated_value_blocks"
+        ],
+        "error": null
+      }
+    ],
+    "signals": [
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks"
+    ],
+    "notes": [
+      "Source Data files are identified by the publisher label 'Source Data'."
+    ]
+  },
+  "signals": [
+    "supplement_numeric_anomalies",
+    "supplement_repeated_value_blocks"
+  ],
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

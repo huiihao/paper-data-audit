@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-yigong-shi::https://openalex.org/W3191142841",
+  "researcher_id": "westlake-yigong-shi",
+  "researcher_name_en": "Yigong Shi",
+  "researcher_name_zh": "施一公",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-021-25216-z",
+  "openalex_work_id": "https://openalex.org/W3191142841",
+  "title": "Structural basis for Ca2+ activation of the heteromeric PKD1L3/PKD2L1 channel",
+  "journal": "Nature Communications",
+  "issn": [
+    "2041-1723"
+  ],
+  "year": 2021,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s41467-021-25216-z",
+  "data_availability": {
+    "present": true,
+    "statement": "The atomic coordinates and EM maps for apo and Ca 2+ -loaded PKD1L3/PKD2L1 have been deposited in the PDB with the accession codes 7D7E and 7D7F , and the EMDB with the codes EMD-30606 and EMD-30607 , respectively. Other data are available from the corresponding authors upon reasonable request. Source data are provided with this paper.",
+    "code_statement": null,
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41467-021-25216-z",
+    "classification": "public_repository",
+    "repositories": [
+      "PDB",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "http://doi.org/10.2210/pdb7D7E/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:36:30Z",
+        "error": null
+      },
+      {
+        "url": "http://doi.org/10.2210/pdb7D7F/pdb",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:36:30Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "https://www.ebi.ac.uk/pdbe/entry/emdb/EMD-30606",
+      "https://www.ebi.ac.uk/pdbe/entry/emdb/EMD-30607"
+    ],
+    "all_links": [
+      "http://doi.org/10.2210/pdb7D7E/pdb",
+      "http://doi.org/10.2210/pdb7D7F/pdb",
+      "https://www.ebi.ac.uk/pdbe/entry/emdb/EMD-30606",
+      "https://www.ebi.ac.uk/pdbe/entry/emdb/EMD-30607",
+      "https://www.nature.com/articles/s41467-021-25216-z"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "partial_on_request_clause"
+  ],
+  "paper_status": "needs_review",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:36:32Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W3191142841"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41467-021-25216-z"
+    }
+  ]
+}

@@ -166,6 +166,19 @@ def validate_repository(root: Path | str) -> list[str]:
     forensics_schema = load_schema("forensics.schema.json")
     similarity_schema = load_schema("image-similarity.schema.json")
     flags_schema = load_schema("forensics-flags.schema.json")
+    source_data_schema = load_schema("source-data-review.schema.json")
+
+    # Never publish credentials that may have been captured in request metadata.
+    for path in sorted((root / "data").rglob("*.json")):
+        try:
+            text = path.read_text(encoding="utf-8")
+        except OSError:
+            continue
+        if re.search(r"[?&]api_key=", text) or "OPENALEX_API_KEY=" in text:
+            errors.append(
+                f"{path}: looks like it contains an API key (remove the credential "
+                "from data files before publishing)"
+            )
 
     roster_paths = sorted((root / "data" / "institutions").glob("*/roster.json"))
     if not roster_paths:
@@ -353,5 +366,50 @@ def validate_repository(root: Path | str) -> list[str]:
                             f"{flags_path}: {rid} references unknown report "
                             f"{paper.get('forensics_id')!r}"
                         )
+
+    source_review_path = root / "data" / "lists" / "source-data-review.json"
+    if source_review_path.exists():
+        try:
+            review = read_json(source_review_path)
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f"{source_review_path}: cannot read JSON ({exc})")
+            review = None
+        if isinstance(review, dict):
+            for err in validate(review, source_data_schema):
+                errors.append(f"{source_review_path}: {err}")
+            entries = review.get("entries", [])
+            coverage = review.get("coverage", {})
+            review_dois = {
+                str(entry.get("doi")) for entry in entries if entry.get("doi")
+            }
+            if coverage.get("papers_with_source_data") != len(review_dois):
+                errors.append(
+                    f"{source_review_path}: papers_with_source_data does not "
+                    "match the unique DOIs in entries"
+                )
+            for field, entry_field in (
+                ("source_data_files_found", "source_data_files"),
+                ("source_data_files_inspected", "source_data_inspected"),
+                ("source_data_files_skipped", "source_data_skipped"),
+                ("source_data_files_failed", "source_data_failed"),
+            ):
+                observed = sum(
+                    int(entry.get(entry_field) or 0) for entry in entries
+                )
+                if coverage.get(field) != observed:
+                    errors.append(
+                        f"{source_review_path}: {field} does not match entries"
+                    )
+            for entry in entries:
+                rid = entry.get("researcher_id")
+                if rid not in people:
+                    errors.append(
+                        f"{source_review_path}: unknown researcher {rid!r}"
+                    )
+                if entry.get("forensics_id") not in forensics_ids:
+                    errors.append(
+                        f"{source_review_path}: unknown forensics "
+                        f"{entry.get('forensics_id')!r}"
+                    )
 
     return errors

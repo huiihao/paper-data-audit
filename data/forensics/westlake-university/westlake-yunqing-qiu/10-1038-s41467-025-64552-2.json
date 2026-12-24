@@ -1,0 +1,731 @@
+{
+  "schema_version": "1.0",
+  "forensics_id": "westlake-yunqing-qiu::https://openalex.org/W4415660387",
+  "researcher_id": "westlake-yunqing-qiu",
+  "researcher_name_en": "Yunqing Qiu",
+  "researcher_name_zh": "裘云庆",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41467-025-64552-2",
+  "openalex_work_id": "https://openalex.org/W4415660387",
+  "title": "Dynamic clinical trial success rates for drugs in the 21st century",
+  "journal": "Nature Communications",
+  "year": 2025,
+  "article_url": "https://www.nature.com/articles/s41467-025-64552-2",
+  "checked_at": "2026-12-24T05:35:25Z",
+  "generator": "paper-data-audit forensics",
+  "image_reuse": {
+    "status": "checked",
+    "figures_found": 7,
+    "figures_fetched": 7,
+    "figures_failed": 0,
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-025-64552-2/MediaObjects/41467_2025_64552_Fig1_HTML.png",
+        "filename": "41467_2025_64552_Fig1_HTML.png",
+        "status": "hashed",
+        "sha256": "6c677f8e34f675bede65b89bcff6d0688003257eba45cdefaf3e4e804cf0ef93",
+        "bytes": 275512,
+        "width": 1200,
+        "height": 552,
+        "dhash": "7252d930382366cc",
+        "phash": "bcc9e3362b417416",
+        "detail_stddev": 41.602,
+        "error": null
+      },
+      {
+        "label": "Fig. 2",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-025-64552-2/MediaObjects/41467_2025_64552_Fig2_HTML.png",
+        "filename": "41467_2025_64552_Fig2_HTML.png",
+        "status": "hashed",
+        "sha256": "f556c4533e14d9787e6aa0a7ee4886505b93c60375b752e0833b7dd24a6e2a6d",
+        "bytes": 900807,
+        "width": 1200,
+        "height": 1256,
+        "dhash": "682f8690682e9ef0",
+        "phash": "d893af05a70586f2",
+        "detail_stddev": 57.465,
+        "error": null
+      },
+      {
+        "label": "Fig. 3",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-025-64552-2/MediaObjects/41467_2025_64552_Fig3_HTML.png",
+        "filename": "41467_2025_64552_Fig3_HTML.png",
+        "status": "hashed",
+        "sha256": "ffaf45c38efa147050dfa04f9231768d51f466d42bd576dcaf4c505e9b782041",
+        "bytes": 691576,
+        "width": 1200,
+        "height": 1376,
+        "dhash": "a4a3b4158cb20c85",
+        "phash": "e423322ad9e2e3e1",
+        "detail_stddev": 64.182,
+        "error": null
+      },
+      {
+        "label": "Fig. 4",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-025-64552-2/MediaObjects/41467_2025_64552_Fig4_HTML.png",
+        "filename": "41467_2025_64552_Fig4_HTML.png",
+        "status": "hashed",
+        "sha256": "e663751cbde3dab07f0eb745c09ca53e8aeb4761de04619a6df8d2edd533a42d",
+        "bytes": 786815,
+        "width": 1200,
+        "height": 1395,
+        "dhash": "626262a00c2c8694",
+        "phash": "9c42e2ec990faa8e",
+        "detail_stddev": 49.123,
+        "error": null
+      },
+      {
+        "label": "Fig. 5",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-025-64552-2/MediaObjects/41467_2025_64552_Fig5_HTML.png",
+        "filename": "41467_2025_64552_Fig5_HTML.png",
+        "status": "hashed",
+        "sha256": "791b5612485bac989c2cc0e3440fe499feae227af0d9fa15917f66dfd9bf94a2",
+        "bytes": 624496,
+        "width": 1200,
+        "height": 1145,
+        "dhash": "5868d888584c788a",
+        "phash": "9df3e9208e9f0c28",
+        "detail_stddev": 65.497,
+        "error": null
+      },
+      {
+        "label": "Fig. 6",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-025-64552-2/MediaObjects/41467_2025_64552_Fig6_HTML.png",
+        "filename": "41467_2025_64552_Fig6_HTML.png",
+        "status": "hashed",
+        "sha256": "1cd947a63b1d10fe43026055020ada39b6e8207fb1a842ea8ccbe2760ddf8b75",
+        "bytes": 443778,
+        "width": 1200,
+        "height": 931,
+        "dhash": "a0be8280f88282aa",
+        "phash": "ee01d526d13e903e",
+        "detail_stddev": 58.816,
+        "error": null
+      },
+      {
+        "label": "Fig. 7",
+        "kind": "main",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-025-64552-2/MediaObjects/41467_2025_64552_Fig7_HTML.png",
+        "filename": "41467_2025_64552_Fig7_HTML.png",
+        "status": "hashed",
+        "sha256": "a4e4eaf6011fdf299e47dd69cbdc1f9a884242c6a8856b41520de4fe0d72e7f5",
+        "bytes": 780260,
+        "width": 1200,
+        "height": 1289,
+        "dhash": "8a1603862e2b9214",
+        "phash": "823937cc8e73e50c",
+        "detail_stddev": 59.81,
+        "error": null
+      }
+    ],
+    "intra_paper_signals": [],
+    "intra_paper_pairs": [],
+    "signals": [],
+    "notes": []
+  },
+  "supplements": {
+    "status": "checked",
+    "files_found": 4,
+    "files_inspected": 1,
+    "files_skipped": 3,
+    "files_failed": 0,
+    "files": [
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-64552-2/MediaObjects/41467_2025_64552_MOESM1_ESM.pdf",
+        "label": "Supplementary Information (download PDF )",
+        "filename": "41467_2025_64552_MOESM1_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-64552-2/MediaObjects/41467_2025_64552_MOESM2_ESM.pdf",
+        "label": "Peer Review File (download PDF )",
+        "filename": "41467_2025_64552_MOESM2_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-64552-2/MediaObjects/41467_2025_64552_MOESM3_ESM.pdf",
+        "label": "Reporting Summary (download PDF )",
+        "filename": "41467_2025_64552_MOESM3_ESM.pdf",
+        "kind": "pdf",
+        "status": "skipped_type",
+        "sha256": null,
+        "bytes": null,
+        "error": null,
+        "inspection": null
+      },
+      {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-64552-2/MediaObjects/41467_2025_64552_MOESM4_ESM.xlsx",
+        "label": "Source data (download XLSX )",
+        "filename": "41467_2025_64552_MOESM4_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "sha256": "ba7fc3b1f85533aae5d4ae0b7395e297bfd7454aee8266df766c3033f165554b",
+        "bytes": 115050,
+        "error": null,
+        "inspection": {
+          "sheets": [
+            {
+              "name": "Fig 2",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 24,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 3",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 8,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 4",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 16,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig 5",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 20,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig S3",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 10,
+              "numeric_findings": 1,
+              "protected": false
+            },
+            {
+              "name": "Fig S4",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 10,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig S5",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 8,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig S6-S19",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 15,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig S20-S33",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 15,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig S38-S45",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 15,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig S46",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 4,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig S47-S83",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 12,
+              "numeric_findings": 8,
+              "protected": false
+            },
+            {
+              "name": "Fig S84",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 8,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig S85",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 16,
+              "numeric_findings": 0,
+              "protected": false
+            },
+            {
+              "name": "Fig S86",
+              "state": "visible",
+              "formula_cells": 0,
+              "rng_formula_cells": 0,
+              "derived_formula_cells": 0,
+              "hidden_rows": 0,
+              "hidden_columns": 0,
+              "numeric_columns_checked": 12,
+              "numeric_findings": 0,
+              "protected": false
+            }
+          ],
+          "sheet_count": 15,
+          "formula_cells": 0,
+          "rng_formula_cells": 0,
+          "derived_formula_cells": 0,
+          "rng_functions": {},
+          "formula_functions": {},
+          "rng_samples": [],
+          "formula_samples": [],
+          "derived_formula_samples": [],
+          "hidden_sheets": [],
+          "hidden_rows": 0,
+          "hidden_columns": 0,
+          "external_links": 0,
+          "has_macros": false,
+          "defined_names": 0,
+          "protected_sheets": [],
+          "numeric_columns_checked": 193,
+          "numeric_findings": [
+            {
+              "sheet": "Fig S3",
+              "kind": "repeated_value_block",
+              "scope": "cross_column",
+              "columns": [
+                "B",
+                "D"
+              ],
+              "positions": [
+                13,
+                1
+              ],
+              "block_length": 10,
+              "rows": 20,
+              "sample": [
+                0.1275,
+                0.1115,
+                0.0925,
+                0.0752,
+                0.0646,
+                0.0575,
+                0.0548,
+                0.0496
+              ],
+              "detail": "block of 10 consecutive values appears in columns B (rows 13-22) and D (rows 1-10)"
+            },
+            {
+              "sheet": "Fig S47-S83",
+              "column": "C",
+              "kind": "benford_leading_digit_bias",
+              "rows": 285,
+              "detail": "leading-digit counts [128, 14, 17, 8, 17, 18, 33, 30, 20]; chi-square=108, p=8.14e-20 under Benford's law (alpha=0.0001)",
+              "sample": [
+                128,
+                14,
+                17,
+                8,
+                17,
+                18,
+                33,
+                30,
+                20
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 108.393809,
+              "p_value": 8.139708681902794e-20,
+              "counts": [
+                128,
+                14,
+                17,
+                8,
+                17,
+                18,
+                33,
+                30,
+                20
+              ]
+            },
+            {
+              "sheet": "Fig S47-S83",
+              "column": "F",
+              "kind": "benford_leading_digit_bias",
+              "rows": 285,
+              "detail": "leading-digit counts [0, 6, 27, 84, 98, 44, 17, 8, 1]; chi-square=541, p=1.31e-111 under Benford's law (alpha=0.0001)",
+              "sample": [
+                0,
+                6,
+                27,
+                84,
+                98,
+                44,
+                17,
+                8,
+                1
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 540.66812,
+              "p_value": 1.3115623413481245e-111,
+              "counts": [
+                0,
+                6,
+                27,
+                84,
+                98,
+                44,
+                17,
+                8,
+                1
+              ]
+            },
+            {
+              "sheet": "Fig S47-S83",
+              "column": "G",
+              "kind": "benford_leading_digit_bias",
+              "rows": 285,
+              "detail": "leading-digit counts [131, 26, 17, 10, 11, 16, 23, 29, 22]; chi-square=85.8, p=3.27e-15 under Benford's law (alpha=0.0001)",
+              "sample": [
+                131,
+                26,
+                17,
+                10,
+                11,
+                16,
+                23,
+                29,
+                22
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 85.821417,
+              "p_value": 3.2685993428581413e-15,
+              "counts": [
+                131,
+                26,
+                17,
+                10,
+                11,
+                16,
+                23,
+                29,
+                22
+              ]
+            },
+            {
+              "sheet": "Fig S47-S83",
+              "column": "H",
+              "kind": "benford_leading_digit_bias",
+              "rows": 285,
+              "detail": "leading-digit counts [59, 32, 23, 47, 31, 27, 26, 23, 17]; chi-square=51, p=2.68e-08 under Benford's law (alpha=0.0001)",
+              "sample": [
+                59,
+                32,
+                23,
+                47,
+                31,
+                27,
+                26,
+                23,
+                17
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 50.956108,
+              "p_value": 2.6756528173466277e-08,
+              "counts": [
+                59,
+                32,
+                23,
+                47,
+                31,
+                27,
+                26,
+                23,
+                17
+              ]
+            },
+            {
+              "sheet": "Fig S47-S83",
+              "column": "M",
+              "kind": "benford_leading_digit_bias",
+              "rows": 285,
+              "detail": "leading-digit counts [163, 24, 17, 6, 6, 12, 15, 24, 18]; chi-square=133, p=7.82e-25 under Benford's law (alpha=0.0001)",
+              "sample": [
+                163,
+                24,
+                17,
+                6,
+                6,
+                12,
+                15,
+                24,
+                18
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 132.693561,
+              "p_value": 7.817153252111071e-25,
+              "counts": [
+                163,
+                24,
+                17,
+                6,
+                6,
+                12,
+                15,
+                24,
+                18
+              ]
+            },
+            {
+              "sheet": "Fig S47-S83",
+              "column": "P",
+              "kind": "benford_leading_digit_bias",
+              "rows": 285,
+              "detail": "leading-digit counts [0, 6, 17, 55, 129, 50, 17, 10, 1]; chi-square=726, p=1.61e-151 under Benford's law (alpha=0.0001)",
+              "sample": [
+                0,
+                6,
+                17,
+                55,
+                129,
+                50,
+                17,
+                10,
+                1
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 726.223973,
+              "p_value": 1.61447591687059e-151,
+              "counts": [
+                0,
+                6,
+                17,
+                55,
+                129,
+                50,
+                17,
+                10,
+                1
+              ]
+            },
+            {
+              "sheet": "Fig S47-S83",
+              "column": "Q",
+              "kind": "benford_leading_digit_bias",
+              "rows": 285,
+              "detail": "leading-digit counts [154, 35, 20, 8, 2, 9, 14, 18, 25]; chi-square=116, p=2.41e-21 under Benford's law (alpha=0.0001)",
+              "sample": [
+                154,
+                35,
+                20,
+                8,
+                2,
+                9,
+                14,
+                18,
+                25
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 115.823226,
+              "p_value": 2.410665527646942e-21,
+              "counts": [
+                154,
+                35,
+                20,
+                8,
+                2,
+                9,
+                14,
+                18,
+                25
+              ]
+            },
+            {
+              "sheet": "Fig S47-S83",
+              "column": "R",
+              "kind": "benford_leading_digit_bias",
+              "rows": 285,
+              "detail": "leading-digit counts [84, 21, 7, 19, 38, 46, 35, 14, 21]; chi-square=117, p=1.55e-21 under Benford's law (alpha=0.0001)",
+              "sample": [
+                84,
+                21,
+                7,
+                19,
+                38,
+                46,
+                35,
+                14,
+                21
+              ],
+              "test": "chi_square_benford_leading_digit",
+              "statistic": 116.747738,
+              "p_value": 1.5543870143096807e-21,
+              "counts": [
+                84,
+                21,
+                7,
+                19,
+                38,
+                46,
+                35,
+                14,
+                21
+              ]
+            }
+          ],
+          "signals": [
+            "supplement_numeric_anomalies",
+            "supplement_repeated_value_blocks",
+            "supplement_digit_bias"
+          ],
+          "notes": []
+        }
+      }
+    ],
+    "signals": [
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks",
+      "supplement_digit_bias"
+    ],
+    "notes": [
+      "PDFs, movies and other non-tabular supplements are not inspected."
+    ]
+  },
+  "source_data": {
+    "status": "checked",
+    "files_found": 1,
+    "files_inspected": 1,
+    "files_skipped": 0,
+    "files_failed": 0,
+    "files": [
+      {
+        "label": "Source data (download XLSX )",
+        "filename": "41467_2025_64552_MOESM4_ESM.xlsx",
+        "kind": "xlsx",
+        "status": "inspected",
+        "bytes": 115050,
+        "sha256": "ba7fc3b1f85533aae5d4ae0b7395e297bfd7454aee8266df766c3033f165554b",
+        "signals": [
+          "supplement_digit_bias",
+          "supplement_numeric_anomalies",
+          "supplement_repeated_value_blocks"
+        ],
+        "error": null
+      }
+    ],
+    "signals": [
+      "supplement_digit_bias",
+      "supplement_numeric_anomalies",
+      "supplement_repeated_value_blocks"
+    ],
+    "notes": [
+      "Source Data files are identified by the publisher label 'Source Data'."
+    ]
+  },
+  "signals": [
+    "supplement_digit_bias",
+    "supplement_numeric_anomalies",
+    "supplement_repeated_value_blocks"
+  ],
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed"
+  },
+  "limitations": [
+    "Whole-figure hashes compare complete figure images only; cropping, rotation, contrast changes and sub-panel or band reuse may not be detected.",
+    "Supplementary inspection parses XLSX/XLSM/CSV/TSV content and formulas; PDFs, movies, images and legacy .xls files are not inspected.",
+    "Digit-distribution tests are exploratory statistical screens, not proof of fabrication; rounding, fixed precision, units and multiple testing can produce small p-values legitimately.",
+    "Formula-pattern checks read formula text only and never execute macros; simple derived formulas may also be legitimate calculation templates.",
+    "Machine signals are triage hints for human review and are not evidence of research misconduct or a finding by any institution."
+  ]
+}

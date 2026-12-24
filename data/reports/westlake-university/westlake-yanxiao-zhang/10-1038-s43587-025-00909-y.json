@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-yanxiao-zhang::https://openalex.org/W4411709711",
+  "researcher_id": "westlake-yanxiao-zhang",
+  "researcher_name_en": "Yanxiao Zhang",
+  "researcher_name_zh": "张延晓",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s43587-025-00909-y",
+  "openalex_work_id": "https://openalex.org/W4411709711",
+  "title": "Age-dependent accumulation of mitochondrial tRNA mutations in mouse kidneys linked to mitochondrial kidney diseases",
+  "journal": "Nature Aging",
+  "issn": [
+    "2662-8465"
+  ],
+  "year": 2025,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "closed",
+  "landing_page_url": "https://doi.org/10.1038/s43587-025-00909-y",
+  "data_availability": {
+    "present": true,
+    "statement": "Source data are provided with this paper. Sequencing datasets, including RNA-seq, scRNA-seq and mtscATAC–seq, have been deposited in the Gene Expression Omnibus repository with accession number GSE282116 . Stereo-seq data have been deposited into the STOmis DB of the China National GeneBank Database with accession number STT0000128. All other data that support the findings of this study are available from M.J. upon reasonable request.",
+    "code_statement": "The codes for data analysis are available at https://github.com/JiangLab-mitochondria/NATAGING-A08421-T .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s43587-025-00909-y",
+    "classification": "public_repository",
+    "repositories": [
+      "GEO",
+      "CNGB",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "GSE282116"
+    ],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE282116",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:36:19Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE282116"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "partial_on_request_clause"
+  ],
+  "paper_status": "needs_review",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:36:23Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4411709711"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s43587-025-00909-y"
+    }
+  ]
+}

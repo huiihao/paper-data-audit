@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-chunqing-song::https://openalex.org/W4395074739",
+  "researcher_id": "westlake-chunqing-song",
+  "researcher_name_en": "Chun-Qing Song",
+  "researcher_name_zh": "宋春青",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41594-024-01287-6",
+  "openalex_work_id": "https://openalex.org/W4395074739",
+  "title": "Mammalian PIWI–piRNA–target complexes reveal features for broad and efficient target silencing",
+  "journal": "Nature Structural & Molecular Biology",
+  "issn": [
+    "1545-9985",
+    "1545-9993"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "green",
+  "landing_page_url": "https://doi.org/10.1038/s41594-024-01287-6",
+  "data_availability": {
+    "present": true,
+    "statement": "The cryo-EM density maps for HILI–piRNA, MILI–piRNA, MILI–piRNA–target (15 nt), Ef Piwi N959K –piRNA and Ef Piwi N959K –piRNA–target (16 nt) have been deposited in the Electron Microscopy Data Bank under accession codes EMD- 33800 , EMD- 33817 , EMD- 33801 , EMD- 33809 and EMD- 33797 , respectively. Corresponding atomic models have been deposited in the Protein Data Bank under accession IDs 7YFX , 7YGN , 7YFY , 7YG6 and 7YFQ , respectively. The raw sequence reads for cleavage products by MILI, HILI and Ef Piwi are available from NCBI under session PRJNA1018221 . The following publicly available datasets are used in this study: piRNA reference GSE57420 and GSE122199 , PDB 7KX7 , 7KX9 and 5GUH . Source data are provided with this paper.",
+    "code_statement": "The pipeline analyzing degradome sequencing data was deposited in GitHub ( https://github.com/CMACH508/GuidewithTarget ) 54 .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41594-024-01287-6",
+    "classification": "public_repository",
+    "repositories": [
+      "SRA",
+      "GEO",
+      "PDB",
+      "linked repository"
+    ],
+    "code_repositories": [],
+    "accessions": [
+      "PRJNA1018221",
+      "GSE57420",
+      "GSE122199"
+    ],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://www.rcsb.org/structure/7YFX",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:33:13Z",
+        "error": null
+      },
+      {
+        "url": "https://www.rcsb.org/structure/7YGN",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:33:13Z",
+        "error": null
+      },
+      {
+        "url": "https://www.rcsb.org/structure/7YFY",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:33:13Z",
+        "error": null
+      },
+      {
+        "url": "https://www.rcsb.org/structure/7YG6",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:33:13Z",
+        "error": null
+      },
+      {
+        "url": "https://www.rcsb.org/structure/7YFQ",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:33:16Z",
+        "error": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE57420",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:33:16Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-33800",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-33817",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-33801",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-33809",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-33797",
+      "https://dataview.ncbi.nlm.nih.gov/object/PRJNA1018221?reviewer=4jllptfqnq06n1hi1t3mlbuo9j"
+    ],
+    "all_links": [
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-33800",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-33817",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-33801",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-33809",
+      "http://www.ebi.ac.uk/pdbe/entry/emdb/EMD-33797",
+      "https://www.rcsb.org/structure/7YFX",
+      "https://www.rcsb.org/structure/7YGN",
+      "https://www.rcsb.org/structure/7YFY",
+      "https://www.rcsb.org/structure/7YG6",
+      "https://www.rcsb.org/structure/7YFQ",
+      "https://dataview.ncbi.nlm.nih.gov/object/PRJNA1018221?reviewer=4jllptfqnq06n1hi1t3mlbuo9j",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE57420",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE122199",
+      "https://doi.org/10.2210/pdb7KX7/pdb",
+      "https://doi.org/10.2210/pdb7KX9/pdb",
+      "https://doi.org/10.2210/pdb5GUH/pdb",
+      "https://www.nature.com/articles/s41594-024-01287-6",
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1018221"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:33:27Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4395074739"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41594-024-01287-6"
+    }
+  ]
+}

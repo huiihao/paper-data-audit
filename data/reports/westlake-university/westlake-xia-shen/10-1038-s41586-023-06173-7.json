@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-xia-shen::https://openalex.org/W4380730560",
+  "researcher_id": "westlake-xia-shen",
+  "researcher_name_en": "Xia Shen",
+  "researcher_name_zh": "沈侠",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s41586-023-06173-7",
+  "openalex_work_id": "https://openalex.org/W4380730560",
+  "title": "A pangenome reference of 36 Chinese populations",
+  "journal": "Nature",
+  "issn": [
+    "0028-0836",
+    "1476-4687"
+  ],
+  "year": 2023,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "hybrid",
+  "landing_page_url": "https://doi.org/10.1038/s41586-023-06173-7",
+  "data_availability": {
+    "present": true,
+    "statement": "The release of the CPC Phase I data by this work is permitted by The Ministry of Science and Technology of the People’s Republic of China (permission number 2022BAT2392) at the National Genomics Data Center ( https://ngdc.cncb.ac.cn ) under the BioProject PRJCA011422 . The pangenome references built on the basis of the CPC core samples and combined with the HPRC samples are freely available at both the CPC website ( https://pog.fudan.edu.cn/cpc/#/data ) and GitHub ( https://github.com/Shuhua-Group/Chinese-Pangenome-Consortium-Phase-I ).",
+    "code_statement": "The code to reproduce the pangenome from this work can be found at GitHub ( https://github.com/Shuhua-Group/Chinese-Pangenome-Consortium-Phase-I ). Relevant commands used in other analyses can be found in the Methods or Supplementary Information .",
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s41586-023-06173-7",
+    "classification": "public_repository",
+    "repositories": [
+      "GenBank",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "GitHub"
+    ],
+    "accessions": [],
+    "on_request_clause": false,
+    "links": [
+      {
+        "url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA011422",
+        "status": "reachable",
+        "http_status": 200,
+        "checked_at": "2026-12-24T05:35:53Z",
+        "error": null
+      },
+      {
+        "url": "https://github.com/Shuhua-Group/Chinese-Pangenome-Consortium-Phase-I",
+        "status": "reachable",
+        "http_status": 206,
+        "checked_at": "2026-12-24T05:35:53Z",
+        "error": null
+      }
+    ],
+    "generic_resource_links": [
+      "https://ngdc.cncb.ac.cn"
+    ],
+    "all_links": [
+      "https://ngdc.cncb.ac.cn",
+      "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA011422",
+      "https://pog.fudan.edu.cn/cpc/",
+      "https://github.com/Shuhua-Group/Chinese-Pangenome-Consortium-Phase-I"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_reachable",
+    "public_data_verified"
+  ],
+  "paper_status": "verified_public",
+  "review_priority": "info",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:36:05Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4380730560"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s41586-023-06173-7"
+    }
+  ]
+}

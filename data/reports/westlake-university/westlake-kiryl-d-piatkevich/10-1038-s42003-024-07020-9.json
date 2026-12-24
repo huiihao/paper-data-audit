@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "report_id": "westlake-kiryl-d-piatkevich::https://openalex.org/W4403686250",
+  "researcher_id": "westlake-kiryl-d-piatkevich",
+  "researcher_name_en": "Kiryl D. Piatkevich",
+  "researcher_name_zh": "Kiryl D. Piatkevich",
+  "institution_id": "westlake-university",
+  "doi": "10.1038/s42003-024-07020-9",
+  "openalex_work_id": "https://openalex.org/W4403686250",
+  "title": "Genetically encoded green fluorescent sensor for probing sulfate transport activity of solute carrier family 26 member a2 (Slc26a2) protein",
+  "journal": "Communications Biology",
+  "issn": [
+    "2399-3642"
+  ],
+  "year": 2024,
+  "work_type": "article",
+  "is_nature_portfolio": true,
+  "is_review_article": false,
+  "is_retracted": false,
+  "open_access": "gold",
+  "landing_page_url": "https://doi.org/10.1038/s42003-024-07020-9",
+  "data_availability": {
+    "present": true,
+    "statement": "The numerical source data for the graphs and plots for all main text figures and Supplementary Figs. 3 - 6 are available in Supplementary Data 1 . All essential data collected for this study is available from the FigShare repository ( https://doi.org/10.6084/m9.figshare.27143766 ) (ref. 55 ). The computational inputs used to run minimization, heating, equilibration, and simulations of systems for MD have been deposited to Zenodo, and are available from https://doi.org/10.5281/zenodo.10416670 (ref. 56 ). In addition, the database includes topology files, initial coordinates of all the systems, the last frames of the sulfate-bound simulations of both Thyone and W167I, and the force field parameters created for sulfate (Supplementary Table 6 , 7 ). A short simulation video of sulfate diffusion in W167I has been deposited as well. All other data used in this study are available upon reasonable request from the corresponding authors. All plasmids and their annotated full-length nucleotide sequences are available from WeKwikGene with the following barcodes: pBAD-HisD-Thyone ( https://wekwikgene.wllsb.edu.cn/plasmids/0000363 ); pBAD-HisD-mNeonGreen ( https://wekwikgene.wllsb.edu.cn/plasmids/0000364 ); pN1-mNeonGreen ( https://wekwikgene.wllsb.edu.cn/plasmids/0000365 ); pDisplay-Thyone ( https://wekwikgene.wllsb.edu.cn/plasmids/0000366 ); pN1-Thyone ( https://wekwikgene.wllsb.edu.cn/plasmids/0000367 ); pDisplay-sulfOFF-1 ( https://wekwikgene.wllsb.edu.cn/plasmids/0000370 ); pCMV-SPORT6-slc26a2 ( https://wekwikgene.wllsb.edu.cn/plasmids/0000371 ); pN1-sulfOFF-1 ( https://wekwikgene.wllsb.edu.cn/plasmids/0000372 ); pBluescriptR-slc26a2 ( https://wekwikgene.wllsb.edu.cn/plasmids/0000373 ). The sequences for Thyone is deposited in the GenBank databases (accession number ON981382).",
+    "code_statement": null,
+    "redacted": false,
+    "source": "publisher",
+    "source_url": "https://www.nature.com/articles/s42003-024-07020-9",
+    "classification": "public_repository",
+    "repositories": [
+      "GenBank",
+      "Zenodo",
+      "figshare",
+      "linked repository"
+    ],
+    "code_repositories": [
+      "Zenodo"
+    ],
+    "accessions": [],
+    "on_request_clause": true,
+    "links": [
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.27143766",
+        "status": "reachable",
+        "http_status": 202,
+        "checked_at": "2026-12-24T05:35:22Z",
+        "error": null
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.10416670",
+        "status": "unverified",
+        "http_status": 403,
+        "checked_at": "2026-12-24T05:35:22Z",
+        "error": "HTTP 403"
+      }
+    ],
+    "generic_resource_links": [],
+    "all_links": [
+      "https://www.nature.com/articles/s42003-024-07020-9",
+      "https://doi.org/10.6084/m9.figshare.27143766",
+      "https://doi.org/10.5281/zenodo.10416670",
+      "https://wekwikgene.wllsb.edu.cn/plasmids/0000363",
+      "https://wekwikgene.wllsb.edu.cn/plasmids/0000364",
+      "https://wekwikgene.wllsb.edu.cn/plasmids/0000365",
+      "https://wekwikgene.wllsb.edu.cn/plasmids/0000366",
+      "https://wekwikgene.wllsb.edu.cn/plasmids/0000367",
+      "https://wekwikgene.wllsb.edu.cn/plasmids/0000370",
+      "https://wekwikgene.wllsb.edu.cn/plasmids/0000371",
+      "https://wekwikgene.wllsb.edu.cn/plasmids/0000372",
+      "https://wekwikgene.wllsb.edu.cn/plasmids/0000373"
+    ],
+    "retrieval_attempts": []
+  },
+  "signals": [
+    "link_unverified",
+    "link_reachable",
+    "partial_on_request_clause"
+  ],
+  "paper_status": "needs_review",
+  "review_priority": "low",
+  "human_review": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "decision": null,
+    "notes": null
+  },
+  "generated_at": "2026-12-24T05:35:26Z",
+  "generator": "paper-data-audit 0.1.0",
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/W4403686250"
+    },
+    {
+      "name": "Data availability statement",
+      "url": "https://www.nature.com/articles/s42003-024-07020-9"
+    }
+  ]
+}
